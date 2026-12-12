@@ -1,6 +1,37 @@
 # Keeping Tabs
 
 <!--
+https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux-10
+https://valkey.io/
+https://db-engines.com/en/ranking
+https://docs.djangoproject.com/en/dev/internals/contributing/triaging-tickets/
+https://realpython.com/ref/glossary/
+https://realpython.com/ref/glossary/encapsulation/
+https://realpython.com/ref/glossary/polymorphism/
+https://docs.python.org/3/whatsnew/index.html
+https://docs.djangoproject.com/en/6.1/releases/
+https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html
+https://peps.python.org/
+https://github.com/python/peps
+https://github.com/django/deps/tree/main
+https://noumenal.es/stack-report/towards-async-transactions-in-django/
+https://lnkd.in/p/gVaqTUdG
+https://netflixtechblog.com/
+https://db-engines.com/en/system/PostgreSQL
+https://db-engines.com/en/system/MongoDB
+https://db-engines.com/en/system/Redis
+https://db-engines.com/en/system/SQLite
+https://db-engines.com/en/system/Splunk
+https://db-engines.com/en/system/Neo4j
+https://db-engines.com/en/system/Prometheus
+https://db-engines.com/en/system/CockroachDB
+https://db-engines.com/en/system/Valkey
+https://db-engines.com/en/system/GemFire
+https://db-engines.com/en/system/TigerGraph
+https://db-engines.com/en/system/Oracle
+https://sre.google/
+
+
 https://github.com/KatherineMichel/digital-commonplace
 https://github.com/KatherineMichel/links
 
