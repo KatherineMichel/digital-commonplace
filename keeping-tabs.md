@@ -157,6 +157,12 @@ Alumni
 
 
 <!--
+https://www.oreilly.com/
+
+https://valkey.io/
+https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux-10
+https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html
+
 https://realpython.com/ref/glossary/
 https://realpython.com/ref/glossary/encapsulation/
 https://realpython.com/ref/glossary/polymorphism/
@@ -177,6 +183,11 @@ https://code.djangoproject.com/query?status=!closed&easy=1
 https://docs.djangoproject.com/en/dev/internals/
 https://docs.djangoproject.com/en/dev/internals/contributing/
 https://docs.djangoproject.com/en/dev/internals/contributing/triaging-tickets/
+
+AI Policy
+https://github.com/django/deps/pull/128
+
+https://noumenal.es/stack-report/towards-async-transactions-in-django/
 
 https://www.youtube.com/djangoconus
 https://www.youtube.com/@DjangoConUS/videos
@@ -219,20 +230,6 @@ https://db-engines.com/en/system/Oracle
 
 https://sre.google/
 https://sre.google/sre-book/table-of-contents/
-
-
-
-AI Policy
-https://github.com/django/deps/pull/128
-
-https://www.oreilly.com/
-
-https://valkey.io/
-
-https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux-10
-https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html
-
-https://noumenal.es/stack-report/towards-async-transactions-in-django/
 -->
 
 
