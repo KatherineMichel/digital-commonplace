@@ -24,64 +24,6 @@ https://github.com/KatherineMichel/digital-commonplace/blob/master/conferences.m
 https://github.com/KatherineMichel/event-resources/blob/master/events.md
 -->
 
-<!--
-Engineering blogs
-Netflix Tech Blog: https://lnkd.in/evhNPkE6
-Google’s SRE books: https://sre.google/books/
-Cloudflare’s blog: https://lnkd.in/eZ9KQvMN
-Stripe Engineering: https://lnkd.in/emjGn4bs
-Shopify Engineering: https://lnkd.in/eJ-dXbuS
-Uber Engineering: https://lnkd.in/euPhzWQr
-Honeycomb blog: https://www.honeycomb.io/
-Cloudflare’s status history: https://lnkd.in/ehV-sZtu
-Dan Luu’s curated postmortem list: https://lnkd.in/emYDhdgc
-
-AI Policy
-https://github.com/django/deps/pull/128
-
-https://x.com/vivekgalatage
-https://djangotv.com/videos/
-https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux-10
-https://valkey.io/
-https://db-engines.com/en/ranking
-https://docs.djangoproject.com/en/dev/internals/contributing/triaging-tickets/
-https://realpython.com/ref/glossary/
-https://realpython.com/ref/glossary/encapsulation/
-https://realpython.com/ref/glossary/polymorphism/
-https://docs.python.org/3/whatsnew/index.html
-https://docs.djangoproject.com/en/6.1/releases/
-https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html
-https://peps.python.org/
-https://github.com/python/peps
-https://github.com/django/deps/tree/main
-https://noumenal.es/stack-report/towards-async-transactions-in-django/
-https://lnkd.in/p/gVaqTUdG
-https://netflixtechblog.com/
-https://db-engines.com/en/system/PostgreSQL
-https://db-engines.com/en/system/MongoDB
-https://db-engines.com/en/system/Redis
-https://db-engines.com/en/system/SQLite
-https://db-engines.com/en/system/Splunk
-https://db-engines.com/en/system/Neo4j
-https://db-engines.com/en/system/Prometheus
-https://db-engines.com/en/system/CockroachDB
-https://db-engines.com/en/system/Valkey
-https://db-engines.com/en/system/GemFire
-https://db-engines.com/en/system/TigerGraph
-https://db-engines.com/en/system/Oracle
-https://sre.google/
-https://code.djangoproject.com/
-https://code.djangoproject.com/query?status=!closed&easy=1
-https://code.djangoproject.com/
-https://docs.djangoproject.com/en/dev/internals/contributing/
-https://docs.djangoproject.com/en/dev/internals/
-https://docs.djangoproject.com/en/dev/internals/deprecation/#deprecation-removed-in-6-1
-https://docs.djangoproject.com/en/dev/internals/deprecation/#django-deprecation-timeline
-https://djangotv.com/videos/djangocon-us/2027/
-https://sre.google/sre-book/table-of-contents/
-https://docs.djangoproject.com/en/6.1/releases/6.1/
--->
-
 ## News Sites
 
 * [Techmeme](https://www.techmeme.com)
@@ -212,6 +154,87 @@ Alumni
 * [Lancaster University Alumni London](https://www.facebook.com/groups/LancasterUniversityAlumniLondon/)
 
 ## Priority News
+
+
+<!--
+https://realpython.com/ref/glossary/
+https://realpython.com/ref/glossary/encapsulation/
+https://realpython.com/ref/glossary/polymorphism/
+
+https://peps.python.org/
+https://github.com/python/peps
+https://github.com/django/deps/tree/main
+
+https://docs.python.org/3/whatsnew/index.html
+https://docs.djangoproject.com/en/6.1/releases/
+https://docs.djangoproject.com/en/6.1/releases/6.1/
+https://docs.djangoproject.com/en/dev/internals/deprecation/#deprecation-removed-in-6-1
+https://docs.djangoproject.com/en/dev/internals/deprecation/#django-deprecation-timeline
+
+https://code.djangoproject.com/
+https://code.djangoproject.com/query?status=!closed&easy=1
+
+https://docs.djangoproject.com/en/dev/internals/
+https://docs.djangoproject.com/en/dev/internals/contributing/
+https://docs.djangoproject.com/en/dev/internals/contributing/triaging-tickets/
+
+https://www.youtube.com/djangoconus
+https://www.youtube.com/@DjangoConUS/videos
+https://djangotv.com/videos/
+https://djangotv.com/videos/djangocon-us/2027/
+https://djangotv.com/videos/djangocon-us/2026/whats-new-in-postgres-18-19-with-elizabeth-christensen/
+https://djangotv.com/videos/djangocon-us/2026/the-django-uuid-story-with-paolo-melchiorre/
+
+https://x.com/vivekgalatage
+
+https://en.wikipedia.org/wiki/Post-quantum_cryptography
+
+Engineering blogs
+https://lnkd.in/p/gVaqTUdG
+https://netflixtechblog.com/
+Netflix Tech Blog: https://lnkd.in/evhNPkE6
+Google’s SRE books: https://sre.google/books/
+Cloudflare’s blog: https://lnkd.in/eZ9KQvMN
+Stripe Engineering: https://lnkd.in/emjGn4bs
+Shopify Engineering: https://lnkd.in/eJ-dXbuS
+Uber Engineering: https://lnkd.in/euPhzWQr
+Honeycomb blog: https://www.honeycomb.io/
+Cloudflare’s status history: https://lnkd.in/ehV-sZtu
+Dan Luu’s curated postmortem list: https://lnkd.in/emYDhdgc
+
+Databases
+https://db-engines.com/en/ranking
+https://db-engines.com/en/system/PostgreSQL
+https://db-engines.com/en/system/MongoDB
+https://db-engines.com/en/system/Redis
+https://db-engines.com/en/system/SQLite
+https://db-engines.com/en/system/Splunk
+https://db-engines.com/en/system/Neo4j
+https://db-engines.com/en/system/Prometheus
+https://db-engines.com/en/system/CockroachDB
+https://db-engines.com/en/system/Valkey
+https://db-engines.com/en/system/GemFire
+https://db-engines.com/en/system/TigerGraph
+https://db-engines.com/en/system/Oracle
+
+https://sre.google/
+https://sre.google/sre-book/table-of-contents/
+
+
+
+AI Policy
+https://github.com/django/deps/pull/128
+
+https://www.oreilly.com/
+
+https://valkey.io/
+
+https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux-10
+https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html
+
+https://noumenal.es/stack-report/towards-async-transactions-in-django/
+-->
+
 
 <!--
 https://coredispatch.xyz/
