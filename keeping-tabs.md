@@ -1,6 +1,17 @@
 # Keeping Tabs
 
 <!--
+Engineering blogs
+Netflix Tech Blog: https://lnkd.in/evhNPkE6
+Google’s SRE books: https://sre.google/books/
+Cloudflare’s blog: https://lnkd.in/eZ9KQvMN
+Stripe Engineering: https://lnkd.in/emjGn4bs
+Shopify Engineering: https://lnkd.in/eJ-dXbuS
+Uber Engineering: https://lnkd.in/euPhzWQr
+Honeycomb blog: https://www.honeycomb.io/
+Cloudflare’s status history: https://lnkd.in/ehV-sZtu
+Dan Luu’s curated postmortem list: https://lnkd.in/emYDhdgc
+
 https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux-10
 https://valkey.io/
 https://db-engines.com/en/ranking
