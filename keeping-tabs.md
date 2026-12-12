@@ -1,6 +1,30 @@
 # Keeping Tabs
 
 <!--
+https://github.com/KatherineMichel/digital-commonplace
+https://github.com/KatherineMichel/links
+
+https://github.com/KatherineMichel/organizations
+
+https://github.com/KatherineMichel/pythonic-code
+
+https://github.com/KatherineMichel/high-scalability
+https://github.com/KatherineMichel/ai-learning-notes
+https://github.com/KatherineMichel/software-architecture-and-design-patterns
+
+https://github.com/KatherineMichel/travel
+
+https://github.com/KatherineMichel/portfolio
+https://github.com/KatherineMichel/KatherineMichel
+https://github.com/KatherineMichel/personal-organization
+
+https://github.com/KatherineMichel/contacts
+https://github.com/KatherineMichel/event-resources
+https://github.com/KatherineMichel/digital-commonplace/blob/master/conferences.md
+https://github.com/KatherineMichel/event-resources/blob/master/events.md
+-->
+
+<!--
 Engineering blogs
 Netflix Tech Blog: https://lnkd.in/evhNPkE6
 Google’s SRE books: https://sre.google/books/
@@ -15,6 +39,8 @@ Dan Luu’s curated postmortem list: https://lnkd.in/emYDhdgc
 AI Policy
 https://github.com/django/deps/pull/128
 
+https://x.com/vivekgalatage
+https://djangotv.com/videos/
 https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux-10
 https://valkey.io/
 https://db-engines.com/en/ranking
@@ -44,29 +70,16 @@ https://db-engines.com/en/system/GemFire
 https://db-engines.com/en/system/TigerGraph
 https://db-engines.com/en/system/Oracle
 https://sre.google/
-
-
-https://github.com/KatherineMichel/digital-commonplace
-https://github.com/KatherineMichel/links
-
-https://github.com/KatherineMichel/organizations
-
-https://github.com/KatherineMichel/pythonic-code
-
-https://github.com/KatherineMichel/high-scalability
-https://github.com/KatherineMichel/ai-learning-notes
-https://github.com/KatherineMichel/software-architecture-and-design-patterns
-
-https://github.com/KatherineMichel/travel
-
-https://github.com/KatherineMichel/portfolio
-https://github.com/KatherineMichel/KatherineMichel
-https://github.com/KatherineMichel/personal-organization
-
-https://github.com/KatherineMichel/contacts
-https://github.com/KatherineMichel/event-resources
-https://github.com/KatherineMichel/digital-commonplace/blob/master/conferences.md
-https://github.com/KatherineMichel/event-resources/blob/master/events.md
+https://code.djangoproject.com/
+https://code.djangoproject.com/query?status=!closed&easy=1
+https://code.djangoproject.com/
+https://docs.djangoproject.com/en/dev/internals/contributing/
+https://docs.djangoproject.com/en/dev/internals/
+https://docs.djangoproject.com/en/dev/internals/deprecation/#deprecation-removed-in-6-1
+https://docs.djangoproject.com/en/dev/internals/deprecation/#django-deprecation-timeline
+https://djangotv.com/videos/djangocon-us/2027/
+https://sre.google/sre-book/table-of-contents/
+https://docs.djangoproject.com/en/6.1/releases/6.1/
 -->
 
 ## News Sites
