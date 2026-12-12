@@ -12,6 +12,9 @@ Honeycomb blog: https://www.honeycomb.io/
 Cloudflare’s status history: https://lnkd.in/ehV-sZtu
 Dan Luu’s curated postmortem list: https://lnkd.in/emYDhdgc
 
+AI Policy
+https://github.com/django/deps/pull/128
+
 https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux-10
 https://valkey.io/
 https://db-engines.com/en/ranking
