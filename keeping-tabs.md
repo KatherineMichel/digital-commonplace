@@ -59,6 +59,45 @@ https://owasp.org/www-project-top-ten/
 https://en.wikipedia.org/wiki/Post-quantum_cryptography
 -->
 
+## High Performance Trends
+
+List of Engineering Blogs
+* [Awesome List of Engineering Blogs 1](https://github.com/kilimchoi/engineering-blogs)
+* [Awesome List of Engineering Blogs 2](https://github.com/sumodirjo/engineering-blogs)
+
+* [John Crickett Engineering Blogs List](https://github.com/JohnCrickett/SystemDesign/tree/main/engineering-blogs)
+* [Zack Engineering Blogs List](https://x.com/wolfie_zack/status/1679744158313992192)
+* [Ryan L. Peterman Blog List](https://twitter.com/ryanlpeterman/status/1767634813295759523)
+
+Python Success Stories
+* [Python Success Stories](https://www.python.org/success-stories)
+
+<!--
+https://github.com/KatherineMichel/organizations
+
+https://openai.com/index/scaling-postgresql/
+https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues
+https://design.cash.app/
+-->
+
+## Whitepapers
+
+<!--
+https://read.highgrowthengineer.com/p/why-reading-whitepapers-takes-your
+-->
+
+## Free Courses
+
+* [MIT](https://ocw.mit.edu/)
+* [Stanford](https://online.stanford.edu/free-courses)
+  
+<!--
+https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&t=Engineering
+
+https://medium.com/open-learning/watch-mits-top-5-lectures-of-all-time-fa69f37e22e
+https://github.com/papers-we-love/papers-we-love/
+-->
+
 ## Priority Learning
 
 <!--
@@ -77,6 +116,19 @@ https://learning.oreilly.com/videos/red-hat-certified/9780137931521/978013793152
 https://training.linuxfoundation.org/full-catalog/
 -->
 
+## Python Books
+
+<!--
+https://learning.oreilly.com/library/view/dead-simple-python/9781098156671/c09.xhtml
+https://learning.oreilly.com/library/view/effective-python-125/9780138172398/
+https://learning.oreilly.com/library/view/python-distilled/9780134173399/
+https://learning.oreilly.com/library/view/fluent-python-2nd/9781492056348/
+https://learning.oreilly.com/library/view/high-performance-python/9781098165956/
+https://learning.oreilly.com/library/view/mastering-python/9781800207721/
+https://ehmatthes.github.io/pcc_3e/cheat_sheets/
+https://www.amazon.com/Clean-Architecture-Python-maintainable-architectural/dp/183664289X/
+https://www.amazon.com/Architecture-Patterns-Python-Domain-Driven-Microservices/dp/1492052205/
+-->
 
 ## Priority News
 
@@ -488,13 +540,45 @@ https://github.com/calfonso/rusternetes
 https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html
 -->
 
+## SRE
+
+<!--
+https://sre.google/
+https://sre.google/sre-book/table-of-contents/
+
+Ecology Chris Corriere
+Sociotechnical Platform Engineering
+https://www.youtube.com/watch?v=e_1X0pNGBMw
+Dave Snowden Keynote at DevOps Days Atlanta
+DevOps Days Dallas
+Agency x Autonomy
+What is a Platform? Cloud providers do the same thing.
+Wardley Mapping
+https://en.wikipedia.org/wiki/Wardley_map
+The Dynamics of Social Practice book
+Cynefin by Dave Snowden
+A Wardley Map of a Technical Need
+Vanilla Compost- Base Wardley Map
+Greentest- Bootstrapping & Verifying a Linux Environment
+DevOps: ICE CALMS (reducing friction to production)
+SRE: production stability (SLA, SLO, SLI, error budget)
+Site Reliability Engineering book
+Aligning DevOps and SRE Practices Across Platform Value Streams
+https://minimumcd.org/
+https://dora.dev/
+https://sre.google/books/
+Cloud Platform: DevOps Practices Map
+Cloud Platform: Reliability Practices Map
+Blameless Post-incident Reviews
+Canary releases
+Circuit breaker pattern
+Cloud spending
+-->
+
 ## More Learning
 
 <!--
 https://x.com/vivekgalatage
-
-https://sre.google/
-https://sre.google/sre-book/table-of-contents/
 
 Engineering blogs
 https://lnkd.in/p/gVaqTUdG
@@ -513,11 +597,14 @@ Dan Luu’s curated postmortem list: https://lnkd.in/emYDhdgc
 
 
 
-## PSF Community
+## Python and Django Community
 
 * [PSF Newsletters](https://us19.campaign-archive.com/home/?u=5697f493c3a48994f504d4deb&id=167eaa449b)
 
 <!--
+https://www.djangoproject.com/community/ | Django Community | Django
+https://twitter.com/djangoproject/
+
 PSF Minutes
 https://www.python.org/psf/records/board/minutes/ | PSF Meeting Minutes | Python.org
 
@@ -533,27 +620,21 @@ https://www.python.org/psf/annual-report/2022/ | 2022 PSF Annual Report | Python
 https://mailchi.mp/python/psf-nov-15542733 | Python Software Foundation - December 2022 Newsletter
 -->
 
-## Python and Django Community
+## Python and Django Developer Surveys
 
 <!--
 https://blog.jetbrains.com/pycharm/2025/08/the-state-of-python-2025/
 https://engineering.fb.com/2025/12/22/developer-tools/python-typing-survey-2025-code-quality-flexibility-typing-adoption/
-
-## Developer Survey
-
 https://survey.alchemer.com/s3/7554174/python-developers-survey-2023 | Python Developers Survey 2023
 
 Django Survey
 https://www.djangoproject.com/weblog/2023/sep/05/2023-django-developers-survey/
 https://lp.jetbrains.com/django-developer-survey-2023/ | Django Developers Survey 2023 Results
 
-## Django Official
+## Survey
 
-https://www.djangoproject.com/community/ | Django Community | Django
-https://twitter.com/djangoproject/
+https://www.jetbrains.com/lp/devecosystem-2022/ | The State of Developer Ecosystem in 2022 Infographic | JetBrains: Developer Tools for Professionals and Teams
 -->
-
-
 
 
 ## Learning
@@ -1146,44 +1227,6 @@ https://antirez.com/news/168
 
 
 <!--
-https://learning.oreilly.com/library/view/dead-simple-python/9781098156671/c09.xhtml
-https://learning.oreilly.com/library/view/effective-python-125/9780138172398/
-https://learning.oreilly.com/library/view/python-distilled/9780134173399/
-https://learning.oreilly.com/library/view/fluent-python-2nd/9781492056348/
-https://learning.oreilly.com/library/view/high-performance-python/9781098165956/
-https://learning.oreilly.com/library/view/mastering-python/9781800207721/
-https://ehmatthes.github.io/pcc_3e/cheat_sheets/
-https://www.amazon.com/Clean-Architecture-Python-maintainable-architectural/dp/183664289X/
-https://www.amazon.com/Architecture-Patterns-Python-Domain-Driven-Microservices/dp/1492052205/
-
-Software Architectures
-See list at bottom
-https://en.wikipedia.org/wiki/Portland_Pattern_Repository
-https://web.archive.org/web/20090210131143/http://hillside.net/patterns/books/Details/070.htm
-https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
-https://c2.com/ppr/
-https://c2.com/ppr/titles.html
-https://wiki.c2.com/
-https://wiki.c2.com/?StartingPoints
-https://wiki.c2.com/?PatternIndex
-https://web.archive.org/web/20060711221010/https://alistair.cockburn.us/index.php/Hexagonal_architecture
-https://wiki.c2.com/?HexagonalArchitecture
-https://wiki.c2.com/?PortsAndAdaptersArchitecture
-
-https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html
-https://www.enterpriseintegrationpatterns.com/patterns/messaging/Chapter1.html
-https://www.enterpriseintegrationpatterns.com/articles.html
-https://www.enterpriseintegrationpatterns.com/patterns/messaging/
-https://www.enterpriseintegrationpatterns.com/ramblings/eventdriven_coupling.html
-https://www.enterpriseintegrationpatterns.com/ramblings/72_eipvolumes.html
-https://www.enterpriseintegrationpatterns.com/ramblings/18_starbucks.html
-
-
-https://www.oreilly.com/videos/clean-code-fundamentals/9780134661742/
-https://exelearning.org/wiki/OttingersNaming/
--->
-
-<!--
 https://fastht.ml/
 
 Projects that are written in C
@@ -1216,6 +1259,12 @@ https://hbr.org/2023/06/to-build-a-top-performing-team-ask-for-85-effort
 https://hbr.org/2017/11/how-to-work-with-a-manipulative-person
 -->
 
+<!--
+https://www.oreilly.com/videos/clean-code-fundamentals/9780134661742/
+https://exelearning.org/wiki/OttingersNaming/
+-->
+
+
 
 ## Laws of Software Engineering
 
@@ -1228,9 +1277,35 @@ https://lawsofsoftwareengineering.com/
 https://lawsofsoftwareengineering.com/laws/fallacies-of-distributed-computing/
 -->
 
+## Enterprise Integration Patterns
+
+<!--
+https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html
+https://www.enterpriseintegrationpatterns.com/patterns/messaging/Chapter1.html
+https://www.enterpriseintegrationpatterns.com/articles.html
+https://www.enterpriseintegrationpatterns.com/patterns/messaging/
+https://www.enterpriseintegrationpatterns.com/ramblings/eventdriven_coupling.html
+https://www.enterpriseintegrationpatterns.com/ramblings/72_eipvolumes.html
+https://www.enterpriseintegrationpatterns.com/ramblings/18_starbucks.html
+-->
+
 ## Architectures
 
 <!--
+Software Architectures
+See list at bottom
+https://en.wikipedia.org/wiki/Portland_Pattern_Repository
+https://web.archive.org/web/20090210131143/http://hillside.net/patterns/books/Details/070.htm
+https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
+https://c2.com/ppr/
+https://c2.com/ppr/titles.html
+https://wiki.c2.com/
+https://wiki.c2.com/?StartingPoints
+https://wiki.c2.com/?PatternIndex
+https://web.archive.org/web/20060711221010/https://alistair.cockburn.us/index.php/Hexagonal_architecture
+https://wiki.c2.com/?HexagonalArchitecture
+https://wiki.c2.com/?PortsAndAdaptersArchitecture
+
 https://en.wikipedia.org/wiki/Hexagonal_architecture_(software)
 https://en.wikipedia.org/wiki/Adapter_pattern
 https://herbertograca.com/2017/09/14/ports-adapters-architecture/
@@ -2023,6 +2098,7 @@ https://newsletter.pragmaticengineer.com/p/how-to-be-a-10x-engineer-interview
 https://newsletter.pragmaticengineer.com/p/measuring-developer-productivity
 https://www.developing.dev/p/why-most-engineers-arent-10x-engineers
 
+
 ## Engineering
 
 https://jacobian.org/posts/ | Posts - Jacob Kaplan-Moss
@@ -2135,75 +2211,7 @@ https://github.com/mgp/book-notes/blob/master/high-scalability-notes.markdown | 
 http://highscalability.com/blog/2015/3/9/the-architecture-of-algolias-distributed-search-network.html | The Architecture of Algolia’s Distributed Search Network - High Scalability -
 -->
 
-## High Performance Trends
 
-List of Engineering Blogs
-* [Awesome List of Engineering Blogs 1](https://github.com/kilimchoi/engineering-blogs)
-* [Awesome List of Engineering Blogs 2](https://github.com/sumodirjo/engineering-blogs)
-
-* [John Crickett Engineering Blogs List](https://github.com/JohnCrickett/SystemDesign/tree/main/engineering-blogs)
-* [Zack Engineering Blogs List](https://x.com/wolfie_zack/status/1679744158313992192)
-* [Ryan L. Peterman Blog List](https://twitter.com/ryanlpeterman/status/1767634813295759523)
-
-Python Success Stories
-* [Python Success Stories](https://www.python.org/success-stories)
-
-<!--
-https://github.com/KatherineMichel/organizations
-
-https://openai.com/index/scaling-postgresql/
-https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues
-https://design.cash.app/
--->
-
-## Whitepapers
-
-<!--
-https://read.highgrowthengineer.com/p/why-reading-whitepapers-takes-your
--->
-
-## Free Courses
-
-* [MIT](https://ocw.mit.edu/)
-* [Stanford](https://online.stanford.edu/free-courses)
-  
-<!--
-https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&t=Engineering
-
-https://medium.com/open-learning/watch-mits-top-5-lectures-of-all-time-fa69f37e22e
-https://github.com/papers-we-love/papers-we-love/
--->
-
-
-<!--
-Ecology Chris Corriere
-Sociotechnical Platform Engineering
-https://www.youtube.com/watch?v=e_1X0pNGBMw
-Dave Snowden Keynote at DevOps Days Atlanta
-DevOps Days Dallas
-Agency x Autonomy
-What is a Platform? Cloud providers do the same thing.
-Wardley Mapping
-https://en.wikipedia.org/wiki/Wardley_map
-The Dynamics of Social Practice book
-Cynefin by Dave Snowden
-A Wardley Map of a Technical Need
-Vanilla Compost- Base Wardley Map
-Greentest- Bootstrapping & Verifying a Linux Environment
-DevOps: ICE CALMS (reducing friction to production)
-SRE: production stability (SLA, SLO, SLI, error budget)
-Site Reliability Engineering book
-Aligning DevOps and SRE Practices Across Platform Value Streams
-https://minimumcd.org/
-https://dora.dev/
-https://sre.google/books/
-Cloud Platform: DevOps Practices Map
-Cloud Platform: Reliability Practices Map
-Blameless Post-incident Reviews
-Canary releases
-Circuit breaker pattern
-Cloud spending
--->
 
 ## Infrastructure Books
 
@@ -4899,6 +4907,10 @@ https://pyvideo.org/djangocon-europe-2021/keynote-spreading-our-tentacles-taking
 
 
 <!--
+GitHub Mobile
+https://github.com/mobile | GitHub Mobile
+
+
 AWS Global Certification Community
 https://aws-certification.influitive.com/forum/
 
@@ -4911,11 +4923,6 @@ https://www.facebook.com/groups/1837425689806040/ | Kansas Art Club | Facebook
 https://twitter.com/paltman/status/1463686890494824464 | Patrick Altman on Twitter: "While I was doing some @pinaxproject work today, I decided to build some composite @GitHub Actions and I love how short and concise it leaves the individual app repos which will help maintain uniformity across 60 repos (once we get to them all). https://t.co/05OoyAREw1" / Twitter
 
 https://github.com/pinax/pinax-stripe/discussions/645 | What's Next · Discussion #645 · pinax/pinax-stripe
-
-
-GitHub Mobile
-https://github.com/mobile | GitHub Mobile
-
 
 ## CockroachDB University
 
@@ -4987,10 +4994,6 @@ https://autotranslucence.wordpress.com/2018/03/30/becoming-a-magician/ | Becomin
 https://twitter.com/IAmAdamRobinson/status/1084121328192434176 | Adam Robinson on Twitter: "LISTEN UP! The FORMULA to master ANYTHING (whether athletic, social, SELF-mastery skills) = (1) rehearsing (= mindful effort) + (2) CONTINUAL experimenting (= mindful ADJUSTING efforts). SO, MOST IMPORTANT SKILL of ALL? MINDFULNESS (= AWARENESS, esp. self-awareness)."
 
 
-
-## Survey
-
-https://www.jetbrains.com/lp/devecosystem-2022/ | The State of Developer Ecosystem in 2022 Infographic | JetBrains: Developer Tools for Professionals and Teams
 
 ## Mobile
 
