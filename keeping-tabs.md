@@ -1,25 +1,53 @@
 # Keeping Tabs
 
-## Travel
-
-* [Wichita Community Foundation](https://twitter.com/WichitaCF)
-* [Wichita By E.B.](https://www.wichitabyeb.com/)
-* [One Delightful Life](https://onedelightfullife.com/)
-
 <!--
-https://www.amazontours.com/na/onsite
+https://www.techtalksweekly.io/p/100-most-watched-software-engineering-talks-of-2025
+https://www.techtalksweekly.io/p/50-most-watched-software-engineering
 
-https://twitter.com/wichitalifeict/status/1465314972527996941 | https://twitter.com/wichitalifeict/status/1465314972527996941
+https://cursor.com/blog/git-at-any-scale
 
-https://www.wichitabyeb.com/2021/12/100-best-things-wichita.html | The 100 Best Things to Do in Wichita | Wichita By E.B.
-
-https://www.facebook.com/KansasTravel/posts/4215208858502223 | Kansas Travel at KansasTravel.org - Posts | Facebook
+https://antirez.com/news/168
 -->
 
-## Alumni
 
-* [Pitt State Alumni](https://www.pittstate.edu/alumni/events/index.html)
-* [Lancaster University Alumni London](https://www.facebook.com/groups/LancasterUniversityAlumniLondon/)
+<!--
+https://fastht.ml/
+
+Projects that are written in C
+https://x.com/iyoushetwt/status/1993006022991266150
+
+Frameworks
+https://indieweb.social/@adamghill/115238440259419406
+
+
+https://sarah.dev/writing
+https://x.com/sarah_edo
+
+
+https://web.stanford.edu/class/cs253/
+https://www.youtube.com/playlist?list=PL1y1iaEtjSYiiSGVlL1cHsXN_kvJOOhu-
+https://www.linkedin.com/posts/feross_we-partnered-with-openjs-foundation-to-share-7356745693455138818-TtZu/
+https://openjsf.org/blog/openjs-free-course-intro-to-javascript-security
+https://training.linuxfoundation.org/training/introduction-to-javascript-security-lfs184
+
+https://medium.com/the-guy-wire/making-memories-with-redis-typescript-and-llms-da2941f752fc
+
+Working backwards at Amazon
+https://x.com/hnshah/status/1778445009399984217
+
+https://web.archive.org/web/20260107205705/https://www.sauviac.net/projects/converged-workload/index.html
+
+https://ubuntu.com/blog/documentation-development-and-design-for-technical-authors
+
+https://hbr.org/2023/06/to-build-a-top-performing-team-ask-for-85-effort
+https://hbr.org/2017/11/how-to-work-with-a-manipulative-person
+-->
+
+<!--
+https://www.oreilly.com/videos/clean-code-fundamentals/9780134661742/
+https://exelearning.org/wiki/OttingersNaming/
+-->
+
 
 
 <!--
@@ -47,609 +75,47 @@ https://github.com/KatherineMichel/event-resources/blob/master/events.md
 -->
 
 <!--
-## Security
+## Social
 
-https://www.jpmorganchase.com/about/technology/blog/2026-tech-trends
-https://www.jpmorganchase.com/about/technology/blog/fortifying-the-enterprise-10-actions-to-take-now-for-ai-ready-cyber-resilience
-https://en.wikipedia.org/wiki/Zero_trust_architecture
-https://www.businessinsider.com/jpmorgan-objectives-software-engineers-developers-boost-productivity-ai-2026-3
+https://talkpython.fm/episodes/show/390/mastodon-for-python-devs | Episode #390 Mastodon for Python Devs - [Talk Python To Me Podcast]
 
-https://www.cve.org/
-https://owasp.org/www-project-top-ten/
-https://en.wikipedia.org/wiki/Post-quantum_cryptography
+## Find People
+
+https://linktr.ee/
+
+https://www.linkedin.com/feed/ | (1) Feed | LinkedIn
+https://www.linkedin.com/notifications/?filter=all | (1) Notifications | LinkedIn
+
+https://twitter.com/home | Home / Twitter
+https://twitter.com/KatiMichel/following | https://twitter.com/KatiMichel/following
+https://www.facebook.com/katherine.michel.5 | Katherine Michel | Facebook
+https://fosstodon.org/notifications | Notifications - Fosstodon
+https://fosstodon.org/@kati | kati (@kati@fosstodon.org) - Fosstodon
+https://snort.social/posts | snort.social - Nostr interface
+https://snort.social/p/npub16qh2afyw526q3zynltgmr9jtyt8z9sxzeamdspypk8vyj4aftxwqxuylxh | Snort - Katherine Michel's Profile
+https://www.youtube.com/ | (185) YouTube
 -->
 
-## High Performance Trends
+## Travel
 
-List of Engineering Blogs
-* [Awesome List of Engineering Blogs 1](https://github.com/kilimchoi/engineering-blogs)
-* [Awesome List of Engineering Blogs 2](https://github.com/sumodirjo/engineering-blogs)
-
-* [John Crickett Engineering Blogs List](https://github.com/JohnCrickett/SystemDesign/tree/main/engineering-blogs)
-* [Zack Engineering Blogs List](https://x.com/wolfie_zack/status/1679744158313992192)
-* [Ryan L. Peterman Blog List](https://twitter.com/ryanlpeterman/status/1767634813295759523)
-
-Python Success Stories
-* [Python Success Stories](https://www.python.org/success-stories)
+* [Wichita Community Foundation](https://twitter.com/WichitaCF)
+* [Wichita By E.B.](https://www.wichitabyeb.com/)
+* [One Delightful Life](https://onedelightfullife.com/)
 
 <!--
-https://github.com/KatherineMichel/organizations
+https://www.amazontours.com/na/onsite
 
-https://openai.com/index/scaling-postgresql/
-https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues
-https://design.cash.app/
+https://twitter.com/wichitalifeict/status/1465314972527996941 | https://twitter.com/wichitalifeict/status/1465314972527996941
+
+https://www.wichitabyeb.com/2021/12/100-best-things-wichita.html | The 100 Best Things to Do in Wichita | Wichita By E.B.
+
+https://www.facebook.com/KansasTravel/posts/4215208858502223 | Kansas Travel at KansasTravel.org - Posts | Facebook
 -->
 
-## More Learning
+## Alumni
 
-<!--
-Engineering blogs
-https://lnkd.in/p/gVaqTUdG
-https://netflixtechblog.com/
-Netflix Tech Blog: https://lnkd.in/evhNPkE6
-Google’s SRE books: https://sre.google/books/
-Cloudflare’s blog: https://lnkd.in/eZ9KQvMN
-Stripe Engineering: https://lnkd.in/emjGn4bs
-Shopify Engineering: https://lnkd.in/eJ-dXbuS
-Uber Engineering: https://lnkd.in/euPhzWQr
-Honeycomb blog: https://www.honeycomb.io/
-Cloudflare’s status history: https://lnkd.in/ehV-sZtu
-Dan Luu’s curated postmortem list: https://lnkd.in/emYDhdgc
--->
-
-## Whitepapers
-
-<!--
-https://read.highgrowthengineer.com/p/why-reading-whitepapers-takes-your
--->
-
-## Free Courses
-
-* [MIT](https://ocw.mit.edu/)
-* [Stanford](https://online.stanford.edu/free-courses)
-  
-<!--
-https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&t=Engineering
-
-https://medium.com/open-learning/watch-mits-top-5-lectures-of-all-time-fa69f37e22e
-https://github.com/papers-we-love/papers-we-love/
--->
-
-## Priority Learning
-
-<!--
-https://x.com/vivekgalatage
-
-https://www.oreilly.com/
-
-https://learning.oreilly.com/course/linux-fundamentals-2nd/9780137929313/
-
-Sander van Vugt
-Red Hat Certified System Administrator (RHCSA) RHEL 9
-https://learning.oreilly.com/course/red-hat-certified/9780137931521/
-Red Hat Certified Engineer (RHCE) EX294, 2nd Edition
-https://learning.oreilly.com/course/red-hat-certified/9780138271657/
-
-https://learning.oreilly.com/videos/red-hat-certified/9780137931521/9780137931521-RHL9_02_05_01/
-
-https://training.linuxfoundation.org/full-catalog/
--->
-
-## Python Books
-
-<!--
-https://learning.oreilly.com/library/view/dead-simple-python/9781098156671/c09.xhtml
-https://learning.oreilly.com/library/view/effective-python-125/9780138172398/
-https://learning.oreilly.com/library/view/python-distilled/9780134173399/
-https://learning.oreilly.com/library/view/fluent-python-2nd/9781492056348/
-https://learning.oreilly.com/library/view/high-performance-python/9781098165956/
-https://learning.oreilly.com/library/view/mastering-python/9781800207721/
-https://ehmatthes.github.io/pcc_3e/cheat_sheets/
-https://www.amazon.com/Clean-Architecture-Python-maintainable-architectural/dp/183664289X/
-https://www.amazon.com/Architecture-Patterns-Python-Domain-Driven-Microservices/dp/1492052205/
--->
-
-## Priority News
-
-## Python and Django News
-
-* [Python Insider](https://blog.python.org/)
-  
-* [Django News](https://django-news.com/)
-* [Django Blog](https://www.djangoproject.com/weblog)
-* [Django Announcements](https://groups.google.com/forum/#!forum/django-announce)
-
-<!--
-https://web.archive.org/web/20210806030624/https://news.python.sc/?p=0
--->
-
-## Python and Django New Releases, Release Notes, and DEPs
-
-Python Development
-* [CPython GitHub](https://github.com/python/cpython)
-* [PEPs](https://peps.python.org/) and [PEPs GitHub](https://github.com/python/peps)
-* [Issues GitHub](https://github.com/python/cpython/issues)
-
-Django Development
-* [Django GitHub](https://github.com/django/django)
-* [DEPs GitHub](https://github.com/django/deps/)
-* [Issue Tracker](https://code.djangoproject.com/)
-
-Python Security News
-* [PyPI Blog](https://blog.pypi.org/)
-* [Seth Larson](https://sethmlarson.dev/)
-
-
-<!--
-https://code.djangoproject.com/query?status=!closed&easy=1
-
-Workgroups
-https://github.com/capi-workgroup | capi-workgroup
-
-AI Policy
-https://github.com/django/deps/pull/128
-
-
-https://coredispatch.xyz/
-https://coredispatch.xyz/editions/2
-
-Django Fellow Reports
-https://forum.djangoproject.com/c/internals/5
-https://noumenal.es/stack-report/towards-async-transactions-in-django/
-
-
-* [What's New Changelog](https://docs.python.org/dev/whatsnew/changelog.html#changelog)
-
-https://docs.python.org/3/whatsnew/index.html
-https://docs.python.org/3.16/whatsnew/3.16.html
-
-https://docs.djangoproject.com/en/6.1/releases/
-https://docs.djangoproject.com/en/6.1/releases/6.1/
-https://docs.djangoproject.com/en/dev/internals/deprecation/#deprecation-removed-in-6-1
-https://docs.djangoproject.com/en/dev/internals/deprecation/#django-deprecation-timeline
-
-https://docs.djangoproject.com/en/dev/internals/
-https://docs.djangoproject.com/en/dev/internals/contributing/
-
-https://forum.djangoproject.com/
-
-https://www.djangoproject.com/foundation/teams/
--->
-
-<!--
-## Python Roadmap
-
-### Python Discussion
-
-https://discuss.python.org/
-https://discuss.python.org/latest | (7) Latest topics - Discussions on Python.org
-https://discuss.python.org/c/core-dev/23 | Latest Core Development topics - Discussions on Python.org
-
-### Python Core
-
-Python Language Summit and Python Core Dev Sprint
-
-### Language Summit
-
-https://discuss.python.org/t/announcing-the-python-language-summit-2022-blog-posts/15682 | Announcing the Python Language Summit 2022 blog posts - Core Development - Discussions on Python.org
--->
-
-## Django Official Roadmap and Versions
-
-Supported Versions
-* [Supported Versions](https://www.djangoproject.com/download/#supported-versions)
-
-<!--
-## Django Roadmap
-
-https://code.djangoproject.com/wiki/Version5.1Roadmap | Version5.1Roadmap – Django
-
-https://django-release-cycle.glitch.me/
-https://jefftriplett.com/django-release-cycle/
-https://twitter.com/webology/status/1235628234148110336
-
-## Django Roadmap
-
-Django on the Med/Roadmaps
-https://djangomed.eu/
-https://buttondown.com/django-on-the-med/archive/django-on-the-med-is-back/
-https://forum.djangoproject.com/t/informal-roadmap-retrospective-workshops-for-django/26835
-https://www.paulox.net/2024/01/19/my-django-roadmap-ideas/
-https://dev.to/adamghill/django-roadmap-2024-2ocn
-https://www.better-simple.com/django/2024/01/25/informal-django-roadmap/ | Informal Django Roadmap Ideas for 2024 · Better Simple
--->
-
-## Python Feature Roundups
-
-<!--
-## Python 3.13
-
-https://docs.python.org/3.13/whatsnew/3.13.html | What’s New In Python 3.13 — Python 3.13.0b1 documentation
-
-https://realpython.com/python38-new-features/
-https://realpython.com/python37-new-features/ | Cool New Features in Python 3.7 – Real Python
-https://realpython.com/python-news-july-2021/ | Python News: What's New From July 2021? – Real Python
-https://realpython.com/python-news-march-2021/ | Python News: What's New From March 2021? – Real Python
-https://learndjango.com/tutorials/whats-new-django-31 | What's New in Django 3.1? | LearnDjango.com
-
-https://savannah.dev/posts/the-coolest-feature-in-314/
--->
-
-## Django Feature Roundups
-
-<!--
-## Django New Release
-
-Django 5.0
-https://twitter.com/AdamChainz/status/1728016504656970004 | Adam Johnson on X: "In #Django 5.1, test client methods will have a new query_params parameter to simplify adding URL query parameters. Thanks to Tom Carrick for the PR, @carlton, David Sanders and @felixxm for reviewing, and everyone who participated in the forum discussion. https://t.co/xM4btkp54d" / X
-
-DRF, Wagtail
-
-Encode
-http://www.encode.io/reports/november-2017 | http://www.encode.io/reports/november-2017
-https://twitter.com/_tomchristie/status/1256210735056785409
--->
-
-<!--
-## Python Releases
-
-New Releases and Pre-Releases
-* [Python Downloads](https://www.python.org/downloads)
-* [Python Pre-Releases](https://www.python.org/download/pre-releases/)
-
-Release Schedules
-* [PEP 537- Python 3.7 Release Schedule](https://www.python.org/dev/peps/pep-0537)
-
-<!--
-https://www.python.org/dev/peps/pep-0596/ | PEP 596 -- Python 3.9 Release Schedule | Python.org
-
-https://python-release-cycle.glitch.me/ | Python Release Cycle
-
-## Python Dev
-
-https://peps.python.org/pep-0101/ | PEP 101 – Doing Python Releases 101 | peps.python.org
-https://devguide.python.org/developer-workflow/development-cycle/index.html | Development cycle
-https://www.youtube.com/watch?v=PGZPSWZSkJI&t=2s | (17) Python 3.11 Release - YouTube
--->
-
-## PEPs and PRs
-
-<!--
-https://peps.python.org/pep-0684/ | PEP 684 – A Per-Interpreter GIL | peps.python.org
-https://discuss.python.org/t/pep-778-supporting-symlinks-in-wheels/53824/8 | PEP 778: Supporting Symlinks in Wheels - Packaging / Standards - Discussions on Python.org
-https://github.com/python/peps/pull/3786 | PEP 778: Add initial text and reserve 777 by ethanhs · Pull Request #3786 · python/peps
-
-https://github.com/vinayak-mehta/python-peps-graph
-
-http://python-peps-graph.glitch.me/ | Python PEPs Graph
--->
-
-## DEPs and PRs
-
-<!--
-https://github.com/django/deps/pulls?q=is%3Apr+is%3Aclosed | Pull requests · django/deps
-
-https://www.djangoproject.com/weblog/2024/may/29/django-enhancement-proposal-14-background-workers/ | Django Enhancement Proposal 14: Background Workers | Weblog | Django
-https://github.com/RealOrangeOne/django-tasks | RealOrangeOne/django-tasks: A reference implementation and backport of background workers and tasks in Django
-https://github.com/wagtail/rfcs/pull/72 | RFC 72: Background workers by RealOrangeOne · Pull Request #72 · wagtail/rfcs
-
-https://forum.djangoproject.com/t/steering-council-vote-on-background-tasks-dep-14/31131 | Steering Council vote on Background Tasks DEP 14 - Django Internals - Django Forum
-https://github.com/django/deps/pull/86/files | Background workers by RealOrangeOne · Pull Request #86 · django/deps
-https://github.com/RealOrangeOne | RealOrangeOne (Jake Howard)
-https://mail.google.com/mail/u/0/#inbox/FMfcgzQVwnZmjDbqkLBjVTXCTfjQdzdH | Django News - DEP 14 (Background Workers) Approved! - kthrnmichel@gmail.com - Gmail
--->
-
-
-## Valkey
-
-<!--
-https://valkey.io/
-https://valkey.io/blog/
-https://valkey.io/download/releases/
-https://github.com/valkey-io/valkey/releases
-
-Valkey News
-https://valkey-demo.oursqlcommunity.org/
--->
-
-## More Releases
-
-<!--
-https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux-10
-https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html
-
-RedHat and Ansible
-https://x.com/RedHat
-https://forum.ansible.com/t/the-bullhorn-225/45736
-
-https://git-scm.com/ | Git
-https://github.blog/
--->
-
-## Databases and Caching
-
-<!--
-DB-Engines Ranking
-https://db-engines.com/en/ranking
-
-https://en.wikipedia.org/wiki/In-memory_database
-
-Databases
-https://db-engines.com/en/system/PostgreSQL
-https://db-engines.com/en/system/SQLite
-https://db-engines.com/en/system/Oracle
-https://db-engines.com/en/system/MySQL
-https://db-engines.com/en/system/MariaDB
-
-https://db-engines.com/en/system/Valkey
-https://db-engines.com/en/system/Redis
-
-https://db-engines.com/en/system/GemFire
-https://db-engines.com/en/system/MongoDB
-https://db-engines.com/en/system/Neo4j
-https://db-engines.com/en/system/TigerGraph
-
-https://db-engines.com/en/system/Splunk
-https://db-engines.com/en/system/Prometheus
-https://db-engines.com/en/system/CockroachDB
--->
-
-
-## Python and Django Learning
-
-<!--
-https://realpython.com/ref/glossary/
-https://realpython.com/ref/glossary/encapsulation/
-https://realpython.com/ref/glossary/polymorphism/
-
-https://www.youtube.com/djangoconus
-https://www.youtube.com/@DjangoConUS/videos
-https://djangotv.com/videos/
-https://djangotv.com/videos/djangocon-us/2027/
-https://djangotv.com/videos/djangocon-us/2026/whats-new-in-postgres-18-19-with-elizabeth-christensen/
-https://djangotv.com/videos/djangocon-us/2026/the-django-uuid-story-with-paolo-melchiorre/
--->
-
-<!--
-https://www.youtube.com/@PythonMorsels/videos
-
-https://realpython.com/
-https://www.youtube.com/@realpython
-
-https://realpython.com/python-news-june-2026/
-https://realpython.com/python-news-november-2025/
-
-https://testdriven.io/blog/
-https://testautomationu.applitools.com/
-https://testing.googleblog.com/2007/01/introducing-testing-on-toilet.html
-https://testing.googleblog.com/2014/07/testing-on-toilet-dont-put-logic-in.html
--->
-
-<!--
-https://simonwillison.net/
-https://github.com/simonw?tab=repositories
-
-https://www.linkedin.com/in/moshezadka/
-
-https://x.com/PajosTM/status/2041961412050780639
-
-https://gvanrossum.github.io/interviews/index.html
-https://archive.computerhistory.org/resources/access/text/2018/07/102738761-05-01-acc.pdf
-https://www.computerhistory.org/collections/catalog/102738720/
-
-Guido
-https://github.blog/developer-skills/programming-languages-and-frameworks/why-developers-still-flock-to-python-guido-van-rossum-on-readability-ai-and-the-future-of-programming/
-
-PSF
-https://pyfound.blogspot.com/2026/05/strategic-planning-at-psf.html
-https://pyfound.blogspot.com/2025/10/connecting-the-dots.html
-
-https://mikefisher.substack.com/p/you-cant-fake-belonging
-https://fosstodon.org/@frank@frankwiles.social/116621522089962788
-
-https://2i2c.org/blog/czi-retrospective/
-https://newsroom.arm.com/blog/how-the-python-software-foundation-future-proofed-its-infrastructure-with-arm
-https://anweshadas.in/cra-stewarship-in-ansible-project/
-
-https://blog.python.org/2026/03/cpython-codebase-growth/
-https://gvanrossum.github.io/interviews/ThomasWouters.html
-https://gvanrossum.github.io/interviews/index.html
-
-https://hugovk.dev/blog/2026/faster-pillow
-
-
-
-https://adamj.eu/tech/2025/12/03/django-whats-new-6.0/
-https://adamj.eu/tech/2026/04/03/python-introducing-profiling-explorer/
-https://adamj.eu/tech/2026/01/14/python-introducing-tprof/
-https://adamj.eu/tech/2025/09/22/introducing-django-watchfiles/
-https://adamj.eu/tech/2025/11/11/boost-your-github-dx-out-now/
-https://adamchainz.gumroad.com/l/byghdx
-https://adamj.eu/tech/2026/01/29/django-profile-memray
-https://adamj.eu/tech/2026/07/22/introducing-django-crawl/
-https://adamj.eu/tech/2026/04/20/django-python-3.14-incremental-gc/
-
-https://bernat.tech/
-https://bernat.tech/posts/pytexas-2026-recap/
-https://bernat.tech/posts/securing-python-supply-chain/
-
-https://veldakiara.com/
-https://prelude.tech/
-https://kjaymiller.com/blog/using-ai-to-consider-the-options.html
-
-First Steps in Django Web Development: Applied Examples from Behavioural Research
-https://osf.io/preprints/psyarxiv/xrm5w_v2
-
-
-Julie
-https://jvns.ca/blog/2026/07/21/more-nice-django-things/
-https://jvns.ca/blog/2026/01/27/some-notes-on-starting-to-use-django/
-
-Surveys
-https://blog.jetbrains.com/pycharm/2025/10/the-state-of-django-2025/
-https://lp.jetbrains.com/django-developer-survey-2025/
-https://www.reddit.com/r/django/comments/1ohlesf/the_state_of_django_2025_is_here_4600_developers/
-
-Django Project
-https://www.djangoproject.com/weblog/2025/nov/02/five-ways-to-discover-django-packages/
-https://www.djangoproject.com/weblog/2026/apr/16/new-technical-governance-request-for-community-fee/
-https://www.djangoproject.com/weblog/2025/nov/19/twenty-years-of-django-releases/
-https://www.djangoproject.com/weblog/2026/feb/04/recent-trends-security-team/
-https://www.djangoproject.com/weblog/2026/jun/25/how-the-django-software-foundation-became-a-cna/
-https://docs.djangoproject.com/en/dev/internals/contributing/
-https://www.djangoproject.com/weblog/2025/aug/09/django-accessibility-contributing-guide/
-https://forum.djangoproject.com/t/official-django-skills-for-llms/45563
-
-
-https://noumenal.es/posts/running-django-main/O2x/
-https://buttondown.com/carlton/archive/an-annual-release-cycle-for-django/
-
-https://djangotv.com/videos/djangocon-europe/2025/djangocon-europe-2025-how-we-make-decisions-in-django/
-https://softwarecrafts.co.uk/100-words/day-297
-
-https://www.better-simple.com/django/2025/11/03/updated-debug-tutorial/
-https://lincolnloop.com/blog/how-a-single-test-revealed-a-bug-in-django-60/
-
-https://github.com/HackSoftware/Django-Styleguide
-https://www.django-antipatterns.com/
-https://www.django-rapid-architecture.org/
-https://corgea.com/learn/django-security-best-practices-a-comprehensive-guid-for-software-engineers
-
-https://github.com/jefftriplett/django-startproject
-
-https://github.com/wsvincent/django-hello-world
-https://wsvincent.com/deploying-web-apps-in-2026/
-
-
-https://www.youtube.com/watch?v=j0cLwyChYOQ
-https://www.youtube.com/watch?v=yyX0QoUzoE4
-
-https://www.better-simple.com/lunch-talks/2026/05/28/async-django/
-https://engineering.kraken.tech/news/2026/01/12/using-django-async.html
-
-
-Background Tasks
-https://x.com/djangoproject/status/1969360719000060143
-https://theorangeone.net/posts/django-dot-tasks-exists/
-https://www.better-simple.com/django/2026/05/06/using-django-tasks-in-production
-https://roam.be/notes/2025/a-first-look-at-djangos-new-background-tasks
-
-
-https://www.farhana.li/blog/my-gsoc25-journey-django
-https://forum.djangoproject.com/t/gsoc-2026-implementing-a-formal-experimental-api-framework-for-django-core/45158
-
-
-https://wagtail.org/blog/the-1000-most-popular-django-packages/
-https://learndjango.com/tutorials/20-django-packages-i-use-every-project
-https://alldjango.com/articles/essential-django-packages
-https://medium.com/@marcnealer/10-libraries-for-django-projects-04d6ea4c0370
-
-https://django-ninja.dev/
-https://github.com/vitalik/django-ninja
-https://github.com/dj-bolt/django-bolt
-https://www.youtube.com/watch?v=Pukr-fT4MFY
-https://github.com/dj-bolt/django-bolt/discussions/197
-https://www.caktusgroup.com/blog/2026/04/27/django-bolt-easy-pydanticai-streaming
-https://www.youtube.com/watch?v=hp4V6dy5rLg&t=7s
-https://dzone.com/articles/fastapi-django-hybrid-stack
-https://www.david-dahan.com/blog/10-reasons-i-stick-to-django?utm_source=django-news-newsletter&utm_medium=email&utm_campaign=django-504-bugfix-release
-https://django-q2.readthedocs.io/en/master/
-http://linkedin.com/posts/william-s-vincent_should-django-q2-to-be-added-to-django-core-ugcPost-7381570427892056064-Tn0U/
-
-https://dev.to/mongodb/build-a-task-manager-with-django-mongodb-backend-5hd3
--->
-
-<!--
-Rust
-https://rustconf2026.sched.com/list/simple
-https://doc.rust-lang.org/book/
-https://doc.rust-lang.org/nomicon/intro.html
-https://blog.rust-lang.org/2025/11/17/launching-the-2025-state-of-rust-survey/
-https://github.com/yugr/rust-slides/
-https://thenewstack.io/rust-goes-mainstream-in-the-linux-kernel/
-https://lore.kernel.org/git/20250904-b4-pks-rust-breaking-change-v1-0-3af1d25e0be9@pks.im/
-Rust re-writes
-https://github.com/malisper/pgrust
-https://github.com/calfonso/rusternetes
-https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html
--->
-
-## SRE
-
-<!--
-https://sre.google/
-https://sre.google/sre-book/table-of-contents/
-
-Ecology Chris Corriere
-Sociotechnical Platform Engineering
-https://www.youtube.com/watch?v=e_1X0pNGBMw
-Dave Snowden Keynote at DevOps Days Atlanta
-DevOps Days Dallas
-Agency x Autonomy
-What is a Platform? Cloud providers do the same thing.
-Wardley Mapping
-https://en.wikipedia.org/wiki/Wardley_map
-The Dynamics of Social Practice book
-Cynefin by Dave Snowden
-A Wardley Map of a Technical Need
-Vanilla Compost- Base Wardley Map
-Greentest- Bootstrapping & Verifying a Linux Environment
-DevOps: ICE CALMS (reducing friction to production)
-SRE: production stability (SLA, SLO, SLI, error budget)
-Site Reliability Engineering book
-Aligning DevOps and SRE Practices Across Platform Value Streams
-https://minimumcd.org/
-https://dora.dev/
-https://sre.google/books/
-Cloud Platform: DevOps Practices Map
-Cloud Platform: Reliability Practices Map
-Blameless Post-incident Reviews
-Canary releases
-Circuit breaker pattern
-Cloud spending
--->
-
-
-
-## Python and Django Community
-
-* [PSF Newsletters](https://us19.campaign-archive.com/home/?u=5697f493c3a48994f504d4deb&id=167eaa449b)
-
-<!--
-https://www.djangoproject.com/community/ | Django Community | Django
-https://twitter.com/djangoproject/
-
-PSF Minutes
-https://www.python.org/psf/records/board/minutes/ | PSF Meeting Minutes | Python.org
-
-https://www.python.org/community/lists/ | Mailing Lists | Python.org
-https://mail.python.org/mailman/listinfo | mail.python.org Mailing Lists
-https://mail.python.org/archives/ | Mailman 3 Available lists - python.org
-
-PSF Community links
-https://pyfound.blogspot.com/2022/11/where-is-psf.html | Python Software Foundation News: Where is the PSF?
-
-https://www.python.org/psf/annual-report/2022/ | 2022 PSF Annual Report | Python Software Foundation
-
-https://mailchi.mp/python/psf-nov-15542733 | Python Software Foundation - December 2022 Newsletter
--->
-
-## Python and Django Developer Surveys
-
-<!--
-https://blog.jetbrains.com/pycharm/2025/08/the-state-of-python-2025/
-https://engineering.fb.com/2025/12/22/developer-tools/python-typing-survey-2025-code-quality-flexibility-typing-adoption/
-https://survey.alchemer.com/s3/7554174/python-developers-survey-2023 | Python Developers Survey 2023
-
-Django Survey
-https://www.djangoproject.com/weblog/2023/sep/05/2023-django-developers-survey/
-https://lp.jetbrains.com/django-developer-survey-2023/ | Django Developers Survey 2023 Results
-
-## Survey
-
-https://www.jetbrains.com/lp/devecosystem-2022/ | The State of Developer Ecosystem in 2022 Infographic | JetBrains: Developer Tools for Professionals and Teams
--->
-
+* [Pitt State Alumni](https://www.pittstate.edu/alumni/events/index.html)
+* [Lancaster University Alumni London](https://www.facebook.com/groups/LancasterUniversityAlumniLondon/)
 
 ## Learning
 
@@ -1062,7 +528,6 @@ Aaron Francis Keynote
 https://www.youtube.com/watch?v=pLyWLx0LGPA&list=PL2IJSbMPQuiMYQi5gqOvbFwFiry2fFSkW&index=115
 -->
 
-
 ### Linux and Red Hat
 <!--
 https://events.linuxfoundation.org/
@@ -1133,1848 +598,613 @@ https://github.com/tigergraph
 -->
 
 
+## High Performance Trends
 
+List of Engineering Blogs
+* [Awesome List of Engineering Blogs 1](https://github.com/kilimchoi/engineering-blogs)
+* [Awesome List of Engineering Blogs 2](https://github.com/sumodirjo/engineering-blogs)
+
+* [John Crickett Engineering Blogs List](https://github.com/JohnCrickett/SystemDesign/tree/main/engineering-blogs)
+* [Zack Engineering Blogs List](https://x.com/wolfie_zack/status/1679744158313992192)
+* [Ryan L. Peterman Blog List](https://twitter.com/ryanlpeterman/status/1767634813295759523)
+
+Python Success Stories
+* [Python Success Stories](https://www.python.org/success-stories)
 
 <!--
-## Public Speaker
+https://github.com/KatherineMichel/organizations
 
-https://nnja.medium.com/the-ultimate-guide-to-memorable-tech-talks-part-1-an-introduction-771811787338 | The Ultimate Guide To Memorable Tech Talks — Part 1: An Introduction | by Nina Zakharenko | Medium
-https://nnja.medium.com/the-ultimate-guide-to-memorable-tech-talks-part-3-writing-a-conference-proposal-or-cfp-7481aba78aa5 | The Ultimate Guide To Memorable Tech Talks — Part 3: Writing a Conference Proposal (or CFP) | by Nina Zakharenko | Medium
-https://sumo.com/kickass-headline-generator/ | Kickass Headline Generator for Increasing Conversions
-https://sumo.com/stories/headline-formulas | 51 Headline Formulas To Skyrocket Conversions (And Where To Use Them)
+https://openai.com/index/scaling-postgresql/
+https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues
+https://design.cash.app/
+-->
+
+## More Learning
+
+<!--
+Engineering blogs
+https://lnkd.in/p/gVaqTUdG
+https://netflixtechblog.com/
+Netflix Tech Blog: https://lnkd.in/evhNPkE6
+Google’s SRE books: https://sre.google/books/
+Cloudflare’s blog: https://lnkd.in/eZ9KQvMN
+Stripe Engineering: https://lnkd.in/emjGn4bs
+Shopify Engineering: https://lnkd.in/eJ-dXbuS
+Uber Engineering: https://lnkd.in/euPhzWQr
+Honeycomb blog: https://www.honeycomb.io/
+Cloudflare’s status history: https://lnkd.in/ehV-sZtu
+Dan Luu’s curated postmortem list: https://lnkd.in/emYDhdgc
+-->
+
+## Whitepapers
+
+<!--
+https://read.highgrowthengineer.com/p/why-reading-whitepapers-takes-your
+-->
+
+## Free Courses
+
+* [MIT](https://ocw.mit.edu/)
+* [Stanford](https://online.stanford.edu/free-courses)
+  
+<!--
+https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&t=Engineering
+
+https://medium.com/open-learning/watch-mits-top-5-lectures-of-all-time-fa69f37e22e
+https://github.com/papers-we-love/papers-we-love/
 -->
 
 <!--
-## IDE
-
-Intellij
-
 ## Security
 
-Security
-https://github.com/drduh/macOS-Security-and-Privacy-Guide 
+https://www.jpmorganchase.com/about/technology/blog/2026-tech-trends
+https://www.jpmorganchase.com/about/technology/blog/fortifying-the-enterprise-10-actions-to-take-now-for-ai-ready-cyber-resilience
+https://en.wikipedia.org/wiki/Zero_trust_architecture
+https://www.businessinsider.com/jpmorgan-objectives-software-engineers-developers-boost-productivity-ai-2026-3
 
-https://twitter.com/0xAsm0d3us/status/1685311449210781696 | Devansh (⚡, 🥷) on Twitter: "This repo tries to explain complex security vulnerabilities in simple terms that even a five-year-old can understand! https://t.co/6EEcdgFlTc https://t.co/gBK81Y9gVR" / X
-https://github.com/devanshbatham/Vulnerabilities-Unmasked | devanshbatham/Vulnerabilities-Unmasked: This repo tries to explain complex security vulnerabilities in simple terms that even a five-year-old can understand!
-
-https://edu.chainguard.dev/chainguard/chainguard-images/images-compared/ | Comparison of Vulnerabilities in Container Images — Chainguard Academy
+https://www.cve.org/
+https://owasp.org/www-project-top-ten/
+https://en.wikipedia.org/wiki/Post-quantum_cryptography
 -->
+
+## SRE
 
 <!--
-https://access.redhat.com/support/policy/updates/errata
+https://sre.google/
+https://sre.google/sre-book/table-of-contents/
 
-## JetBrains
-
-https://www.linkedin.com/company/jetbrains/ | JetBrains: Overview | LinkedIn
-https://blog.jetbrains.com/idea/2020/03/profiling-tools-and-intellij-idea-ultimate/ | Profiling Tools and IntelliJ IDEA Ultimate | The IntelliJ IDEA Blog
-
-## Git
-
-https://github.blog/2023-11-20-highlights-from-git-2-43/ | Highlights from Git 2.43 - The GitHub Blog
-
-https://github.com/DanielJSottile/programming-notes/blob/master/notes.md
-
-https://git-scm.com/docs | Git - Reference
-
-Bitbucket
-
-Git Book
-Boost your DX
-https://adamj.eu/tech/2022/03/25/how-to-squash-and-rebase-a-git-branch/ | How to Squash and Rebase a Git Branch - Adam Johnson
-
-## Local Tools
-
-https://github.com/jlevy/the-art-of-command-line | jlevy/the-art-of-command-line: Master the command line, in one page
-
-https://www.gnu.org/software/bash/manual/bash.html
+Ecology Chris Corriere
+Sociotechnical Platform Engineering
+https://www.youtube.com/watch?v=e_1X0pNGBMw
+Dave Snowden Keynote at DevOps Days Atlanta
+DevOps Days Dallas
+Agency x Autonomy
+What is a Platform? Cloud providers do the same thing.
+Wardley Mapping
+https://en.wikipedia.org/wiki/Wardley_map
+The Dynamics of Social Practice book
+Cynefin by Dave Snowden
+A Wardley Map of a Technical Need
+Vanilla Compost- Base Wardley Map
+Greentest- Bootstrapping & Verifying a Linux Environment
+DevOps: ICE CALMS (reducing friction to production)
+SRE: production stability (SLA, SLO, SLI, error budget)
+Site Reliability Engineering book
+Aligning DevOps and SRE Practices Across Platform Value Streams
+https://minimumcd.org/
+https://dora.dev/
+https://sre.google/books/
+Cloud Platform: DevOps Practices Map
+Cloud Platform: Reliability Practices Map
+Blameless Post-incident Reviews
+Canary releases
+Circuit breaker pattern
+Cloud spending
 -->
-
-## Command Line
-
-<!--
-## Bash versus Python
-
-https://opensource.com/article/19/4/bash-vs-python
-https://stackoverflow.com/questions/6908143/should-i-put-shebang-in-python-scripts-and-what-form-should-it-take
-
-
-## Useful Local Dev Tools
-
-https://github.com/jlevy/the-art-of-command-line | jlevy/the-art-of-command-line: Master the command line, in one page
-
-http://www.awklang.org/ | awklang.org – Τhe site for things related to the awk language
-https://grymoire.com/Unix/Awk.html
-https://grymoire.com/Unix/Grep.html
-https://www.grymoire.com/Unix/Sed.html
-
-Bash docs
-
-Mac keyboard shortcuts
-https://support.apple.com/en-us/HT201236
-
-
-Aliases
-https://opensource.com/article/20/1/bash-scripts-aliases | My favorite Bash hacks | Opensource.com
-https://tldp.org/LDP/abs/html/aliases.html | Aliases
--->
-
-<!--
-## API
-
-* [Microsoft API Design Best Practices](https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design) and [Microsoft REST API Guidelines](https://github.com/Microsoft/api-guidelines/blob/master/Guidelines.md)
-
-https://cloud.google.com/apis/design/ | API Design Guide  |  Cloud APIs  |  Google Cloud
-https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/ | Best practices for REST API design - Stack Overflow Blog
--->
-
-
-
-
-<!--
-https://www.techtalksweekly.io/p/100-most-watched-software-engineering-talks-of-2025
-https://www.techtalksweekly.io/p/50-most-watched-software-engineering
-
-https://cursor.com/blog/git-at-any-scale
-
-https://antirez.com/news/168
--->
-
-
-<!--
-https://fastht.ml/
-
-Projects that are written in C
-https://x.com/iyoushetwt/status/1993006022991266150
-
-Frameworks
-https://indieweb.social/@adamghill/115238440259419406
-
-
-https://sarah.dev/writing
-https://x.com/sarah_edo
-
-
-https://web.stanford.edu/class/cs253/
-https://www.youtube.com/playlist?list=PL1y1iaEtjSYiiSGVlL1cHsXN_kvJOOhu-
-https://www.linkedin.com/posts/feross_we-partnered-with-openjs-foundation-to-share-7356745693455138818-TtZu/
-https://openjsf.org/blog/openjs-free-course-intro-to-javascript-security
-https://training.linuxfoundation.org/training/introduction-to-javascript-security-lfs184
-
-https://medium.com/the-guy-wire/making-memories-with-redis-typescript-and-llms-da2941f752fc
-
-Working backwards at Amazon
-https://x.com/hnshah/status/1778445009399984217
-
-https://web.archive.org/web/20260107205705/https://www.sauviac.net/projects/converged-workload/index.html
-
-https://ubuntu.com/blog/documentation-development-and-design-for-technical-authors
-
-https://hbr.org/2023/06/to-build-a-top-performing-team-ask-for-85-effort
-https://hbr.org/2017/11/how-to-work-with-a-manipulative-person
--->
-
-<!--
-https://www.oreilly.com/videos/clean-code-fundamentals/9780134661742/
-https://exelearning.org/wiki/OttingersNaming/
--->
-
-
-
-## Laws of Software Engineering
-
-<!--
-Developer Productivity
-https://cutlefish.substack.com/p/tbm-240-the-ultimate-guide-to-developer | TBM 240: The Ultimate Guide to Developer Counter-Productivity
-https://cutlefish.substack.com/p/tbm-245-the-magic-prioritization | TBM 245: The Magic Prioritization Trick - by John Cutler
-
-https://lawsofsoftwareengineering.com/
-https://lawsofsoftwareengineering.com/laws/fallacies-of-distributed-computing/
--->
-
-## Enterprise Integration Patterns
-
-<!--
-https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html
-https://www.enterpriseintegrationpatterns.com/patterns/messaging/Chapter1.html
-https://www.enterpriseintegrationpatterns.com/articles.html
-https://www.enterpriseintegrationpatterns.com/patterns/messaging/
-https://www.enterpriseintegrationpatterns.com/ramblings/eventdriven_coupling.html
-https://www.enterpriseintegrationpatterns.com/ramblings/72_eipvolumes.html
-https://www.enterpriseintegrationpatterns.com/ramblings/18_starbucks.html
--->
-
-## Architectures
-
-<!--
-Software Architectures
-See list at bottom
-https://en.wikipedia.org/wiki/Portland_Pattern_Repository
-https://web.archive.org/web/20090210131143/http://hillside.net/patterns/books/Details/070.htm
-https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
-https://c2.com/ppr/
-https://c2.com/ppr/titles.html
-https://wiki.c2.com/
-https://wiki.c2.com/?StartingPoints
-https://wiki.c2.com/?PatternIndex
-https://web.archive.org/web/20060711221010/https://alistair.cockburn.us/index.php/Hexagonal_architecture
-https://wiki.c2.com/?HexagonalArchitecture
-https://wiki.c2.com/?PortsAndAdaptersArchitecture
-
-https://en.wikipedia.org/wiki/Hexagonal_architecture_(software)
-https://en.wikipedia.org/wiki/Adapter_pattern
-https://herbertograca.com/2017/09/14/ports-adapters-architecture/
-https://herbertograca.com/2017/07/28/architectural-styles-vs-architectural-patterns-vs-design-patterns/
--->
-
-<!--
-## Architectural Decision Records
-
-https://martinfowler.com/bliki/ArchitectureDecisionRecord.html
-https://fosstodon.org/@brianokken/113166509345156895 | Brian Okken :python:: "I just started using architect…" - Fosstodon
-https://www.redhat.com/architecture-decision-records | 404 - Red Hat
-https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions | Documenting Architecture Decisions
-https://www.infoq.com/articles/framework-architectural-decisions/ | A Simple Framework for Architectural Decisions
--->
-
-## Testing
-
-<!--
-https://en.wikipedia.org/wiki/Unit_testing
-https://en.wikipedia.org/wiki/Acceptance_test-driven_development
-https://en.wikipedia.org/wiki/System_under_test
-https://martinfowler.com/bliki/GivenWhenThen.html
-
-
-Simple Testing Can Prevent Most Critical Failures: An Analysis of Production Failures in Distributed Data-Intensive Systems
-https://www.usenix.org/conference/osdi14/technical-sessions/presentation/yuan
-https://www.youtube.com/watch?v=f3LPF7MSwGA
-
-https://testautomationu.applitools.com/ | Test Automation University | Applitools
-https://applitools.com/ | AI-Powered Test Automation Platform - Applitools
-
-https://abhivaikar.github.io/howtheytest/
-https://github.com/abhivaikar/howtheytest | abhivaikar/howtheytest: A collection of public resources about how software companies test their software
-
-https://en.wikipedia.org/wiki/Active_record_pattern | Active record pattern - Wikipedia
-https://hypothesis.readthedocs.io/en/latest/data.html?#core-strategies | What you can generate and how — Hypothesis 6.46.9 documentation
-
-https://testing.googleblog.com/ | Google Testing Blog
-https://testing.googleblog.com/2016/11/what-test-engineers-do-at-google.html
-https://testing.googleblog.com/2020/08/code-coverage-best-practices.html | Google Testing Blog: Code Coverage Best Practices
-https://testing.googleblog.com/2021/06/how-much-testing-is-enough.html | Google Testing Blog: How Much Testing is Enough?
-https://twitter.com/arcnotes/status/1729904341958717850 | Architecture Notes on X: "How Much Testing is Enough?https://t.co/gAUkkO8A8v" / X
-
-
-Andy's DjangoCon US Talk
-
-Test Pyramid
-Inverting the Testing Pyramid
-https://www.youtube.com/watch?v=cBAOmlbZVww
-https://martinfowler.com/articles/practical-test-pyramid.html | The Practical Test Pyramid
-
-The Testing Skyscraper
-https://automationpanda.com/2025/09/29/the-testing-skyscraper-a-modern-alternative-to-the-testing-pyramid/
-
-Playwright
-https://github.com/AutomationPanda/awesome-web-testing-playwright | AutomationPanda/awesome-web-testing-playwright: Awesome Web Testing with Playwright: The Automation Panda's Official Playwright Tutorial!
-https://github.com/microsoft/playwright-python | microsoft/playwright-python: Python version of the Playwright testing and automation library.
-https://playwright.dev/ | Fast and reliable end-to-end testing for modern web apps | Playwright
-
-## TDD
-
-https://en.wikipedia.org/wiki/Test-driven_development | Test-driven development - Wikipedia
-
-TDD, where did it all go wrong?
-https://www.youtube.com/watch?v=EZ05e7EMOLM
-https://www.facebook.com/notes/1063422864115918/
-https://martinfowler.com/articles/is-tdd-dead/
-https://dhh.dk/2014/tdd-is-dead-long-live-testing.html
-
-## Canon TDD
-
-https://tidyfirst.substack.com/p/tdd-is-not-hill-climbing | TDD is Not Hill Climbing - by Kent Beck
-
-https://podcast.pythontest.com/episodes/212-canon-tdd-by-kent-beck | Python Test | 212: Canon TDD - by Kent Beck
-https://twitter.com/KentBeck/status/1734255046471320036 | Kent Beck 🌻 on X: "Canon TDD -- I keep reading critiques of processes that aren't TDD, so I summarized the original definition &amp; pointed out common misconceptions. https://t.co/Vk6z68Di3a" / X
-https://tidyfirst.substack.com/p/canon-tdd | Canon TDD - by Kent Beck - Software Design: Tidy First?
-
-## Python 
-
-https://docs.pytest.org/en/stable/
-
-Matt Harrison
-Effective Testing
-uv, pytest, pyproject.toml, coverage, ruff, prek, zizmor, GitHub Actions, hypothesis, ty, mock, monkeypatch, pdb, doctest
-https://store.metasnake.com/testing
-
-Brian Okken
-Python Testing with pytest
-https://learning.oreilly.com/library/view/python-testing-with/9781680509427/
-
-Test-Driven Development with Python, 3rd Edition
-Harry Percival
-https://learning.oreilly.com/library/view/test-driven-development-with/9781098148706/
--->
-
-
-## Performance and Optimization
-
-<!--
-Google Engineering Practices
-https://github.com/google/eng-practices/blob/master/review/index.md
-
-https://x.com/JeffDean/status/2002089534188892256
-https://abseil.io/fast/hints.html
-https://x.com/JeffDean/status/2002520889251017170
-https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36575.pdf
--->
-
 
 ## Valkey
 
-* [Redis](https://redis.io/)
-
 <!--
-https://en.wikipedia.org/wiki/Cache_(computing)
-
-## In-memory Database
-
-https://en.wikipedia.org/wiki/In-memory_database | In-memory database - Wikipedia
-https://en.wikipedia.org/wiki/List_of_in-memory_databases | List of in-memory databases - Wikipedia
-
-
-https://github.com/redis/redis | redis/redis: Redis is an in-memory database that persists on disk. The data model is key-value, but many different kind of values are supported: Strings, Lists, Sets, Sorted Sets, Hashes, Streams, HyperLogLogs, Bitmaps.
+Valkey News
+https://planet.valkey.io/
 
 https://valkey.io/
+https://valkey.io/blog/
+
+https://valkey.io/download/releases/
 https://github.com/valkey-io/valkey/releases
+
 https://github.com/valkey-io/valkey
-https://valkey.io/blog/2025-year-end/
-https://www.linkedin.com/in/madelyn-olson-valkey/
-Seth Muthukaruppan
-https://www.linkedin.com/in/seth-muthukaruppan/
 
 Redis Internals
 Redis internals reading material
 https://docs.google.com/document/d/1lHKI6bia3ZEPoAKgXWIm_SKv_Sii1qtN3EYMEdxKpEQ/edit?tab=t.0
+Notes
+https://drive.google.com/drive/u/1/folders/1-a1xtA0e4J6Jkmiy68TGHtbyCbInZi64
 https://arpitbhayani.me/redis-internals/
 https://x.com/arpit_bhayani/status/2042806466692936056
 https://www.youtube.com/playlist?list=PLsdq-3Z1EPT0eElcdOON9fdaeaQjlyXDt
 https://www.youtube.com/watch?v=h30k7YixrMo&list=PLsdq-3Z1EPT0eElcdOON9fdaeaQjlyXDt
-https://arpitbhayani.me/blogs/monolith-is-distributed-system
-https://arpitbhayani.me/blogs
-
-https://architecturenotes.co/p/redis
-
-## VMware Gemfire and Tanzu
-
-https://gemfire.dev/
-https://tanzu.vmware.com/gemfire | Tanzu GemFire - GemFire Application Cache | Tanzu
-https://tanzu.vmware.com/tanzu | Tanzu Overview | Tanzu
-https://news.apache.org/foundation/entry/asf-project-spotlight-apache-geode
 -->
 
-## Resiliency
+## More Releases
 
 <!--
-https://en.wikipedia.org/wiki/High_availability
-https://en.wikipedia.org/wiki/Failover
-https://en.wikipedia.org/wiki/Fault_tolerance
+https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux-10
+https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html
+
+RedHat and Ansible
+https://x.com/RedHat
+https://forum.ansible.com/t/the-bullhorn-225/45736
+
+https://git-scm.com/ | Git
+https://github.blog/
 -->
 
-## Distributed Systems
-
-* [Distributed Systems Reading List](https://dancres.github.io/Pages/)
-
-Distributed
-* [Fallacies of Distributed Computing Wikipedia](http://en.wikipedia.org/wiki/Fallacies_of_Distributed_Computing)  
+## Databases and Caching
 
 <!--
-https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing
+DB-Engines Ranking
+https://db-engines.com/en/ranking
 
-Distributed System Articles
-https://www.linkedin.com/posts/fernando-franco-4696708_distributed-systems-fail-in-ways-a-single-activity-7490765256252850176-VCFx/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAOxk18BcgN6WcUZfIqPuO1XxHylxwxaOJ4
+https://en.wikipedia.org/wiki/In-memory_database
 
-Werner Vogels
-https://www.allthingsdistributed.com/
-https://www.allthingsdistributed.com/2025/11/tech-predictions-for-2026-and-beyond.html
-https://www.allthingsdistributed.com/2026/08/on-building-scalable-control-planes.html
+Databases
+https://db-engines.com/en/system/PostgreSQL
+https://db-engines.com/en/system/SQLite
+https://db-engines.com/en/system/Oracle
+https://db-engines.com/en/system/MySQL
+https://db-engines.com/en/system/MariaDB
 
-https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/6/html/performance_tuning_guide/distributed-systems
+https://db-engines.com/en/system/Valkey
+https://db-engines.com/en/system/Redis
 
-https://en.wikipedia.org/wiki/Distributed_computing
-https://en.wikipedia.org/wiki/Replication_(computing) | Replication (computing) - Wikipedia
-https://en.wikipedia.org/wiki/Paxos_(computer_science) | Paxos (computer science) - Wikipedia
-https://en.wikipedia.org/wiki/Raft_(algorithm) | Raft (algorithm) - Wikipedia
-https://en.wikipedia.org/wiki/Consensus_(computer_science) | Consensus (computer science) - Wikipedia
-https://en.wikipedia.org/wiki/Leader_election | Leader election - Wikipedia
+https://db-engines.com/en/system/GemFire
+https://db-engines.com/en/system/MongoDB
+https://db-engines.com/en/system/Neo4j
+https://db-engines.com/en/system/TigerGraph
 
-Distributed Systems
-https://www.atlassian.com/microservices/microservices-architecture/distributed-architecture
-https://www.atlassian.com/microservices/microservices-architecture/distributed-architecture#:~:text=A%20distributed%20system%20is%20a,of%20failure%20from%20a%20system. | What is a distributed system? | Atlassian
-https://www.splunk.com/en_us/blog/learn/distributed-systems.html
-
-https://martinfowler.com/articles/patterns-of-distributed-systems/
-
-Learning notes as well
-https://ferd.ca/a-distributed-systems-reading-list.html
-https://ferd.ca/beating-the-cap-theorem-checklist.html
-
-Jepsen and Kyle Kingsbury
-An Introduction to Distributed Systems by Kyle Kingsbury
-https://github.com/aphyr/distsys-class
-A workbench for writing toy implementations of distributed systems.
-https://github.com/jepsen-io/maelstrom/blob/main/doc/01-getting-ready/index.md
-https://antithesis.com/docs/resources/reliability_glossary/
-https://jepsen.io/blog/2025-10-20-distsys-glossary
-https://jepsen.io/talks
-https://jepsen.io/services/training
-https://www.linkedin.com/in/kyle-kingsbury/
-https://jepsen.io/analyses
-https://jepsen.io/analyses/cockroachdb-beta-20160829
-https://groups.google.com/a/jepsen.io/g/talk
-https://groups.google.com/a/jepsen.io/g/announce
-https://jepsen.io/consistency
-https://jepsen.io/
-https://jepsen.io/analyses/ethics
-https://aphyr.com/tags/Jepsen
-
-https://sre.google/resources/
-
-https://www.youtube.com/watch?v=ohtqI3AHR0k
-https://sre.google/workbook/non-abstract-design/
-https://static.googleusercontent.com/media/sre.google/en//static/pdf/nalsd-workbook-a4.pdf
-https://static.googleusercontent.com/media/sre.google/en//static/pdf/rule-of-thumb-latency-numbers-letter.pdf
-
-O'Reilly Designing Distributed Systems
-https://info.microsoft.com/rs/157-GQE-382/images/EN-CNTNT-eBook-DesigningDistributedSystems.pdf
-
-Martin Kleppmann
-Distributed Systems lecture series
-https://www.youtube.com/playlist?list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB
-
-MIT 6.824: Distributed Systems
-https://www.youtube.com/@6.824
-
-https://antithesis.com/docs/resources/reliability_glossary/#further-reading
-https://christophermeiklejohn.com/distributed/systems/2013/07/12/readings-in-distributed-systems.html
-https://tingsu.github.io/files/courses/pa2022.html
-https://dancres.github.io/Pages/ | Distributed Systems Reading List
-https://jqwik.net/property-based-testing.html
-https://github.com/ivanyu/awesome-deterministic-simulation-testing?tab=readme-ov-file
-https://news.ycombinator.com/item?id=39303160
-
-https://www.geeksforgeeks.org/types-of-distributed-system/
-https://asatarin.github.io/testing-distributed-systems/
-
-Lamport
-https://dl.acm.org/doi/book/10.1145/3335772
-https://lamport.azurewebsites.net/pubs/pubs.html
-The Essential Leslie Lamport
-https://brooker.co.za/blog/2014/03/30/lamport-pub.html
-Leslie Lamport's Paxos Made Simple, made simple.
-https://x.com/DynamicWebPaige/status/1991729579099066492
-Paxos Made Simple
-https://lamport.azurewebsites.net/pubs/paxos-simple.pdf
-Time, Clocks, and the Ordering of Events in a Distributed System 
-https://amturing.acm.org/p558-lamport.pdf
-
-https://martinfowler.com/articles/patterns-of-distributed-systems/lamport-clock.html
-
-Turing Award Winner: Thinking Clearly, Paxos vs Raft, Working With Dijkstra | Leslie Lamport
-https://www.youtube.com/watch?v=U719vQz-WFs&t=1s
-https://x.com/TheOfficialACM/status/2020071323330883979
-
-List of Algorithms
-http://www.cs.yale.edu/homes/aspnes/classes/465/notes.pdf | Notes on Theory of Distributed Systems
-
-5.6 Leader Election using BFS
-https://jukkasuomela.fi/da2020/da2020.pdf | Distributed Algorithms 2020
-
-https://github.com/papers-we-love/papers-we-love/tree/main/distributed_systems | papers-we-love/distributed_systems at main · papers-we-love/papers-we-love
-
-https://ocw.mit.edu/courses/6-852j-distributed-algorithms-fall-2009/
+https://db-engines.com/en/system/Splunk
+https://db-engines.com/en/system/Prometheus
+https://db-engines.com/en/system/CockroachDB
 -->
 
-## Parallel Computing
-
-Parallel Computing
-* [Parallel Computing Wikipedia](http://en.wikipedia.org/wiki/Parallel_computing) 
-* [Load Balancing Wikipedia](http://en.wikipedia.org/wiki/Load_balancing_(computing))  
+## Priority Learning
 
 <!--
-## Programming Parallel Computers, Distributed Algorithms
+https://x.com/vivekgalatage
 
-https://www.reddit.com/r/explainlikeimfive/comments/19ey76v/eli5_what_is_the_difference_between_distributed/
+https://www.oreilly.com/
 
-https://en.wikipedia.org/wiki/Distributed_algorithm | Distributed algorithm - Wikipedia
+https://learning.oreilly.com/course/linux-fundamentals-2nd/9780137929313/
 
-https://ppc.cs.aalto.fi/
-https://jukkasuomela.fi/da2020/
-https://twitter.com/JukkaSuomela/status/1602964083145572352 | Jukka Suomela on Twitter: "Course material available here: Programming Parallel Computers: https://t.co/k0fqpFRAU2 Distributed Algorithms: https://t.co/UBLVlu3UyP https://t.co/3wL9ERikYj" / Twitter
-https://mycourses.aalto.fi/course/view.php?id=41048
+Sander van Vugt
+Red Hat Certified System Administrator (RHCSA) RHEL 9
+https://learning.oreilly.com/course/red-hat-certified/9780137931521/
+Red Hat Certified Engineer (RHCE) EX294, 2nd Edition
+https://learning.oreilly.com/course/red-hat-certified/9780138271657/
+
+https://learning.oreilly.com/videos/red-hat-certified/9780137931521/9780137931521-RHL9_02_05_01/
+
+https://training.linuxfoundation.org/full-catalog/
 -->
 
-## Databases
+## Python Books
 
 <!--
-The State of Resilience 2025
-https://www.cockroachlabs.com/guides/the-state-of-resilience-2025
-
-https://x.com/andy_pavlo
-https://www.cs.cmu.edu/~pavlo/blog/2026/01/2025-databases-retrospective.html
-
-Intro to Database Systems
-CMU’s Database Systems playlist is pure gold if you want to understand databases beyond APIs.
-https://x.com/yashagw/status/2009264057870897586
-https://15445.courses.cs.cmu.edu/fall2023/schedule.html | Schedule | CMU 15-445/645 :: Intro to Database Systems (Fall 2023)
-
-Architecture of a Database System
-Joseph M. Hellerstein, Michael Stonebraker, and James Hamilton
-https://dsf.berkeley.edu/papers/fntdb07-architecture.pdf
-
-https://www.compileralchemy.com/books/sqlite-internals/ | SQLite Internals: How The World's Most Used Database Works
+https://learning.oreilly.com/library/view/dead-simple-python/9781098156671/c09.xhtml
+https://learning.oreilly.com/library/view/effective-python-125/9780138172398/
+https://learning.oreilly.com/library/view/python-distilled/9780134173399/
+https://learning.oreilly.com/library/view/fluent-python-2nd/9781492056348/
+https://learning.oreilly.com/library/view/high-performance-python/9781098165956/
+https://learning.oreilly.com/library/view/mastering-python/9781800207721/
+https://ehmatthes.github.io/pcc_3e/cheat_sheets/
+https://www.amazon.com/Clean-Architecture-Python-maintainable-architectural/dp/183664289X/
+https://www.amazon.com/Architecture-Patterns-Python-Domain-Driven-Microservices/dp/1492052205/
 -->
 
+## Priority News
 
-<!--
-9 Articles to learn so much about Databases
-https://www.linkedin.com/feed/update/urn:li:activity:7195641414867640320/ | Post | Feed | LinkedIn
+## Python and Django News
 
-## Database Types
-
-https://blog.algomaster.io/p/15-types-of-databases | 15 Types of Databases and When to Use Them
-https://www.linkedin.com/posts/ashishps1_15-types-of-databases-and-when-to-use-them-activity-7178246375711682561-g337/?utm_source=share&utm_medium=member_desktop | Post | LinkedIn
-https://newsletter.ashishps.com/p/15-types-of-databases | 15 Types of Databases and When to Use Them
-
-## Databases Rankings
-
-https://pypl.github.io/DB.html | TOPDB Top Database index
-https://db-engines.com/en/ranking | DB-Engines Ranking - popularity ranking of database management systems
-
-## Neo4j
-
-https://neo4j.com/
-https://medium.com/@_jalakoo_/getting-started-with-neo4j-6bbeece974e3 | Getting Started with Neo4j. Already heard of Neo4j, the highly… | by Jason Koo | Jul, 2024 | Medium
-https://neo4j.com/docs/getting-started/appendix/graphdb-concepts/graphdb-vs-rdbms/ | Transition from relational to graph database - Getting Started
-
-## Cockroach, GraphDB, Neo4j
-
-DB Comparisons
-https://db-engines.com/en/systems
-https://db-engines.com/en/system/CockroachDB%3BGraphDB%3BNeo4j
--->
-
-
-<!--
-## Access
-
-https://en.wikipedia.org/wiki/Active_Directory
-https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol | Lightweight Directory Access Protocol - Wikipedia
--->
-
-
-## Idempotency
-
-* [Idempotence Wikipedia](https://en.wikipedia.org/wiki/Idempotence)
-
-## Programming Paradigms- Functional Programming
-
-Functional Programming
-* [Functional Programming Wikipedia](https://en.wikipedia.org/wiki/Functional_programming)
-* [Purely Functional Programming Wikipedia](https://en.wikipedia.org/wiki/Purely_functional_programming)
-* [Side Effect Wikipedia](https://en.wikipedia.org/wiki/Side_effect_(computer_science))
-* [Immutable Object Wikipedia](https://en.wikipedia.org/wiki/Immutable_object)
-
-<!--
-https://docs.python.org/3/howto/functional.html
-https://learning.oreilly.com/library/view/functional-programming-in/9781492048633/
-https://github.com/readme/guides/functional-programming-basics | Functional Programming 101
-https://github.com/hemanth/functional-programming-jargon | hemanth/functional-programming-jargon: Jargon from the functional programming world in simple terms!
--->
-
-
-## Infrastructure Engineering
-
-* [Splunk Infrastructure Engineering](https://www.splunk.com/en_us/blog/learn/infrastructure-engineering.html)
-
-## Orchestration
-
-* [Orchestration Wikipedia](https://en.wikipedia.org/wiki/Orchestration_(computing))
-* [Redhat: What is Orchestration?](https://www.redhat.com/en/topics/automation/what-is-orchestration)
-
-## DevOps
-
-* [Continuous Integration Wikipedia](https://en.wikipedia.org/wiki/Continuous_integration)
-
-<!--
-https://x.com/MuthaNagavamsi/status/1811277785417253321
--->
-
-## Automation
-
-* [YAML](http://yaml.org) and [YAML Wikipedia](https://en.wikipedia.org/wiki/YAML)
-* [Kubernetes](http://kubernetes.io) and [Kubernetes Docs](https://kubernetes.io/docs/home)
-* [Kubernetes Components](https://kubernetes.io/docs/concepts/overview/components/)
-* [Terraform Enterprise](https://www.terraform.io/docs/enterprise/index.html)
-* [Terraform](https://www.terraform.io) and [Terraform Module Registry](https://registry.terraform.io)
-* [Salt GitHub](https://github.com/saltstack/salt)
-
-<!--
-## Ansible
-
-YAML
-https://yaml.org/spec/1.2/spec.html#id2759572 | YAML Ain’t Markup Language (YAML™) Version 1.2
-https://yaml.org/spec/1.2.2/
-https://x.com/livingdevops/status/2019990385104454141
-
-https://docs.ansible.com/ | Ansible Documentation
-https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_intro.html#playbook-syntax | Ansible playbooks — Ansible Community Documentation
-https://docs.ansible.com/ansible/latest/playbook_guide/index.html | Using Ansible playbooks — Ansible Community Documentation
-
-https://github.com/ansible/ansible
--->
-
-## Control Plane and Data Plane
-
-* [Control Plane Wikipedia](https://en.wikipedia.org/wiki/Control_plane)
-* [Data Plane Wikipedia]([https://en.wikipedia.org/wiki/Control_plane](https://en.wikipedia.org/wiki/Data_plane))
-
-
-<!--
-## Control Plane and Data Plane
-
-Control Plane and Data Plane
-https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/control-planes-and-data-planes.html | Control planes and data planes - AWS Fault Isolation Boundaries
-https://docs.aws.amazon.com/whitepapers/latest/advanced-multi-az-resilience-patterns/control-planes-and-data-planes.html | Control planes and data planes - Advanced Multi-AZ Resilience Patterns
-https://www.cloudflare.com/learning/network-layer/what-is-the-control-plane/ | What is the control plane? | Control plane vs. data plane | Cloudflare
-https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/considerations/control-planes | Considerations for multitenant control planes - Azure Architecture Center | Microsoft Learn
-https://www.geeksforgeeks.org/difference-between-control-plane-and-data-plane/ | Difference between Control Plane and Data Plane - GeeksforGeeks
-
-https://www.redhat.com/en/topics/containers/what-are-hosted-control-planes | What are hosted control planes?
-
-
-https://www.redhat.com/en/blog/channel/management-and-automation | IT management and automation
--->
-
-
-## RHEL
-
-Linux
-* [Linux GitHub](https://github.com/torvalds/linux)
-
-Unix File System
-* [Unix File System Wikipedia](https://en.wikipedia.org/wiki/Unix_File_System)
-* [Unix Filesystem Hierarchy Standard Wikipedia](http://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)
-* [Unix Filesystem Conventional Directory Layout](https://en.wikipedia.org/wiki/Unix_filesystem#Conventional_directory_layout)
-
-
-<!--
-https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux
-https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux
-
-https://www.redhat.com/en/topics/linux/what-is-selinux
-https://en.wikipedia.org/wiki/Security-Enhanced_Linux
-
-## System Administrator
-
-https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/system_administrators_guide/ch-getting_started
-
-## Linux
-
-https://chmodcommand.com
-
-https://www.cs.helsinki.fi/u/kutvonen/index_files/linus.pdf
-
-Important! A Heavily Commented Linux Kernel Source Code
-http://www.oldlinux.org/download/ECLK-5.0-WithCover.pdf | ECLK-5.0-WithCover.pdf
-
-The Linux Field Guide
-https://lfg.popovicu.com/series/the-c-layer/why-c-is-the-linux-userspace-interface/
-
-How Linux Works
-https://x.com/SecurityTrybe/status/1811899623230894243 | Security Trybe on X: "https://t.co/HcwzwJvL78" / X
-https://www.codecademy.com/resources/blog/grub-linux
-https://www.codecademy.com/learn/fundamentals-of-operating-systems
-
-Filesystem Hierarchy Standard
-https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html
-https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/storage_administration_guide/ch-filesystem
-
-File System
-https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/storage_administration_guide/ch-filesystem
-
-Resources
-https://twitter.com/Alra3ees/status/1181028153944358913 | Emad Shanab on Twitter: "Linux directories cheat sheet. https://t.co/qClnTgfioI" / Twitter
-https://makelinux.github.io/kernel/map/ | Interactive map of Linux kernel
-Linux networking tools
-https://twitter.com/b0rk/status/1204839971913379840
-https://twitter.com/brendangregg/status/1150796412931600384/photo/2
-https://twitter.com/brendangregg/status/1150796412931600384 | Brendan Gregg on Twitter: "Announcing my next book: BPF Performance Tools: Linux System and Application Observability, for which I developed over 100 new tools https://t.co/GiYiBPICo5… https://t.co/bhGDofUj7Z"
-http://www.brendangregg.com/blog/2019-07-15/bpf-performance-tools-book.html | BPF Performance Tools: Linux System and Application Observability (book)
-https://www.google.com/search?q=linux+performance+tools&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj6xP6t27fjAhWEZs0KHQd_D0wQ_AUIECgB&biw=1365&bih=614#imgrc=ZXehEkMmqZ0v3M: | linux performance tools - Google Search
-
-Book
-https://archive.org/details/DesignUNIXOperatingSystem
-https://www.amazon.com/UNIX-Linux-System-Administration-Handbook/dp/0134277554
-https://rlworkman.net/howtos/rute/
-
-Free Linux curriculum
-https://x.com/CyberRacheal/status/2050129061096165760
-https://linux-kernel-labs.github.io/refs/heads/master/index.html
-
-https://github.com/0xAX/linux-insides
-https://github.com/0xAX/linux-insides#requirements
-https://en.wikipedia.org/wiki/Assembly_language
-https://en.wikipedia.org/wiki/C_(programming_language)
-https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html
-
-Commands
-http://man7.org/linux/man-pages/man2/ptrace.2.html | ptrace(2) - Linux manual page
-https://en.wikipedia.org/wiki/Ptrace | ptrace - Wikipedia
-http://man7.org/linux/man-pages/ | Linux man pages online
-https://www.tutorialspoint.com/unix/unix-manpage-help | Unix / Linux Shell Manpage Help
-https://man7.org/linux/man-pages/man3/puts.3.html | puts(3) - Linux manual page
-
-Kevin Wallace Training, CCNA (200-301) and CCNA (200-301) Complete Video Course course
-https://www.youtube.com/@kwallaceccie
-https://www.kwtrain.com/ccna-video-series
-
-Vim
-https://vim.rtorr.com/
--->
-
-<!--
-## Python/Linux Functionality
-
-Unix
-https://en.wikipedia.org/wiki/Unix_domain_socket#:~:text=The%20API%20for%20Unix%20domain,within%20the%20operating%20system%20kernel. | Unix domain socket - Wikipedia
-
-https://docs.python.org/3/library/urllib.html | urllib — URL handling modules — Python 3.12.4 documentation
-
-https://docs.python.org/3/library/socket.html | socket — Low-level networking interface — Python 3.12.4 documentation
-https://realpython.com/python-sockets
-https://www.geeksforgeeks.org/socket-programming-python
--->
-
-<!--
-## Beej
-
-https://beej.us/guide/bgnet0/ | Beej's Guide to Networking Concepts
-https://beej.us/guide/bgnet0/pdf/bgnet0_usl_c_1.pdf | bgnet0_usl_c_1.pdf
-
-https://beej.us/guide/bgpython/ | Beej's Guide to Python Programming
-https://beej.us/guide/bgclr/ | Beej's Guide to C Programming, Library Reference
-
-https://beej.us/guide/ | Beej's Guides
--->
-
-### Computer Architecture
-
-* [Computer Architecture Wikipedia](https://en.wikipedia.org/wiki/Computer_architecture)
-* [von Neumann Architecture Wikipedia](https://en.wikipedia.org/wiki/Von_Neumann_architecture)
+* [Python Insider](https://blog.python.org/)
   
-<!--
-https://en.wikipedia.org/wiki/Von_Neumann_programming_languages
-
-## RISC-V and ARM
-
-https://riscv.org/
-https://en.wikipedia.org/wiki/RISC-V
-https://www.arm.com/
-https://en.wikipedia.org/wiki/ARM_architecture_family
--->
-
-
-## Python and 
+* [Django News](https://django-news.com/)
+* [Django Blog](https://www.djangoproject.com/weblog)
+* [Django Announcements](https://groups.google.com/forum/#!forum/django-announce)
 
 <!--
-Google AI
-Which osi model layer does python use?
-
-Primary Layer
-Layer 7: Application Layer – This is where most Python code resides. When you use high-level protocols like HTTP/S (via the requests library), SMTP for email, or FTP, you are working at this layer.
-
-Lower-Level Interactions
-While Python itself is an application, its standard libraries allow developers to "reach down" into lower layers for more control:
-Layer 6: Presentation Layer – Python handles data translation, encryption (via ssl or cryptography libraries), and serialization (like Pickle or JSON).
-Layer 5: Session Layer – Python manages session establishment and termination through various frameworks and socket management.
-Layer 4: Transport Layer – Using the built-in socket module, Python can directly interact with transport protocols like TCP and UDP.
-
-https://en.wikipedia.org/wiki/Application_layer
-https://en.wikipedia.org/wiki/Presentation_layer
-https://en.wikipedia.org/wiki/Session_layer
-https://en.wikipedia.org/wiki/Transport_layer
-
-In modern networking, layers 5 through 7 are often grouped together into a single "Application Layer" within the TCP/IP model, which is the more practical model for most Python development.
-
-Which internet protocol suite model layer does python use?
-
-Python primarily operates at the Application Layer of the TCP/IP model, using high-level libraries (like requests, http, or socket) to create and consume data. Through Python's socket module, it also frequently interfaces directly with the Transport Layer (TCP/UDP) for network communication.
-
-Application Layer (HTTP, FTP, SMTP): Where most Python code lives, handling data produced/consumed by applications.
-https://en.wikipedia.org/wiki/HTTP
-https://en.wikipedia.org/wiki/File_Transfer_Protocol
-https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol
-
-Transport Layer (TCP/UDP): Python utilizes sockets to manage the connection, port, and data flow between applications.
-https://en.wikipedia.org/wiki/Transmission_Control_Protocol
-https://en.wikipedia.org/wiki/User_Datagram_Protocol
-
-SSL/TLS Module: Python provides libraries (ssl) that act between the transport and application layers for security.
-https://en.wikipedia.org/wiki/Transport_Layer_Security
-
-Python abstractly interacts with lower layers, allowing developers to focus on application-level networking.
+https://web.archive.org/web/20210806030624/https://news.python.sc/?p=0
 -->
 
+## Python and Django New Releases, Release Notes, and DEPs
 
-## Protocols
+Python Development
+* [CPython GitHub](https://github.com/python/cpython)
+* [PEPs](https://peps.python.org/) and [PEPs GitHub](https://github.com/python/peps)
+* [Issues GitHub](https://github.com/python/cpython/issues)
 
-<!--
-Network Communication Protocols Map
-https://www.blackmagicboxes.com/wp-content/uploads/2016/12/Network-Protocols-Map-Poster.jpg
-https://twitter.com/mavignau/status/1502096268713250817 | 𝕄aría 𝔸ndrea 🧉 🇦🇷 💚 on Twitter: "https://t.co/YzXuhYJ5h3" / Twitter
+Django Development
+* [Django GitHub](https://github.com/django/django)
+* [DEPs GitHub](https://github.com/django/deps/)
+* [Issue Tracker](https://code.djangoproject.com/)
 
-Internet protocols
-https://www.etsy.com/listing/4466459146/internet-protocols-reference-poster
-
-https://simple.wikipedia.org/wiki/Packet_(computing)
--->
-
-Network Protocols
-* [Lists of Network Protocols - Wikipedia](https://en.wikipedia.org/wiki/Lists_of_network_protocols)
-
-Request and Response Cycle- TCP-IP and OSI Protocols
-* [OSI Model Wikipedia](https://en.wikipedia.org/wiki/OSI_model) and [OSI Protocols Wikipedia](https://en.wikipedia.org/wiki/OSI_protocols)
-* [Transmission Control Protocol Wikipedia](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)
-* [Internet Protocol Suite Wikipedia](https://en.wikipedia.org/wiki/Internet_protocol_suite)
-* [Internet Protocol Wikipedia](https://en.wikipedia.org/wiki/Internet_Protocol)
-
-<!--
-https://en.wikipedia.org/wiki/OSI_model
-https://en.wikipedia.org/wiki/Application_layer
-https://en.wikipedia.org/wiki/Presentation_layer
-https://en.wikipedia.org/wiki/Session_layer
-https://en.wikipedia.org/wiki/Transport_layer
-https://en.wikipedia.org/wiki/Network_layer
-https://en.wikipedia.org/wiki/Data_link_layer
-https://en.wikipedia.org/wiki/Physical_layer
-
-https://en.wikipedia.org/wiki/Internet_Protocol
-https://en.wikipedia.org/wiki/Internet_protocol_suite
-https://en.wikipedia.org/wiki/Transmission_Control_Protocol
-https://en.wikipedia.org/wiki/Internet_layer
-https://en.wikipedia.org/wiki/Link_layer
--->
-
-TCP
-* [Transmission Control Protocol (TCP) Wikipedia](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)
-* [Persistent Connection Wikipedia](https://en.wikipedia.org/wiki/HTTP_persistent_connection)
-* [HTTP Persistent Connection Wikipedia](https://en.wikipedia.org/wiki/HTTP_persistent_connection)
-
-<!--
-https://en.wikipedia.org/wiki/Internet_protocol_suite
-
-Internet protocol suite
-Application layer
-BGP
-DHCP (v6)
-DNS
-FTP
-HTTP (HTTP/3)
-HTTPS
-IMAP
-IRC
-LDAP
-MGCP
-MQTT
-NNTP
-NTP
-OSPF
-POP
-PTP
-ONC/RPCRTP
-RTSP
-RIP
-SIP
-SMTP
-SNMP
-SSH
-Telnet
-TLS/SSL
-XMPPmore...
-
-Transport layer
-TCP
-UDP
-DCCP
-SCTP
-RSVP
-QUIC
-
-Internet layer
-IP v4v6
-ICMP (v6)
-NDP
-ECNIGMP
-IPsec
-
-Link layer
-ARP
-Tunnels
-PPP
-MAC
-
-Pub-Sub protocol
-https://en.wikipedia.org/wiki/MQTT | MQTT - Wikipedia
-https://en.wikipedia.org/wiki/Comparison_of_MQTT_implementations
-https://en.wikipedia.org/wiki/Message_broker
-https://en.wikipedia.org/wiki/Message_queue
-https://en.wikipedia.org/wiki/Message_queuing_service
-https://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol
-https://en.wikipedia.org/wiki/Streaming_Text_Oriented_Messaging_Protocol
-https://en.wikipedia.org/wiki/Constrained_Application_Protocol
-
-https://en.wikipedia.org/wiki/Category:Application_layer_protocols
-
-https://wiki.c2.com/?DataBusPattern | Data Bus Pattern
-
-Command Query Responsibility Segregation
-https://martinfowler.com/bliki/CQRS.html | CQRS
-
-## HTTP/3 and QUIC
-
-https://en.wikipedia.org/wiki/QUIC
-https://en.wikipedia.org/wiki/User_Datagram_Protocol
-https://en.wikipedia.org/wiki/HTTP/3
-
-https://en.wikipedia.org/wiki/Transport_Layer_Security
-https://en.wikipedia.org/wiki/HTTP/3#Comparison_with_HTTP/1.1_and_HTTP/2
-https://en.wikipedia.org/wiki/HTTP/2
-https://en.wikipedia.org/wiki/HTTP
-
-https://x.com/kelseyhightower/status/1796199530956046420 | Kelsey Hightower on X: "I keep thinking about that last sentence: "You can't fix latency no matter what tech you use". I maybe missing something, but the technology choices you make contribute more to latency, the time it takes for data to pass from one network endpoint to another, than the speed of" / X
-https://www.fastly.com/products/quic-http-3 | HTTP/3 and QUIC | Fastly
--->
-
-## Frontend and Mobile
-
-* [React](https://reactjs.org/)
-* [Redux](https://redux.js.org/)
-* [React Native](https://reactnative.dev/)
-* [SASS](https://sass-lang.com/)
-
-<!--
-https://www.opensourceprojects.dev/post/42669877-c17c-491e-b8cf-aa5c37c469a3
-
-https://tanstack.com/
-https://tanstack.com/start/latest
-https://tanstack.com/store/latest/docs/overview
--->
-
-## Java Resources
-
-<!--
-https://www.techtalksweekly.io/p/100-most-watched-java-conference
-
-https://testautomationu.applitools.com/java-programming-course/chapter4c.html | Chapter 4c - For Loop
-https://testautomationu.applitools.com/java-programming-course/ | Java Programming
-https://frontendmasters.com/workshops/java/ | Java Fundamentals Online Workshop | Frontend Masters
-https://docs.oracle.com/en/java/
-
-https://www.w3schools.com/java/java_data_types.asp | Java Data Types
-https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html
--->
+Python Security News
+* [PyPI Blog](https://blog.pypi.org/)
+* [Seth Larson](https://sethmlarson.dev/)
 
 
 <!--
-## Social
+https://code.djangoproject.com/query?status=!closed&easy=1
 
-https://talkpython.fm/episodes/show/390/mastodon-for-python-devs | Episode #390 Mastodon for Python Devs - [Talk Python To Me Podcast]
+Workgroups
+https://github.com/capi-workgroup | capi-workgroup
 
-## Find People
+AI Policy
+https://github.com/django/deps/pull/128
 
-https://linktr.ee/
 
-https://www.linkedin.com/feed/ | (1) Feed | LinkedIn
-https://www.linkedin.com/notifications/?filter=all | (1) Notifications | LinkedIn
+https://coredispatch.xyz/
+https://coredispatch.xyz/editions/2
 
-https://twitter.com/home | Home / Twitter
-https://twitter.com/KatiMichel/following | https://twitter.com/KatiMichel/following
-https://www.facebook.com/katherine.michel.5 | Katherine Michel | Facebook
-https://fosstodon.org/notifications | Notifications - Fosstodon
-https://fosstodon.org/@kati | kati (@kati@fosstodon.org) - Fosstodon
-https://snort.social/posts | snort.social - Nostr interface
-https://snort.social/p/npub16qh2afyw526q3zynltgmr9jtyt8z9sxzeamdspypk8vyj4aftxwqxuylxh | Snort - Katherine Michel's Profile
-https://www.youtube.com/ | (185) YouTube
--->
+Django Fellow Reports
+https://forum.djangoproject.com/c/internals/5
+https://noumenal.es/stack-report/towards-async-transactions-in-django/
 
 
-<!--
-https://newsletter.pragmaticengineer.com/p/how-to-be-a-10x-engineer-interview
-https://newsletter.pragmaticengineer.com/p/measuring-developer-productivity
-https://www.developing.dev/p/why-most-engineers-arent-10x-engineers
+* [What's New Changelog](https://docs.python.org/dev/whatsnew/changelog.html#changelog)
 
+https://docs.python.org/3/whatsnew/index.html
+https://docs.python.org/3.16/whatsnew/3.16.html
 
-## Engineering
+https://docs.djangoproject.com/en/6.1/releases/
+https://docs.djangoproject.com/en/6.1/releases/6.1/
+https://docs.djangoproject.com/en/dev/internals/deprecation/#deprecation-removed-in-6-1
+https://docs.djangoproject.com/en/dev/internals/deprecation/#django-deprecation-timeline
 
-https://jacobian.org/posts/ | Posts - Jacob Kaplan-Moss
+https://docs.djangoproject.com/en/dev/internals/
+https://docs.djangoproject.com/en/dev/internals/contributing/
 
+https://forum.djangoproject.com/
 
-Cal Paterson
-https://calpaterson.com
-
-
-https://github.com/jordan-cutler/path-to-senior-engineer-handbook | jordan-cutler/path-to-senior-engineer-handbook: All the resources you need to get to Senior Engineer and beyond
-
-## Ryan Peterman
-
-https://www.developing.dev/
-https://read.developing.dev/ | The Developing Dev by Ryan Peterman
-https://twitter.com/ryanlpeterman/
-https://www.developing.dev/p/5-skills-all-10x-engineers-have
-https://twitter.com/ryanlpeterman/status/1698920313567023167 | Ryan Peterman on X: "I grew from Junior (L3) to Staff Engineer (L6) in 3 years at Meta and write a newsletter about software eng career growth. For a limited time, new subscribers will receive a free PDF guide on how to grow to IC6 in 3 years in my welcome email:" / X
-https://twitter.com/ryanlpeterman/status/1698916241266847932 | Ryan Peterman on X: "Get promoted to senior engineer (IC5) faster with &lt;5 minutes of reading a week" / X
-
-## Engineering Templates
-
-https://twitter.com/ryanlpeterman/status/1771678222557847764 | Ryan Peterman on X: "Writing is one of the most important skills for software engineers. A lot of it is repetitive in structure (e.g. design docs, post mortems, etc). Here are my top 6 software engineering templates that I wish I had sooner:" / X
-https://docs.google.com/document/d/1RUvEIT_Qh9VrViiDpf0ynLPD9EpteoMJ7IsxHBvuB4Y/edit#heading=h.x2106vzn2dx | Launch Post Template - Google Docs
-https://docs.google.com/spreadsheets/d/1hxjvBAu0qo4H_8GUiIkUsv51ere9KszxxG9Fq3mWvdY/edit#gid=1493514154 | Simple Timeline Template For Eng Projects - Google Sheets
-https://docs.google.com/document/d/1CAvwd6IaaThBWU_MiYKgtt3S7h8psAdNNkbKeYExR0k/edit#heading=h.67pyboai2u34 | Direction Doc - Google Docs
-https://docs.google.com/document/d/1ZT5KqN5gOW60FA-wEi4cMq3_bIx2fvrE93cTqDLDPhg/edit | Diff (or PR) Template - Google Docs
-https://docs.google.com/document/d/1gUwx-nG_WHuoRUAyCqUd7mKnSo_uGWZ8spW-LGrXt58/edit#heading=h.y6q9u4ltqlnb | Eng Postmortem Template - Google Docs
-https://docs.google.com/document/d/1WMG_gt67eW9RYl33R02KEv2RxFvuMldg1s_TcM0Sn2M/edit#heading=h.psi98t855m9r | Eng Design Doc - Google Docs
-
-
-## The Pragmatic Engineer
-
-Pragmatic Engineer
-https://www.pragmaticengineer.com/ | The Pragmatic Engineer
-https://twitter.com/Pragmatic_Eng
-https://x.com/GergelyOrosz
-https://blog.pragmaticengineer.com/
-https://blog.pragmaticengineer.com/author/gergely/ | Gergely Orosz - The Pragmatic Engineer - The Pragmatic Engineer
-
-https://www.linkedin.com/in/gergelyorosz/ | Gergely Orosz | LinkedIn
-https://www.linkedin.com/in/gergelyorosz/recent-activity/all/ | Activity | Gergely Orosz | LinkedIn
-https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2023 | The Pragmatic Engineer in 2023 - by Gergely Orosz
-https://newsletter.pragmaticengineer.com/about | (1) About - The Pragmatic Engineer
-https://blog.pragmaticengineer.com/my-reading-list/ | My Reading & Listening List - The Pragmatic Engineer
-
-https://blog.pragmaticengineer.com/a-philosophy-of-software-design-review/ | A Philosophy of Software Design: My Take (and a Book Review) - The Pragmatic Engineer
-https://blog.pragmaticengineer.com/software-architecture-is-overrated/ | Software Architecture is Overrated, Clear and Simple Design is Underrated - The Pragmatic Engineer
-
-https://newsletter.pragmaticengineer.com/p/facebook
-
-
-## Gregor
-
-https://architectelevator.com/book/ | My Books: Architecture, Cloud, and More - The Architect Elevator
-https://architectelevator.com/workshops/ | Ride the Architect Elevator! - The Architect Elevator
-https://architectelevator.com/architecture/coupling-facets/ | Coupling and Control Flow in Distributed Systems - The Architect Elevator
-
-Advanced Integration Patterns: Coupling and Control Flow gregor hohpe
-https://www.youtube.com/watch?v=FGKGdUiZKto
-https://d1.awsstatic.com/events/Summits/reinvent2023/API309_Advanced-integration-patterns-and-trade-offs-for-loosely-coupled-systems.pdf
-
-https://www.linkedin.com/posts/ghohpe_enterpriseintegrationpatterns-london-apidays-activity-7238799541347475456-2rtn/?utm_source=share&utm_medium=member_desktop
-
-## Addy 
-
-Software engineering: efficiency vs. effectiveness
-https://www.youtube.com/watch?v=lqcKquUl3Wk
-
-21 Lessons from 14 Years at Google
-https://addyo.substack.com/p/21-lessons-from-14-years-at-google
-
-https://substack.com/@addyosmani
-
-## Architecture Notes
-
-https://architecturenotes.co/ | Architecture Notes — System Design & Software Architectures Explained
-https://architecturenotes.co/s/newsletter
-
-https://architecturenotes.co/database-sharding-explained/ | Database Sharding Explained
-https://architecturenotes.co/redis/ | Redis Explained
-https://twitter.com/arcnotes/status/1686402672302444544 | Architecture Notes on Twitter: "Redis Explained https://t.co/yd92b1uXFv https://t.co/YcCOSSyv4H" / X
-https://architecturenotes.co/fallacies-of-distributed-systems/ | Fallacies of Distributed Systems
-
-## Architectures at Scale
-
-https://news.ycombinator.com/item?id=30986893 | Ask HN: Where can I see many examples of real companies' software architecture? | Hacker News
-
-## High Scalability
-
-https://highscalability.com/ | High Scalability
-https://highscalability.com/start-here/ | Start Here - High Scalability -
-http://highscalability.com/all-time-favorites/ | All Time Favorites -
-http://highscalability.com/blog/category/example
-
-https://wayback-api.archive.org/web/*/https://highscalability.com/* | Wayback Machine
-https://web.archive.org/web/sitemap/https://highscalability.com/ | Wayback Machine
-https://web.archive.org/web/20230127170451/http://highscalability.com/all-posts/ | All Posts -
-
-https://web.archive.org/web/sitemap/http://highscalability.com/ | Wayback Machine
-https://web.archive.org/web/*/http://highscalability.com/* | Wayback Machine
-https://web.archive.org/web/20190404035701/http://highscalability.com/blog/category/concurrency | High Scalability -
-
-https://web.archive.org/web/20240108211250/http://highscalability.com/all-time-favorites/ | All Time Favorites -
-https://web.archive.org/web/20240124013936/http://highscalability.com/blog/category/example | High Scalability -
-https://web.archive.org/web/20231128085042/http://highscalability.squarespace.com/blog/category/strategy | High Scalability -
-
-https://github.com/mgp/book-notes/blob/master/high-scalability-notes.markdown | book-notes/high-scalability-notes.markdown at master · mgp/book-notes
-
-http://highscalability.com/blog/2015/3/9/the-architecture-of-algolias-distributed-search-network.html | The Architecture of Algolia’s Distributed Search Network - High Scalability -
--->
-
-
-
-## Infrastructure Books
-
-Anthony Shaw
-* [CPython Internals: Your Guide to the Python 3 Interpreter](https://www.amazon.com/CPython-Internals-Guide-Python-Interpreter-ebook/dp/B0BCNSDSYP)
-
-Alfred V. Aho, Monica S. Lam, Ravi Sethi, and Jeffrey D. Ullman 
-* [Compilers: Principles, Techniques, and Tools (Dragon Book)](https://en.wikipedia.org/wiki/Compilers:_Principles,_Techniques,_and_Tools)
-
-<!--
-https://suif.stanford.edu/dragonbook/ | Compilers: Principles, Techniques, and Tools (Dragon Book)
--->
-
-Martin Klepmann
-* [Designing Data-Intensive Applications, 2nd Edition](https://learning.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/)
-* [Designing Data-Intensive Applications Poster](https://dataintensive.net/poster.html)
-* [Please stop calling databases CP or AP](https://martin.kleppmann.com/2015/05/11/please-stop-calling-databases-cp-or-ap.html)
-
-Unmesh Joshi
-* [Patterns of Distributed Systems](https://learning.oreilly.com/library/view/patterns-of-distributed/9780138222246/)
-
-Brendan Burns, Tom Beyer
-* [Designing Distributed Systems: Patterns and Paradigms for Scalable, Reliable Systems Using Kubernetes, 2nd Edition](https://learning.oreilly.com/library/view/designing-distributed-systems/9781098156343/)
-
-Sam Newman
-* [Building Resilient Distributed Systems](https://learning.oreilly.com/library/view/building-resilient-distributed/9781098163532/)
-* [Building Microservices](https://learning.oreilly.com/library/view/building-microservices-2nd/9781492034018/)
-* [Monolith to Microservices](https://learning.oreilly.com/library/view/monolith-to-microservices/9781492047834/)
-
-<!--
-https://samnewman.io/books/building-resilient-distributed-systems/
--->
-
-Dominik Tornow
-* [Think Distributed Systems](https://learning.oreilly.com/library/view/think-distributed-systems/9781633436176/)
-
-Ian Gorton
-* [Foundations of Scalable Systems](https://learning.oreilly.com/library/view/foundations-of-scalable/9781098106058/)
-
-Alex Petrov
-* [Database Internals](https://learning.oreilly.com/library/view/database-internals/9781492040330/)
-
-Laine Campbell, Charity Majors
-* [Database Reliability Engineering](https://learning.oreilly.com/library/view/database-reliability-engineering/9781491925935/)
-
-Brendan Gregg
-* [Systems Performance, 2nd Edition](https://learning.oreilly.com/library/view/systems-performance-2nd/9780136821694/)
-* [Linux Performance](https://www.brendangregg.com/linuxperf.html)
-
-Camille Fournier
-* [Platform Engineering](https://learning.oreilly.com/library/view/platform-engineering/9781098153632/)
-
-Charity Majors, Liz Fong-Jones, George Miranda
-* [Observability Engineering, 2nd Edition](https://learning.oreilly.com/library/view/observability-engineering-2nd/9781098179915/)
-
-Titus Winters, Tom Manshreck, Hyrum Wright
-* [Software Engineering at Google](https://learning.oreilly.com/library/view/software-engineering-at/9781492082781/)
-
-Betsy Beyer, Chris Jones, Christof Leng, David Huska, Jennifer Petoff, Niall Richard Murphy, David K. Rensin, Kent Kawahara, Stephen Thorne
-* [Site Reliability Engineering, 2nd Edition](https://learning.oreilly.com/library/view/site-reliability-engineering/9798341607675/)
-* [The Site Reliability Workbook](https://learning.oreilly.com/library/view/the-site-reliability/9781492029496/)
-
-
-<!--
-https://learning.oreilly.com/library/view/site-reliability-engineering/9798341607675/ch03.html
-AI for SRE
-https://learning.oreilly.com/library/view/site-reliability-engineering/9798341607675/ch04.html
-
-
-## SRE
-
-https://learn.microsoft.com/en-us/azure/site-reliability-engineering/resources/books
-
-https://github.com/linkedin/school-of-sre | linkedin/school-of-sre: At LinkedIn, we are using this curriculum for onboarding our entry level talents into the SRE role.
-
-https://landing.google.com/sre/books
-https://sre.google/books/ | Google - Site Reliability Engineering
-
-Heather Adkins, Betsy Beyer, Paul Blankinship, Ana Oprea, Piotr Lewandowski, Adam Stubblefield
-Building Secure & Reliable Systems
-https://google.github.io/building-secure-and-reliable-systems/raw/toc.html
-
-https://web.archive.org/web/20210318162005/https://twitter.com/rklau/status/1372583499245314051
-https://sre.google/sre-book/table-of-contents/ | Google - Site Reliability Engineering
-https://sre.google/sre-book/reliable-product-launches/ | Google - Site Reliability Engineering
-https://sre.google/sre-book/monitoring-distributed-systems/
-https://sre.google/sre-book/managing-incidents/
-https://sre.google/sre-book/handling-overload/ | Google - Site Reliability Engineering
-https://sre.google/sre-book/launch-checklist/
-
-https://sre.google/resources/
-https://sre.google/resources/#all-resources
-
-SREcon19 Americas - SRE Classroom - How to Design a Distributed System in 3 Hours
-https://www.youtube.com/watch?v=ohtqI3AHR0k
-
-https://news.ycombinator.com/from?site=sre.google | Submissions from sre.google | Hacker News
-
-https://lemurbook.com/devops-and-sre-contribution/ | DevOps and SRE Contribution – The Lemur Book
--->
-
-Gene Kim, Jez Humble, Patrick Debois, John Willis, Nicole Forsgren
-* [The DevOps Handbook, 2nd Edition](https://learning.oreilly.com/library/view/the-devops-handbook/9781098182281/)
-
-<!--
-https://learning.oreilly.com/library/view/devops-for-dummies/9781119552222/
+https://www.djangoproject.com/foundation/teams/
 -->
 
 <!--
-## Managing Projects
+## Python Roadmap
 
-The Definition of Priority Codes (P0, P1, P2, P3, P4)
-https://www.linkedin.com/pulse/definition-priority-codes-p0-p1-p2-p3-p4-technical-victor-pudeyev/
+### Python Discussion
 
+https://discuss.python.org/
+https://discuss.python.org/latest | (7) Latest topics - Discussions on Python.org
+https://discuss.python.org/c/core-dev/23 | Latest Core Development topics - Discussions on Python.org
 
-## DevOps, SRE, and Incidents
+### Python Core
 
-https://stackoverflow.blog/2023/05/03/dont-panic-a-playbook-for-managing-any-production-incident/ | Don’t panic! A playbook for managing any production incident - Stack Overflow Blog
+Python Language Summit and Python Core Dev Sprint
 
-https://about.gitlab.com/developer-survey/ | GitLab 2023 Global DevSecOps Report Series | GitLab
-https://browser.engineering/ | Web Browser Engineering
+### Language Summit
 
-Browser
-https://contrachrome.com/comic/page02/ | https://contrachrome.com/comic/page02/
-
-https://incident.io/guide/ | Incident Management Guide
-
-
-## Google
-
-https://www.coursera.org/professional-certificates/google-it-automation | Google IT Automation with Python Professional Certificate | Coursera
+https://discuss.python.org/t/announcing-the-python-language-summit-2022-blog-posts/15682 | Announcing the Python Language Summit 2022 blog posts - Core Development - Discussions on Python.org
 -->
 
+## Django Official Roadmap and Versions
 
-## Classic Books
-
-John Ousterhout
-* [A Philosophy of Software Design, 2nd Edition](https://www.amazon.com/Philosophy-Software-Design-2nd/dp/173210221X/)
-
-The Gang of Four
-* [Design Patterns: Elements of Reusable Object-Oriented Software](https://learning.oreilly.com/library/view/design-patterns-elements/0201633612/)
-
-Eric Evans
-* [Domain-Driven Design: Tackling Complexity in the Heart of Software](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software-ebook/dp/B00794TAUG)
-
-David Thomas and Andrew Hunt
-* [The Pragmatic Programmer: your journey to mastery, 20th Anniversary Edition, 2nd Edition](https://learning.oreilly.com/library/view/the-pragmatic-programmer/9780135956977/)
-
-Steve McConnell
-* [Code Complete](https://learning.oreilly.com/library/view/code-complete-2nd/0735619670/)
-
-Frederick P. Brooks Jr. 
-* [Mythical Man-Month, The: Essays on Software Engineering, Anniversary Edition, 2nd Edition](https://learning.oreilly.com/library/view/mythical-man-month-the/0201835959/)
+Supported Versions
+* [Supported Versions](https://www.djangoproject.com/download/#supported-versions)
 
 <!--
-https://tidyfirst.substack.com/p/humans-data | Humans >> Data - by Kent Beck
-https://en.wikipedia.org/wiki/Extreme_programming | Extreme programming - Wikipedia
-https://cleancoders.com/ | Clean Coders: Level up your code.
-https://cleancoders.com/library/all | Clean Coders: Level up your code.
+## Django Roadmap
 
-Kent Beck
-https://www.amazon.com/stores/author/B000APC0EY
-https://www.amazon.com/Test-Driven-Development-Kent-Beck/dp/0321146530/ref=monarch_sidesheet_title
-https://www.amazon.com/Implementation-Patterns-Addison-Wesley-Signature-Beck-ebook/dp/B0CY52FJDB
-https://www.amazon.com/Extreme-Programming-Explained-Embrace-Change-ebook/dp/B00N1ZN6C0
+https://code.djangoproject.com/wiki/Version5.1Roadmap | Version5.1Roadmap – Django
 
-Robert C. Martin
-https://www.amazon.com/stores/Robert-C.-Martin/author/B000APG87E
-Clean
-https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship-ebook/dp/B001GSTOAM
-https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure-ebook/dp/B075LRM681
-https://www.amazon.com/Clean-Coder-Conduct-Professional-Programmers-ebook/dp/B0050JLC9Y
-https://www.amazon.com/Clean-Agile-Basics-Robert-Martin-ebook/dp/B07XTL99JQ
-https://www.amazon.com/Clean-Craftsmanship-Disciplines-Standards-Ethics-ebook/dp/B095C16LSW
-https://www.amazon.com/We-Programmers-Chronicle-Coders-Robert-ebook/dp/B0DPSV5Q94
-https://www.amazon.com/Functional-Design-Principles-Patterns-Practices-ebook/dp/B0CGHQKGYG
+https://django-release-cycle.glitch.me/
+https://jefftriplett.com/django-release-cycle/
+https://twitter.com/webology/status/1235628234148110336
 
-https://github.com/ittus/Refactoring-summary-2nd-javascript | ittus/Refactoring-summary-2nd-javascript: Summary of "Refactoring: Improving the Design of Existing Code (2nd Edition)" by Martin Fowler
+## Django Roadmap
 
-Martin Fowler
-https://martinfowler.com/books/
-https://www.amazon.com/stores/Martin-Fowler/author/B000AQ6PGM
-https://www.amazon.com/Domain-Specific-Languages-Addison-Wesley-Signature-Fowler-ebook/dp/B003ZUYJ3G
-https://www.amazon.com/UML-Distilled-Standard-Modeling-Language-ebook/dp/B000OZ0N8A
-https://www.amazon.com/Analysis-Patterns-Reusable-Object-Models-ebook/dp/B0186FU89I
-
-https://martinfowler.com/architecture/ | Software Architecture Guide
-
-  * [Martin Fowler: Microservices Resource Guide](https://martinfowler.com/microservices)
-
-https://refactoring.com/catalog/changeValueToReference.html
-
-
-## Martin Fowler
-
-https://martinfowler.com/bliki/DomainDrivenDesign.html | DomainDrivenDesign
-
-https://martinfowler.com/articles/uncovering-mainframe-seams.html | Uncovering the Seams in Mainframes for Incremental Modernisation
-https://martinfowler.com/bliki/TwoPizzaTeam.html | Two Pizza Team
-https://martinfowler.com/bliki/OutcomeOriented.html | Outcome Oriented
-https://martinfowler.com/bliki/ActivityOriented.html | Activity Oriented
-https://martinfowler.com/bliki/BusinessCapabilityCentric.html | Business Capability Centric
-https://martinfowler.com/articles/products-over-projects.html | Products Over Projects
-https://martinfowler.com/bliki/TeamTopologies.html | Team Topologies
-https://martinfowler.com/bliki/ConwaysLaw.html | Conway's Law
-
-https://martinfowler.com/articles/collection-pipeline/
-
-https://martinfowler.com/bliki/BranchByAbstraction.html | BranchByAbstraction
-
-
-https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-443-15406-5
-
-Hanson, Chris, Sussman, Gerald Jay
-https://archive.org/details/software-design-for-flexibility_how-to-avoid-programming-yourself-into-a-corner_hanson_sussman/mode/2up
-Software Design for Flexibility
-https://en.wikipedia.org/wiki/Software_Design_for_Flexibility | Software Design for Flexibility - Wikipedia
-
-See README for associated course
-https://github.com/jeffhhk/SoftwareDesignForFlexibility
-
-Thinking in Systems
-https://twitter.com/sarah_edo/status/1597598815959527425 | https://twitter.com/sarah_edo/status/1597598815959527425
-Donella H. Meadows, Diana Wright
-https://www.amazon.com/Thinking-Systems-Donella-H-Meadows/dp/1603580557
-
-## Leverage Points
-
-https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/ | Leverage Points: Places to Intervene in a System - The Donella Meadows Project
-https://twitter.com/michael_nielsen/status/1635019874958462976 | Michael Nielsen on Twitter: "Donella Meadows, "Leverage Points: Places to Intervene in a System": https://t.co/sBX9GBzag2 A famous, difficult article. It's difficult in part because it's easy to be distracted by the (many) errors, &amp; miss what is valuable. But very stimulating!" / Twitter
+Django on the Med/Roadmaps
+https://djangomed.eu/
+https://buttondown.com/django-on-the-med/archive/django-on-the-med-is-back/
+https://forum.djangoproject.com/t/informal-roadmap-retrospective-workshops-for-django/26835
+https://www.paulox.net/2024/01/19/my-django-roadmap-ideas/
+https://dev.to/adamghill/django-roadmap-2024-2ocn
+https://www.better-simple.com/django/2024/01/25/informal-django-roadmap/ | Informal Django Roadmap Ideas for 2024 · Better Simple
 -->
 
-## AI Books
-
-Addy Osmani
-* [Web Performance Engineering in the Age of AI](https://learning.oreilly.com/library/view/web-performance-engineering/9798341660182/)
-* [Beyond Vibe Coding](https://learning.oreilly.com/library/view/beyond-vibe-coding/9798341634749/)
+## Python Feature Roundups
 
 <!--
-https://www.oreilly.com/pub/au/5271
+## Python 3.13
+
+https://docs.python.org/3.13/whatsnew/3.13.html | What’s New In Python 3.13 — Python 3.13.0b1 documentation
+
+https://realpython.com/python38-new-features/
+https://realpython.com/python37-new-features/ | Cool New Features in Python 3.7 – Real Python
+https://realpython.com/python-news-july-2021/ | Python News: What's New From July 2021? – Real Python
+https://realpython.com/python-news-march-2021/ | Python News: What's New From March 2021? – Real Python
+https://learndjango.com/tutorials/whats-new-django-31 | What's New in Django 3.1? | LearnDjango.com
+
+https://savannah.dev/posts/the-coolest-feature-in-314/
 -->
 
-## Patterns Books
-
-Martin Fowler
-* [Patterns of Enterprise Application Architecture](https://learning.oreilly.com/library/view/patterns-of-enterprise/0321127420/)
+## Django Feature Roundups
 
 <!--
-Patterns in Enterprise Software
-https://martinfowler.com/articles/enterprisePatterns.html
--->
+## Django New Release
 
-Gregor Hohpe, Bobby Woolf, Michele Danieli, Jean-Francois Landreau
-* [Enterprise Integration Patterns: Designing, Building, and Deploying Messaging Solutions](https://learning.oreilly.com/library/view/enterprise-integration-patterns/0321200683/)
+Django 5.0
+https://twitter.com/AdamChainz/status/1728016504656970004 | Adam Johnson on X: "In #Django 5.1, test client methods will have a new query_params parameter to simplify adding URL query parameters. Thanks to Tom Carrick for the PR, @carlton, David Sanders and @felixxm for reviewing, and everyone who participated in the forum discussion. https://t.co/xM4btkp54d" / X
 
-<!--
-https://en.wikipedia.org/wiki/Enterprise_Integration_Patterns
-https://www.enterpriseintegrationpatterns.com/
-https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html
-https://www.enterpriseintegrationpatterns.com/ramblings/eip1_examples_updated.html
-https://github.com/spac3lord/eip
--->
+DRF, Wagtail
 
-
-Gregor Hohpe, Bobby Woolf, Michele Danieli, Jean-Francois Landreau
-* [The Software Architect Elevator](https://learning.oreilly.com/library/view/the-software-architect/9781492077534/)
-* [Platform Strategy: Innovation Through Harmonization](https://www.amazon.com/Platform-Strategy-Innovation-Harmonization-Architect-ebook/dp/B0GD1TT9D4/)
-
-<!--
-https://leanpub.com/platformstrategy | Platform Strategy by Gregor Hohpe [Leanpub PDF/iPad/Kindle]
--->
-
-Addy Osmani
-* [Learning JavaScript Design Patterns, 2nd Edition](https://learning.oreilly.com/library/view/learning-javascript-design/9781098139865/)
-
-Mark Richards, Neal Ford, Raju Gandhi, Pramod Sadalage, Zhamak Dehghani, Rebecca Parsons, Patrick Kua
-* [Software Architecture Patterns, Antipatterns, and Pitfalls](https://learning.oreilly.com/library/view/software-architecture-patterns/0642572221119/)
-* [Architecture as Code](https://learning.oreilly.com/library/view/architecture-as-code/9798341640368/)
-* [Software Architecture: The Hard Parts](https://learning.oreilly.com/library/view/software-architecture-the/9781492086888/)
-* [Fundamentals of Software Architecture, 2nd Edition](https://learning.oreilly.com/library/view/fundamentals-of-software/9781098175504/)
-* [Building Evolutionary Architectures, 2nd Edition](https://learning.oreilly.com/library/view/building-evolutionary-architectures/9781492097532/)
-
-Tanu McCabe
-* [Fundamentals of Enterprise Architecture](https://learning.oreilly.com/library/view/fundamentals-of-enterprise/9781098159368/)
-
-Nathaniel Schutta, Dan Vega
-* [Fundamentals of Software Engineering](https://learning.oreilly.com/library/view/fundamentals-of-software/9781098143220/)
-
-
-## Refactoring
-
-Scott W. Ambler, Pramod J. Sadalage
-* [Refactoring Databases: Evolutionary Database Design](https://learning.oreilly.com/library/view/refactoring-databases-evolutionary/0321293533/)
-
-Michael Feathers
-* [Working Effectively with Legacy Code](https://www.oreilly.com/library/view/working-effectively-with/0131177052/)
-
-Martin Fowler
-* [Refactoring: Improving the Design of Existing Code](https://learning.oreilly.com/library/view/refactoring-improving-the/9780134757681/)
-* [Refactoring Catalog](https://refactoring.com/catalog/)
-
-Kent Beck
-* [Tidy First?](https://learning.oreilly.com/library/view/tidy-first/9781098151232/)
-
-<!--
-## Tidy First
-
-https://tidyfirst.substack.com/p/constantines-equivalence | Constantine's Equivalence - by Kent Beck
-https://tidyfirst.substack.com/p/dissecting-a-case-of-imposter-syndrome | Dissecting a Case of Imposter Syndrome - by Kent Beck
-
-https://martinfowler.com/bliki/Yagni.html | Yagni
-https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it | You aren't gonna need it - Wikipedia
--->
-
-## Engineering Performance and Management Books
-
-Andy Grove
-* [High Output Management](https://www.amazon.com/High-Output-Management-Andrew-Grove-ebook/dp/B015VACHOK)
-
-Addy Osmani
-* [The Effective Software Engineer](https://learning.oreilly.com/library/view/the-effective-software/9798341638167/)
-* [Leading Effective Engineering Teams](https://learning.oreilly.com/library/view/leading-effective-engineering/9781098148232/)
-  
-Gergely-Orosz
-* [The Software Engineer's Guidebook](https://learning.oreilly.com/library/view/the-software-engineers/9789083381831/)
-
-Tanya Reilly
-* [The Staff Engineer's Path](https://learning.oreilly.com/library/view/the-staff-engineers/9781098118723/)
-
-Will Larson, Tanya Reilly 
-* [Staff Engineer: Leadership beyond the management track](https://www.amazon.com/Staff-Engineer-Leadership-beyond-management-ebook/dp/B08RMSHYGG)
-* [Crafting Engineering Strategy](https://learning.oreilly.com/library/view/crafting-engineering-strategy/9798341645516/)
-* [The Engineering Executive's Primer](https://learning.oreilly.com/library/view/the-engineering-executives/9781098149475/)
-* [An Elegant Puzzle: Systems of Engineering Management](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management-ebook)
-
-Sarah Drasner
-* [Engineering Management for the Rest of Us](https://www.amazon.com/Engineering-Management-Rest-Sarah-Drasner-ebook/dp/B0BGYVDX35)
-
-Camille Fournier
-* [The Manager's Path](https://learning.oreilly.com/library/view/the-managers-path/9781491973882/)
-* [97 Things Every Engineering Manager Should Know](https://learning.oreilly.com/library/view/97-things-every/9781492050896/)
-
-
-  
-<!--
-https://www.simonandschuster.com/books/Burn-Book/Kara-Swisher/9781982163891
-
-https://github.com/jordan-cutler/path-to-senior-engineer-handbook
-https://read.highgrowthengineer.com/p/becoming-a-go-to-person-gets-you
-https://github.com/ryanburgess/engineer-manager | ryanburgess/engineer-manager: A list of engineering manager resource links.
-
-
-https://www.engguidebook.com/
-
-
-
-Mary Poppendieck
-https://www.amazon.com/stores/Mary-Poppendieck/author/B001IGNU3O
-https://www.amazon.com/Lean-Software-Development-Agile-Toolkit-ebook/dp/B0DHY7W24R?ref_=ast_author_dp
-
-Jez Humble and 
-https://www.amazon.com/Modern-Software-Engineering-Better-Faster-ebook/dp/B09GG6XKS4
-https://www.amazon.com/Continuous-Delivery-Deployment-Automation-Addison-Wesley-ebook/dp/B003YMNVC0
-https://www.amazon.com/Software-Architecture-Metrics-Christian-Ciceri-ebook/dp/B0B1NZ8Z5V
-Accelerate
-https://www.amazon.com/Accelerate-Building-Performing-Technology-Organizations/dp/B07BMBYHXL/
-https://www.amazon.com/DevOps-Handbook-World-Class-Reliability-Organizations-ebook/dp/B09G2GS39R/
-
-https://www.amazon.com/Release-Design-Deploy-Production-Ready-Software-ebook/dp/B0DGX43D9B
-
-
-
-## Interesting
-
-What Happens When
-
-High Performance Browser Networking
-* [High Performance Browser Networking](https://hpbn.co)
-* [Ilya Grigorik](https://www.igvita.com/)
-
-https://www.quora.com/What-are-the-numbers-that-every-computer-engineer-should-know-according-to-Jeff-Dean | What are the numbers that every computer engineer should know, according to Jeff Dean? - Quora
-
-CPUs and Threads
-https://www.linkedin.com/posts/maheshma_cpu-development-technology-activity-7215165124485996545-nKty/?utm_source=share&utm_medium=member_desktop
-
-
-https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html
-
-
-Mastering API Architecture
-James Gough, Daniel Bryant, Matthew Auburn
-https://learning.oreilly.com/library/view/mastering-api-architecture/9781492090625/
-
-https://www.amazon.com/Domain-Driven-Design-Reference-Definitions-Summaries/dp/1457501198
-
-
-
-https://learning.oreilly.com/playlists/ac362937-468b-4eed-805b-97766dcd70a4/
-
-See others in the series
-https://www.amazon.com/UNIX-Programming-Addison-Wesley-Professional-Computing-ebook/dp/B003U2T5BA
-
-
-
-## SICP
-
-## Python
-
-https://wizardforcel.gitbooks.io/sicp-in-python/content/ | Introduction | SICP in Python
-https://github.com/florianmari/SICP-Python-ebook/tree/master/01-building-abstractions-with-functions | SICP-Python-ebook/01-building-abstractions-with-functions at master · florianmari/SICP-Python-ebook
-
-Structure and Interpretation of Computer Programs
-http://web.mit.edu/alexmv/6.037/sicp.pdf | Structure and Interpretation of Computer Programs
-https://mitpress.mit.edu/9780262543231/structure-and-interpretation-of-computer-programs/ | Structure and Interpretation of Computer Programs
-
-https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs | Structure and Interpretation of Computer Programs - Wikipedia
-https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs,_JavaScript_Edition | Structure and Interpretation of Computer Programs, JavaScript Edition - Wikipedia
-
-## End of SICP
-
-https://irreal.org/blog/?p=11127 | Sussman Explains the End of SICP | Irreal
-https://www.youtube.com/watch?v=OgRFOjVzvm0 | (1) SICP: the end of an era - YouTube
+Encode
+http://www.encode.io/reports/november-2017 | http://www.encode.io/reports/november-2017
+https://twitter.com/_tomchristie/status/1256210735056785409
 -->
 
 <!--
-Software Design by Example
-https://inkfishbooks.indielite.org/book/9781032725253 | Software Design by Example: A Tool-Based Introduction with Python (Hardcover) | Ink Fish Books
-https://third-bit.com/2024/04/01/sdxpy-introduction/ | The Third Bit · Software Design by Example in Python 1: Introduction
-https://www.amazon.com/Software-Design-Example-Greg-Wilson/dp/1032725214 | Software Design by Example: Wilson, Greg: 9781032725215: Amazon.com: Books
-https://github.com/gvwilson/sdxpy | gvwilson/sdxpy: Software Design by Example: a tool-based introduction with Python
+## Python Releases
 
+New Releases and Pre-Releases
+* [Python Downloads](https://www.python.org/downloads)
+* [Python Pre-Releases](https://www.python.org/download/pre-releases/)
 
-Algorithms
-
-MIT Intro to Algos
-https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/ | Lecture Videos | Introduction to Algorithms | Electrical Engineering and Computer Science | MIT OpenCourseWare
-
-https://www.amazon.com/Introduction-Algorithms-fourth-Thomas-Cormen/dp/026204630X
-
-https://www.amazon.com/Algorithm-Design-Manual-Computer-Science-ebook/dp/B08L5JZRHD
-https://www.amazon.com/Algorithms-Algorithms_4-Robert-Sedgewick-ebook/dp/B004P8J1NA
-
-Python
-https://www.amazon.com/Fluent-Python-Luciano-Ramalho-ebook/dp/B09WZJMMJP
-https://www.amazon.com/Python-Crash-Course-2nd-Edition/dp/1593279280
-https://www.feldroy.com/two-scoops-of-django
-
-
-https://www.amazon.com/Writing-Compiler-Programming-Language-Scratch-ebook/dp/B09WJY1MH7/
-https://www.amazon.com/Crafting-Interpreters-Robert-Nystrom-ebook/dp/B09BCCVLCL
-https://www.amazon.com/Programming-Language-PROGRAMMING-LANG-_p2-ebook/dp/B009ZUZ9FW
-
-https://www.amazon.com/JavaScript-Good-Parts-ebook/dp/B0026OR2ZY
-https://www.amazon.com/Learning-JavaScript-Design-Patterns-Osmani-ebook/dp/B0C3WVFH7Q
-https://www.amazon.com/JavaScript-Patterns-Better-Applications-Coding-ebook/dp/B0046RERXE
-https://www.amazon.com/JavaScript-Definitive-Most-Used-Programming-Language-ebook/dp/B088P9Q6BB
-https://www.amazon.com/Learning-TypeScript-Josh-Goldberg-ebook/dp/B0B35C211B
-https://www.amazon.com/Programming-TypeScript-Making-JavaScript-Applications-ebook/dp/B07R86FL4K
-https://www.amazon.com/TypeScript-Cookbook-Stefan-Baumgartner-ebook/dp/B0CF49YMNY
-https://www.amazon.com/Effective-TypeScript-Specific-Ways-Improve-ebook/dp/B0D2SGRTGR
-
-
-https://www.amazon.com/Web-Performance-Daybook-Techniques-Optimizing-ebook/dp/B008CQA8BA
-
-https://www.amazon.com/AI-Engineering-Building-Applications-Foundation-ebook/dp/B0DPLNK9GN
-
-
-https://www.amazon.com/Balancing-Coupling-Software-Design-Addison-Wesley-ebook/dp/B09RV3Z3TP
-
-
-DDD
-https://www.amazon.com/Learning-Domain-Driven-Design-Vlad-Khononov-ebook/dp/B09J2CMJZY
-https://www.amazon.com/Domain-Driven-Design-Reference-Definitions-Summaries/dp/1457501198
-
-Software construction tools
-UML, TLA+
-
-Head First Design Patterns
-https://www.amazon.com/Head-First-Design-Patterns-Object-Oriented-ebook/dp/B08P3X99QP
-
-
-
-https://kevlin.tel/
-https://www.amazon.com/stores/Kevlin-Henney/author/B0716N93KR
-https://www.amazon.com/Pattern-Oriented-Software-Architecture-Distributed-Computing/dp/0470059028
-
-https://www.amazon.com/Operating-Systems-Three-Easy-Pieces-ebook/dp/B00TPZ17O4
-
-https://www.amazon.com/Computer-Programming-Volumes-1-4A-Boxed/dp/0321751043/ref=zg_bs_3870_sccl_43/142-5992715-4814418?psc=1 | The Art of Computer Programming, Volumes 1-4A Boxed Set: 8580001170602: Computer Science Books @ Amazon.com
-
-https://en.wikipedia.org/wiki/How_to_Design_Programs | How to Design Programs - Wikipedia
-https://en.wikipedia.org/wiki/Essentials_of_Programming_Languages | Essentials of Programming Languages - Wikipedia
-https://www.amazon.com/User-Stories-Applied-Development-Addison-Wesley-ebook/dp/B0054KOL74
-
-https://www.amazon.com/Your-Code-Crime-Scene-Second-ebook/dp/B0D6WYJS74
-
-Joe Reis- Fundamentals of Data Engineering
-https://www.amazon.com/stores/author/B0B5KBBZDJ
-
-https://www.amazon.com/Kubernetes-Running-Dive-Future-Infrastructure/dp/1491935677
-https://www.amazon.com/Cloud-Native-Python-applications-microservices/dp/1787129314
-
-Gene Kim
-https://www.amazon.com/stores/author/B00AERCJ9E
-
-https://www.amazon.com/Dont-Make-Think-Revisited-Usability-ebook/dp/B00HJUBRPG
-
-https://www.amazon.com/Communication-Patterns-Jacqui-Read-ebook/dp/B0CKM8L13H
-
-## Ansible
-
-Net DevOps with Ansible on O'Reilly
--->
-
-
+Release Schedules
+* [PEP 537- Python 3.7 Release Schedule](https://www.python.org/dev/peps/pep-0537)
 
 <!--
-## System Design
+https://www.python.org/dev/peps/pep-0596/ | PEP 596 -- Python 3.9 Release Schedule | Python.org
 
-https://www.linkedin.com/posts/johncrickett_75-engineering-blogs-worth-reading-to-improve-activity-7126840575730839552-8N5F/?utm_source=share&utm_medium=member_desktop | Post | LinkedIn
+https://python-release-cycle.glitch.me/ | Python Release Cycle
 
-https://github.com/ashishps1/awesome-low-level-design | ashishps1/awesome-low-level-design: Learn Low Level Design (LLD) and prepare for interviews using free resources.
+## Python Dev
 
-https://github.com/Coder-World04/Complete-System-Design | Coder-World04/Complete-System-Design: This repository contains everything you need to become proficient in System Design
-https://github.com/ashishps1/awesome-system-design-resources | ashishps1/awesome-system-design-resources: This repository contains System Design resources which are useful while preparing for interviews and learning Distributed Systems
-
-Cheat Sheets
-https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know | donnemartin/system-design-primer: Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.
-https://github.com/donnemartin/system-design-primer#powers-of-two-table | donnemartin/system-design-primer: fLearn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.
-
-https://gist.github.com/vasanthk/485d1c25737e8e72759f | System Design Cheatsheet
-http://highscalability.com/blog/2011/1/26/google-pro-tip-use-back-of-the-envelope-calculations-to-choo.html | Google Pro Tip: Use Back-of-the-envelope-calculations to Choose the Best Design -High Scalability -
-
-https://news.ycombinator.com/item?id=38056547 | GitHub – system-design-primer: Learn how to design large-scale systems | Hacker News
-
-https://aakashgupta.substack.com/p/the-ultimate-guide-design-systems#%C2%A7what-are-design-systems-ds | The Ultimate Guide: Design Systems - by Aakash Gupta
-
-
-## Tech Articles to Read
-
-https://www.linkedin.com/search/results/content/?keywords=tech%20articles%20to%20read%20over%20the%20week&origin=SWITCH_SEARCH_VERTICAL&sid=8lU | "tech articles to read over the week" | Search | LinkedIn
-https://www.linkedin.com/search/results/content/?keywords=a%20good%20list%20of%20tech%20articles%20to%20read&origin=CLUSTER_EXPANSION&sid=ecq | "a good list of tech articles to read" | Search | LinkedIn
-
-## LinkedIn Teachers
-
-Rocky Bhatia
-https://www.linkedin.com/search/results/content/?keywords=rocky%20bhatia&origin=SWITCH_SEARCH_VERTICAL&sid=*3G | "rocky bhatia" | Search | LinkedIn
-
-https://www.linkedin.com/in/rocky-bhatia-a4801010/ | Rocky Bhatia | LinkedIn
-https://www.youtube.com/@learnwithrockybhatia | (244) Rocky Bhatia - YouTube
-https://www.linkedin.com/in/rocky-bhatia-a4801010/recent-activity/all/ | (1) Activity | Rocky Bhatia | LinkedIn
-https://courses.learnwithrockybhatia.com/ | Learnwithrockybhatia.com
+https://peps.python.org/pep-0101/ | PEP 101 – Doing Python Releases 101 | peps.python.org
+https://devguide.python.org/developer-workflow/development-cycle/index.html | Development cycle
+https://www.youtube.com/watch?v=PGZPSWZSkJI&t=2s | (17) Python 3.11 Release - YouTube
 -->
 
+## PEPs and PRs
 
 <!--
-## Definitions
+https://peps.python.org/pep-0684/ | PEP 684 – A Per-Interpreter GIL | peps.python.org
+https://discuss.python.org/t/pep-778-supporting-symlinks-in-wheels/53824/8 | PEP 778: Supporting Symlinks in Wheels - Packaging / Standards - Discussions on Python.org
+https://github.com/python/peps/pull/3786 | PEP 778: Add initial text and reserve 777 by ethanhs · Pull Request #3786 · python/peps
 
-https://www.techopedia.com/
-https://blogs.gartner.com/eric-knipp/2013/03/20/libraries-vs-services/ | https://blogs.gartner.com/eric-knipp/2013/03/20/libraries-vs-services/
-https://www.techopedia.com/definition/4389/wrapper-software-engineering | What is Wrapper? - Definition from Techopedia
+https://github.com/vinayak-mehta/python-peps-graph
 
-
-## Atlassian
-
-https://university.atlassian.com/student/catalog | Learn Jira, Confluence, Trello, Jira Service Management, Jira Align, and more Atlassian software with Atlassian University : Atlassian
-
-
-
-## Sites
-
-https://opensource.com/
-
-
-## Math and Engineering Code and Formulas
-
-https://github.com/Jam3/math-as-code | Jam3/math-as-code: a cheat-sheet for mathematical notation in code form
-
-https://github.com/dtjunkie/electronics-engineering-formulas | dtjunkie/electronics-engineering-formulas: A collection of formulas used in electronics engineering.
-
-
-## Project Based Learning
-
-https://github.com/practical-tutorials/project-based-learning | practical-tutorials/project-based-learning: Curated list of project-based tutorials
-https://github.com/codecrafters-io/build-your-own-x | codecrafters-io/build-your-own-x: Master programming by recreating your favorite technologies from scratch.
-
-
-
-## Learning Materials
-
-https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/download/ | Resources | Performance Engineering of Software Systems | Electrical Engineering and Computer Science | MIT OpenCourseWare
-
-https://github.com/charlax/professional-programming | charlax/professional-programming: A collection of learning resources for curious software engineers
-
-https://github.com/kdeldycke/awesome-falsehood | kdeldycke/awesome-falsehood: 😱 Falsehoods Programmers Believe in
-https://x.com/pganssle/status/1111643764349722624
-https://qntm.org/abolish
-https://www.zainrizvi.io/blog/falsehoods-programmers-believe-about-time-zones/ | Falsehoods programmers believe about time zones
-
-CTO
-https://github.com/92bondstreet/cto | 92bondstreet/cto: 👩‍🚀 A curated list of CTO resources.
-https://github.com/mateusz-brainhub/awesome-cto-resources | mateusz-brainhub/awesome-cto-resources: A community-curated list of awesome resources to help you grow as a CTO
-
-https://github.com/kuchin/awesome-cto#architecture | kuchin/awesome-cto: A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups
-https://github.com/kuchin/awesome-cto#technologies | kuchin/awesome-cto: A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups
-
-APIs
-https://github.com/public-apis/public-apis | public-apis/public-apis: A collective list of free APIs
-
-
-## Learning
-
-Don Knuth's Annual Christmas Lecture
-https://twitter.com/Grady_Booch/status/1607118853410271232
-
-https://twitter.com/hnasr/status/1686552725449064448 | Hussein Nasser on Twitter: "p.s. I recommend taking the Fundamentals of Network engineering course first followed by Fundamentals of Backend engineering then the performance course. The other courses can be taken in any order. Direct link https://t.co/tyX388seyr BACK-AUG2023-A NET-AUG2023-A…" / X
-https://www.udemy.com/course/discovering-backend-bottlenecks-unlocking-peak-performance/?couponCode=LETSLEARNNOWPP
-
-https://stackshare.io/posts/top-developer-tools-2022 | 🏆 The Top 100 Developer Tools of 2022 | StackShare
-
-https://github.com/TylerJewell/DevLandscape | TylerJewell/DevLandscape: Developer-Led Landscape
-
-https://twitter.com/stubbornella/status/1664753839835348993 | Nicole Sullivan on Twitter: "I tried to make a cute little graphic about the skills front end folks have... and it exploded the edges! I probably even missed things 🤦🏼‍♀️ I think each developer has general skills as well as specialties. Did I miss something? https://t.co/vjtbLLorQS" / Twitter
-
-https://github.com/raunofreiberg/interfaces | raunofreiberg/interfaces: A non-exhaustive list of details that make a good web interface.
-
-https://github.com/wmariuss/awesome-devops | wmariuss/awesome-devops: A curated list of awesome DevOps platforms, tools, practices and resources
-
-https://hardcoresoftware.learningbyshipping.com/p/ultimate-guide-to-platforms?r=1j4m3&utm_campaign=post&utm_medium=web | 208. Ultimate Guide to Platforms
-
-https://blog.packagecloud.io/the-definitive-guide-to-linux-system-calls/ | The Definitive Guide to Linux System Calls | Packagecloud Blog
-
-https://talkback.sh/ | Talkback
-
-https://btn.dev/ | Button — A simpler deployment story
-
-https://twitter.com/johncutlefish/status/1660309006479683584 | John Cutler on X: "Still comes in handy sometimes https://t.co/pCJRgQ01ui" / X
-
-http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s04.html | Release Early, Release Often
+http://python-peps-graph.glitch.me/ | Python PEPs Graph
 -->
 
-
+## DEPs and PRs
 
 <!--
-## Data Structures and Algos
+https://github.com/django/deps/pulls?q=is%3Apr+is%3Aclosed | Pull requests · django/deps
 
-https://en.wikipedia.org/wiki/Algorithm | Algorithm - Wikipedia
+https://www.djangoproject.com/weblog/2024/may/29/django-enhancement-proposal-14-background-workers/ | Django Enhancement Proposal 14: Background Workers | Weblog | Django
+https://github.com/RealOrangeOne/django-tasks | RealOrangeOne/django-tasks: A reference implementation and backport of background workers and tasks in Django
+https://github.com/wagtail/rfcs/pull/72 | RFC 72: Background workers by RealOrangeOne · Pull Request #72 · wagtail/rfcs
 
-Algos by category
-https://www.linkedin.com/pulse/list-algorithms-computer-programming-pranam-bhat/
+https://forum.djangoproject.com/t/steering-council-vote-on-background-tasks-dep-14/31131 | Steering Council vote on Background Tasks DEP 14 - Django Internals - Django Forum
+https://github.com/django/deps/pull/86/files | Background workers by RealOrangeOne · Pull Request #86 · django/deps
+https://github.com/RealOrangeOne | RealOrangeOne (Jake Howard)
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQVwnZmjDbqkLBjVTXCTfjQdzdH | Django News - DEP 14 (Background Workers) Approved! - kthrnmichel@gmail.com - Gmail
+-->
 
-https://www.algorist.com/languages/Python.html | Algorithm Repository
-https://xlinux.nist.gov/dads/ | Dictionary of Algorithms and Data Structures
-https://github.com/opengenus/cosmos | OpenGenus/cosmos: World's largest Contributor driven code dataset | Used in Quark Search Engine, @OpenGenus IQ, OpenGenus Visual Project
+## Python and Django Learning
 
-https://github.com/faif/python-patterns | faif/python-patterns: A collection of design patterns/idioms in Python
-https://the-algorithms.com/language/python | Python - The Algorithms
-https://github.com/TheAlgorithms/Python | TheAlgorithms/Python: All Algorithms implemented in Python
+<!--
+https://realpython.com/ref/glossary/
+https://realpython.com/ref/glossary/encapsulation/
+https://realpython.com/ref/glossary/polymorphism/
 
-https://en.wikipedia.org/wiki/List_of_data_structures | List of data structures - Wikipedia
-https://docs.python.org/3/tutorial/datastructures.html | 5. Data Structures — Python 3.12.4 documentation
-
-https://blog.algomaster.io/archive?sort=new | Archive - AlgoMaster Newsletter
-https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms | How I Mastered Data Structures and Algorithms
-
-https://web.archive.org/web/20140614141531/https://medium.com/@_marcos_otero/the-real-10-algorithms-that-dominate-our-world-e95fa9f16c04 | The real 10 algorithms that dominate our world — Medium
-
-https://realpython.com/sorting-algorithms-python/ | Sorting Algorithms in Python – Real Python
-
-https://en.wikipedia.org/wiki/List_of_algorithms | List of algorithms - Wikipedia
-https://en.wikipedia.org/wiki/List_of_algorithms#Database_algorithms | List of algorithms - Wikipedia
-https://en.wikipedia.org/wiki/List_of_algorithms#Distributed_systems_algorithms | List of algorithms - Wikipedia
-https://en.wikipedia.org/wiki/List_of_algorithms#Cryptography | List of algorithms - Wikipedia
+https://www.youtube.com/djangoconus
+https://www.youtube.com/@DjangoConUS/videos
+https://djangotv.com/videos/
+https://djangotv.com/videos/djangocon-us/2027/
+https://djangotv.com/videos/djangocon-us/2026/whats-new-in-postgres-18-19-with-elizabeth-christensen/
+https://djangotv.com/videos/djangocon-us/2026/the-django-uuid-story-with-paolo-melchiorre/
 -->
 
 <!--
-## Problem Solving
+https://www.youtube.com/@PythonMorsels/videos
 
-https://en.wikipedia.org/wiki/Quicksort | Quicksort - Wikipedia
-https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm | Dijkstra's algorithm - Wikipedia
+https://realpython.com/
+https://www.youtube.com/@realpython
 
-## Data Structures and Algos
+https://realpython.com/python-news-june-2026/
+https://realpython.com/python-news-november-2025/
 
-https://github.com/armankhondker/best-leetcode-resources
-
-https://www.amazon.com/gp/product/0262033844/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0262033844&linkCode=as2&tag=kirkdborne-20&linkId=913847e322d7708c6a1ee74cc87ce1be | Introduction to Algorithms, 3rd Edition (Mit Press): Cormen, Thomas H, Leiserson, Charles E, Rivest, Ronald L, Stein, Clifford: 9780262033848: Amazon.com: Books
-
-https://github.com/cloudanum/50Algorithms | cloudanum/50Algorithms
-https://github.com/PacktPublishing/40-Algorithms-Every-Programmer-Should-Know | PacktPublishing/40-Algorithms-Every-Programmer-Should-Know: 40 Algorithms Every Programmer Should Know, published by Packt
-https://news.ycombinator.com/item?id=38838944 | 50 Algorithms Every Programmer Should Know (Second Edition) | Hacker News
--->
-
-
-## Algorithms
-
-<!--
-https://frontendmasters.com/courses/algorithms/introduction/ | Introduction - The Last Algorithms Course You'll Need | Frontend Masters
-https://frontendmasters.com/courses/algorithms/ | Algorithms & Data Structures | Learn Algorithms with TypeScript for Interviews
-https://github.com/ThePrimeagen/kata-machine | ThePrimeagen/kata-machine
-
-https://www.algorist.com/ | The Algorithm Design Manual
-
-https://www.amazon.com/Common-Sense-Guide-Structures-Algorithms-Second/dp/1680507222?keywords=introduction+to+algorithms&qid=1660584469&s=books&sprefix=introduction,stripbooks,93&sr=1-16&linkCode=sl1&tag=theprimeagen-20&linkId=2000de29907b98b5ac7a98aa6b52c1d9&language=en_US&ref_=as_li_ss_tl | A Common-Sense Guide to Data Structures and Algorithms, Second Edition: Level Up Your Core Programming Skills: Wengrow, Jay: 9781680507225: Amazon.com: Books
-
-MIT Intro to Algos
-https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/ | Lecture Videos | Introduction to Algorithms | Electrical Engineering and Computer Science | MIT OpenCourseWare
+https://testdriven.io/blog/
+https://testautomationu.applitools.com/
+https://testing.googleblog.com/2007/01/introducing-testing-on-toilet.html
+https://testing.googleblog.com/2014/07/testing-on-toilet-dont-put-logic-in.html
 -->
 
 <!--
-## Problem Solving Platforms
+https://simonwillison.net/
+https://github.com/simonw?tab=repositories
 
-Practice
-* [LeetCode](https://leetcode.com)
-* [Geeks for Geeks](https://www.geeksforgeeks.org)
-* [HackerRank](https://www.hackerrank.com)
+https://www.linkedin.com/in/moshezadka/
 
-## Algorithms
 
-https://adventofcode.com/ | Advent of Code 2023
-https://adventofcode.com/2023/day/5 | Day 5 - Advent of Code 2023
+https://gvanrossum.github.io/interviews/index.html
+https://archive.computerhistory.org/resources/access/text/2018/07/102738761-05-01-acc.pdf
+https://www.computerhistory.org/collections/catalog/102738720/
 
-https://neetcode.io/practice | Practice
-https://www.youtube.com/c/NeetCode/playlists | NeetCode - YouTube
-https://github.com/neetcode-gh/leetcode | neetcode-gh/leetcode: Leetcode solutions
+Guido
+https://github.blog/developer-skills/programming-languages-and-frameworks/why-developers-still-flock-to-python-guido-van-rossum-on-readability-ai-and-the-future-of-programming/
 
-https://www.geeksforgeeks.org/graph-data-structure-and-algorithms/ | Graph Data Structure And Algorithms - GeeksforGeeks
+"Why is every AI tool built on Python? C++ is faster. Rust is faster. Even Java is faster. So why Python?"
+https://x.com/PajosTM/status/2041961412050780639
+
+PSF
+https://pyfound.blogspot.com/2026/05/strategic-planning-at-psf.html
+https://pyfound.blogspot.com/2025/10/connecting-the-dots.html
+
+PSF and ARM
+https://newsroom.arm.com/blog/how-the-python-software-foundation-future-proofed-its-infrastructure-with-arm
+
+Django Project
+https://www.djangoproject.com/weblog/2025/nov/02/five-ways-to-discover-django-packages/
+https://www.djangoproject.com/weblog/2026/apr/16/new-technical-governance-request-for-community-fee/
+https://www.djangoproject.com/weblog/2025/nov/19/twenty-years-of-django-releases/
+https://www.djangoproject.com/weblog/2026/feb/04/recent-trends-security-team/
+https://www.djangoproject.com/weblog/2026/jun/25/how-the-django-software-foundation-became-a-cna/
+https://docs.djangoproject.com/en/dev/internals/contributing/
+https://www.djangoproject.com/weblog/2025/aug/09/django-accessibility-contributing-guide/
+https://forum.djangoproject.com/t/official-django-skills-for-llms/45563
+
+
+
+https://mikefisher.substack.com/p/you-cant-fake-belonging
+
+https://fosstodon.org/@frank@frankwiles.social/116621522089962788
+
+https://2i2c.org/blog/czi-retrospective/
+https://anweshadas.in/cra-stewarship-in-ansible-project/
+
+https://blog.python.org/2026/03/cpython-codebase-growth/
+https://gvanrossum.github.io/interviews/ThomasWouters.html
+https://gvanrossum.github.io/interviews/index.html
+
+https://hugovk.dev/blog/2026/faster-pillow
+
+
+
+https://adamj.eu/tech/2025/12/03/django-whats-new-6.0/
+https://adamj.eu/tech/2026/04/03/python-introducing-profiling-explorer/
+https://adamj.eu/tech/2026/01/14/python-introducing-tprof/
+https://adamj.eu/tech/2025/09/22/introducing-django-watchfiles/
+https://adamj.eu/tech/2025/11/11/boost-your-github-dx-out-now/
+https://adamchainz.gumroad.com/l/byghdx
+https://adamj.eu/tech/2026/01/29/django-profile-memray
+https://adamj.eu/tech/2026/07/22/introducing-django-crawl/
+https://adamj.eu/tech/2026/04/20/django-python-3.14-incremental-gc/
+
+https://bernat.tech/
+https://bernat.tech/posts/pytexas-2026-recap/
+https://bernat.tech/posts/securing-python-supply-chain/
+
+https://veldakiara.com/
+https://prelude.tech/
+
+https://kjaymiller.com/blog/using-ai-to-consider-the-options.html
+
+First Steps in Django Web Development: Applied Examples from Behavioural Research
+https://osf.io/preprints/psyarxiv/xrm5w_v2
+
+
+Julie
+https://jvns.ca/blog/2026/07/21/more-nice-django-things/
+https://jvns.ca/blog/2026/01/27/some-notes-on-starting-to-use-django/
+
+
+https://noumenal.es/posts/running-django-main/O2x/
+https://buttondown.com/carlton/archive/an-annual-release-cycle-for-django/
+
+https://djangotv.com/videos/djangocon-europe/2025/djangocon-europe-2025-how-we-make-decisions-in-django/
+https://softwarecrafts.co.uk/100-words/day-297
+
+https://www.better-simple.com/django/2025/11/03/updated-debug-tutorial/
+
+Django Core Dev
+https://lincolnloop.com/blog/how-a-single-test-revealed-a-bug-in-django-60/
+
+https://github.com/HackSoftware/Django-Styleguide
+https://www.django-antipatterns.com/
+https://www.django-rapid-architecture.org/
+https://corgea.com/learn/django-security-best-practices-a-comprehensive-guid-for-software-engineers
+
+https://github.com/jefftriplett/django-startproject
+
+https://github.com/wsvincent/django-hello-world
+https://wsvincent.com/deploying-web-apps-in-2026/
+
+
+https://www.youtube.com/watch?v=j0cLwyChYOQ
+https://www.youtube.com/watch?v=yyX0QoUzoE4
+
+https://www.better-simple.com/lunch-talks/2026/05/28/async-django/
+https://engineering.kraken.tech/news/2026/01/12/using-django-async.html
+
+
+Background Tasks
+https://x.com/djangoproject/status/1969360719000060143
+https://theorangeone.net/posts/django-dot-tasks-exists/
+https://www.better-simple.com/django/2026/05/06/using-django-tasks-in-production
+https://roam.be/notes/2025/a-first-look-at-djangos-new-background-tasks
+
+GSOC
+https://www.farhana.li/blog/my-gsoc25-journey-django
+https://forum.djangoproject.com/t/gsoc-2026-implementing-a-formal-experimental-api-framework-for-django-core/45158
+
+Django packages
+https://wagtail.org/blog/the-1000-most-popular-django-packages/
+https://learndjango.com/tutorials/20-django-packages-i-use-every-project
+https://alldjango.com/articles/essential-django-packages
+https://medium.com/@marcnealer/10-libraries-for-django-projects-04d6ea4c0370
+
+
+https://django-ninja.dev/
+https://github.com/vitalik/django-ninja
+https://github.com/dj-bolt/django-bolt
+https://www.youtube.com/watch?v=Pukr-fT4MFY
+https://github.com/dj-bolt/django-bolt/discussions/197
+https://www.caktusgroup.com/blog/2026/04/27/django-bolt-easy-pydanticai-streaming
+https://www.youtube.com/watch?v=hp4V6dy5rLg&t=7s
+https://dzone.com/articles/fastapi-django-hybrid-stack
+https://www.david-dahan.com/blog/10-reasons-i-stick-to-django?utm_source=django-news-newsletter&utm_medium=email&utm_campaign=django-504-bugfix-release
+https://django-q2.readthedocs.io/en/master/
+http://linkedin.com/posts/william-s-vincent_should-django-q2-to-be-added-to-django-core-ugcPost-7381570427892056064-Tn0U/
+
+https://dev.to/mongodb/build-a-task-manager-with-django-mongodb-backend-5hd3
 -->
 
-## Problem Solving Methods
+
+## Python and Django Community
+
+* [PSF Newsletters](https://us19.campaign-archive.com/home/?u=5697f493c3a48994f504d4deb&id=167eaa449b)
 
 <!--
-https://blog.algomaster.io/p/15-leetcode-pattern
-https://www.linkedin.com/posts/ashishps1_i-solved-1583-leetcode-problems-but-if-activity-7184412875266908160-74aa/?utm_source=share&utm_medium=member_desktop | Post | LinkedIn
-https://www.linkedin.com/posts/ashishps1_7-leetcode-articles-i-wish-id-read-sooner-activity-7067002527166181377-xoG5/?utm_source=share&utm_medium=member_desktop | (4) Post | LinkedIn
+https://www.djangoproject.com/community/ | Django Community | Django
+https://twitter.com/djangoproject/
 
-7 Leetcode articles I wish I’d read sooner.
-This would have saved me from solving 1500+ problems:
+PSF Minutes
+https://www.python.org/psf/records/board/minutes/ | PSF Meeting Minutes | Python.org
 
-Dynamic Programming Patterns: https://leetcode.com/discuss/study-guide/458695/Dynamic-Programming-Patterns
-Substring Problem Patterns: https://leetcode.com/problems/minimum-window-substring/solutions/26808/Here-is-a-10-line-template-that-can-solve-most-'substring'-problems/
-Backtracking Problem Patterns: https://leetcode.com/problems/permutations/solutions/18239/A-general-approach-to-backtracking-questions-in-Java-(Subsets-Permutations-Combination-Sum-Palindrome-Partioning)/
-Two Pointers Patterns: https://leetcode.com/discuss/study-guide/1688903/Solved-all-two-pointers-problems-in-100-days
-Binary Search Patterns: https://leetcode.com/discuss/study-guide/786126/Python-Powerful-Ultimate-Binary-Search-Template.-Solved-many-problems
-Sliding Window Patterns: https://leetcode.com/problems/frequency-of-the-most-frequent-element/solutions/1175088/C++-Maximum-Sliding-Window-Cheatsheet-Template/
-Graph Patterns: https://leetcode.com/discuss/study-guide/655708/Graph-For-Beginners-Problems-or-Pattern-or-Sample-Solutions
+https://www.python.org/community/lists/ | Mailing Lists | Python.org
+https://mail.python.org/mailman/listinfo | mail.python.org Mailing Lists
+https://mail.python.org/archives/ | Mailman 3 Available lists - python.org
+
+PSF Community links
+https://pyfound.blogspot.com/2022/11/where-is-psf.html | Python Software Foundation News: Where is the PSF?
+
+https://www.python.org/psf/annual-report/2022/ | 2022 PSF Annual Report | Python Software Foundation
+
+https://mailchi.mp/python/psf-nov-15542733 | Python Software Foundation - December 2022 Newsletter
 -->
 
+## Python and Django Developer Surveys
+
+<!--
+Surveys
+https://blog.jetbrains.com/pycharm/2025/08/the-state-of-python-2025/
+https://engineering.fb.com/2025/12/22/developer-tools/python-typing-survey-2025-code-quality-flexibility-typing-adoption/
+https://survey.alchemer.com/s3/7554174/python-developers-survey-2023 | Python Developers Survey 2023
+
+Django Survey
+https://www.djangoproject.com/weblog/2023/sep/05/2023-django-developers-survey/
+https://lp.jetbrains.com/django-developer-survey-2025/
+https://www.reddit.com/r/django/comments/1ohlesf/the_state_of_django_2025_is_here_4600_developers/
+https://lp.jetbrains.com/django-developer-survey-2023/ | Django Developers Survey 2023 Results
+
+## Survey
+
+https://www.jetbrains.com/lp/devecosystem-2022/ | The State of Developer Ecosystem in 2022 Infographic | JetBrains: Developer Tools for Professionals and Teams
+-->
 
 
 ## Python Stuff
@@ -3445,9 +1675,6 @@ https://www.twitch.tv/directory/game/Software%20and%20Game%20Development | (3) S
 
 
 
-
-
-
 # Learning Resources
 
 <!--
@@ -3487,7 +1714,6 @@ https://www.candc.or.jp/en/2023/2023_prize_cc.html | NEC C&C Foundation
 https://twitter.com/0xdabbad00/status/1689030159146655744 | Scott Piper on Twitter: "@mike_julian I was curious, and this explains the speed improvements. https://t.co/5KAlwc0B3Y" / X
 
 -->
-
 
 
 ## Python Unofficial News and Projects
@@ -4381,14 +2607,1787 @@ https://twitter.com/AlSweigart/status/1575935484672741376 | Al Sweigart on Twitt
 -->
 
 
+<!--
+Rust
+https://rustconf2026.sched.com/list/simple
+https://doc.rust-lang.org/book/
+https://doc.rust-lang.org/nomicon/intro.html
+https://blog.rust-lang.org/2025/11/17/launching-the-2025-state-of-rust-survey/
+https://github.com/yugr/rust-slides/
+https://thenewstack.io/rust-goes-mainstream-in-the-linux-kernel/
+https://lore.kernel.org/git/20250904-b4-pks-rust-breaking-change-v1-0-3af1d25e0be9@pks.im/
+Rust re-writes
+https://github.com/malisper/pgrust
+https://github.com/calfonso/rusternetes
+https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html
+-->
+
+
+<!--
+https://newsletter.pragmaticengineer.com/p/how-to-be-a-10x-engineer-interview
+https://newsletter.pragmaticengineer.com/p/measuring-developer-productivity
+https://www.developing.dev/p/why-most-engineers-arent-10x-engineers
+
+
+## Engineering
+
+https://jacobian.org/posts/ | Posts - Jacob Kaplan-Moss
+
+
+Cal Paterson
+https://calpaterson.com
+
+
+https://github.com/jordan-cutler/path-to-senior-engineer-handbook | jordan-cutler/path-to-senior-engineer-handbook: All the resources you need to get to Senior Engineer and beyond
+
+## Ryan Peterman
+
+https://www.developing.dev/
+https://read.developing.dev/ | The Developing Dev by Ryan Peterman
+https://twitter.com/ryanlpeterman/
+https://www.developing.dev/p/5-skills-all-10x-engineers-have
+https://twitter.com/ryanlpeterman/status/1698920313567023167 | Ryan Peterman on X: "I grew from Junior (L3) to Staff Engineer (L6) in 3 years at Meta and write a newsletter about software eng career growth. For a limited time, new subscribers will receive a free PDF guide on how to grow to IC6 in 3 years in my welcome email:" / X
+https://twitter.com/ryanlpeterman/status/1698916241266847932 | Ryan Peterman on X: "Get promoted to senior engineer (IC5) faster with &lt;5 minutes of reading a week" / X
+
+## Engineering Templates
+
+https://twitter.com/ryanlpeterman/status/1771678222557847764 | Ryan Peterman on X: "Writing is one of the most important skills for software engineers. A lot of it is repetitive in structure (e.g. design docs, post mortems, etc). Here are my top 6 software engineering templates that I wish I had sooner:" / X
+https://docs.google.com/document/d/1RUvEIT_Qh9VrViiDpf0ynLPD9EpteoMJ7IsxHBvuB4Y/edit#heading=h.x2106vzn2dx | Launch Post Template - Google Docs
+https://docs.google.com/spreadsheets/d/1hxjvBAu0qo4H_8GUiIkUsv51ere9KszxxG9Fq3mWvdY/edit#gid=1493514154 | Simple Timeline Template For Eng Projects - Google Sheets
+https://docs.google.com/document/d/1CAvwd6IaaThBWU_MiYKgtt3S7h8psAdNNkbKeYExR0k/edit#heading=h.67pyboai2u34 | Direction Doc - Google Docs
+https://docs.google.com/document/d/1ZT5KqN5gOW60FA-wEi4cMq3_bIx2fvrE93cTqDLDPhg/edit | Diff (or PR) Template - Google Docs
+https://docs.google.com/document/d/1gUwx-nG_WHuoRUAyCqUd7mKnSo_uGWZ8spW-LGrXt58/edit#heading=h.y6q9u4ltqlnb | Eng Postmortem Template - Google Docs
+https://docs.google.com/document/d/1WMG_gt67eW9RYl33R02KEv2RxFvuMldg1s_TcM0Sn2M/edit#heading=h.psi98t855m9r | Eng Design Doc - Google Docs
+
+
+## The Pragmatic Engineer
+
+Pragmatic Engineer
+https://www.pragmaticengineer.com/ | The Pragmatic Engineer
+https://twitter.com/Pragmatic_Eng
+https://x.com/GergelyOrosz
+https://blog.pragmaticengineer.com/
+https://blog.pragmaticengineer.com/author/gergely/ | Gergely Orosz - The Pragmatic Engineer - The Pragmatic Engineer
+
+https://www.linkedin.com/in/gergelyorosz/ | Gergely Orosz | LinkedIn
+https://www.linkedin.com/in/gergelyorosz/recent-activity/all/ | Activity | Gergely Orosz | LinkedIn
+https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2023 | The Pragmatic Engineer in 2023 - by Gergely Orosz
+https://newsletter.pragmaticengineer.com/about | (1) About - The Pragmatic Engineer
+https://blog.pragmaticengineer.com/my-reading-list/ | My Reading & Listening List - The Pragmatic Engineer
+
+https://blog.pragmaticengineer.com/a-philosophy-of-software-design-review/ | A Philosophy of Software Design: My Take (and a Book Review) - The Pragmatic Engineer
+https://blog.pragmaticengineer.com/software-architecture-is-overrated/ | Software Architecture is Overrated, Clear and Simple Design is Underrated - The Pragmatic Engineer
+
+https://newsletter.pragmaticengineer.com/p/facebook
+
+
+## Gregor
+
+https://architectelevator.com/book/ | My Books: Architecture, Cloud, and More - The Architect Elevator
+https://architectelevator.com/workshops/ | Ride the Architect Elevator! - The Architect Elevator
+https://architectelevator.com/architecture/coupling-facets/ | Coupling and Control Flow in Distributed Systems - The Architect Elevator
+
+Advanced Integration Patterns: Coupling and Control Flow gregor hohpe
+https://www.youtube.com/watch?v=FGKGdUiZKto
+https://d1.awsstatic.com/events/Summits/reinvent2023/API309_Advanced-integration-patterns-and-trade-offs-for-loosely-coupled-systems.pdf
+
+https://www.linkedin.com/posts/ghohpe_enterpriseintegrationpatterns-london-apidays-activity-7238799541347475456-2rtn/?utm_source=share&utm_medium=member_desktop
+
+## Addy 
+
+Software engineering: efficiency vs. effectiveness
+https://www.youtube.com/watch?v=lqcKquUl3Wk
+
+21 Lessons from 14 Years at Google
+https://addyo.substack.com/p/21-lessons-from-14-years-at-google
+
+https://substack.com/@addyosmani
+
+
+## Architecture Notes
+
+https://architecturenotes.co/ | Architecture Notes — System Design & Software Architectures Explained
+https://architecturenotes.co/s/newsletter
+
+https://architecturenotes.co/database-sharding-explained/ | Database Sharding Explained
+https://architecturenotes.co/redis/ | Redis Explained
+https://twitter.com/arcnotes/status/1686402672302444544 | Architecture Notes on Twitter: "Redis Explained https://t.co/yd92b1uXFv https://t.co/YcCOSSyv4H" / X
+https://architecturenotes.co/fallacies-of-distributed-systems/ | Fallacies of Distributed Systems
+
+## Architectures at Scale
+
+https://news.ycombinator.com/item?id=30986893 | Ask HN: Where can I see many examples of real companies' software architecture? | Hacker News
+
+## High Scalability
+
+https://highscalability.com/ | High Scalability
+https://highscalability.com/start-here/ | Start Here - High Scalability -
+http://highscalability.com/all-time-favorites/ | All Time Favorites -
+http://highscalability.com/blog/category/example
+
+https://wayback-api.archive.org/web/*/https://highscalability.com/* | Wayback Machine
+https://web.archive.org/web/sitemap/https://highscalability.com/ | Wayback Machine
+https://web.archive.org/web/20230127170451/http://highscalability.com/all-posts/ | All Posts -
+
+https://web.archive.org/web/sitemap/http://highscalability.com/ | Wayback Machine
+https://web.archive.org/web/*/http://highscalability.com/* | Wayback Machine
+https://web.archive.org/web/20190404035701/http://highscalability.com/blog/category/concurrency | High Scalability -
+
+https://web.archive.org/web/20240108211250/http://highscalability.com/all-time-favorites/ | All Time Favorites -
+https://web.archive.org/web/20240124013936/http://highscalability.com/blog/category/example | High Scalability -
+https://web.archive.org/web/20231128085042/http://highscalability.squarespace.com/blog/category/strategy | High Scalability -
+
+https://github.com/mgp/book-notes/blob/master/high-scalability-notes.markdown | book-notes/high-scalability-notes.markdown at master · mgp/book-notes
+
+http://highscalability.com/blog/2015/3/9/the-architecture-of-algolias-distributed-search-network.html | The Architecture of Algolia’s Distributed Search Network - High Scalability -
+-->
+
+
+
+## Laws of Software Engineering
+
+<!--
+Developer Productivity
+https://cutlefish.substack.com/p/tbm-240-the-ultimate-guide-to-developer | TBM 240: The Ultimate Guide to Developer Counter-Productivity
+https://cutlefish.substack.com/p/tbm-245-the-magic-prioritization | TBM 245: The Magic Prioritization Trick - by John Cutler
+
+https://lawsofsoftwareengineering.com/
+https://lawsofsoftwareengineering.com/laws/fallacies-of-distributed-computing/
+-->
+
+## Enterprise Integration Patterns
+
+<!--
+https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html
+https://www.enterpriseintegrationpatterns.com/patterns/messaging/Chapter1.html
+https://www.enterpriseintegrationpatterns.com/articles.html
+https://www.enterpriseintegrationpatterns.com/patterns/messaging/
+https://www.enterpriseintegrationpatterns.com/ramblings/eventdriven_coupling.html
+https://www.enterpriseintegrationpatterns.com/ramblings/72_eipvolumes.html
+https://www.enterpriseintegrationpatterns.com/ramblings/18_starbucks.html
+-->
+
+## Architectures
+
+<!--
+Software Architectures
+See list at bottom
+https://en.wikipedia.org/wiki/Portland_Pattern_Repository
+https://web.archive.org/web/20090210131143/http://hillside.net/patterns/books/Details/070.htm
+https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
+https://c2.com/ppr/
+https://c2.com/ppr/titles.html
+https://wiki.c2.com/
+https://wiki.c2.com/?StartingPoints
+https://wiki.c2.com/?PatternIndex
+https://web.archive.org/web/20060711221010/https://alistair.cockburn.us/index.php/Hexagonal_architecture
+https://wiki.c2.com/?HexagonalArchitecture
+https://wiki.c2.com/?PortsAndAdaptersArchitecture
+
+https://en.wikipedia.org/wiki/Hexagonal_architecture_(software)
+https://en.wikipedia.org/wiki/Adapter_pattern
+https://herbertograca.com/2017/09/14/ports-adapters-architecture/
+https://herbertograca.com/2017/07/28/architectural-styles-vs-architectural-patterns-vs-design-patterns/
+-->
+
+<!--
+## Architectural Decision Records
+
+https://martinfowler.com/bliki/ArchitectureDecisionRecord.html
+https://fosstodon.org/@brianokken/113166509345156895 | Brian Okken :python:: "I just started using architect…" - Fosstodon
+https://www.redhat.com/architecture-decision-records | 404 - Red Hat
+https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions | Documenting Architecture Decisions
+https://www.infoq.com/articles/framework-architectural-decisions/ | A Simple Framework for Architectural Decisions
+-->
+
+## Testing
+
+<!--
+https://en.wikipedia.org/wiki/Unit_testing
+https://en.wikipedia.org/wiki/Acceptance_test-driven_development
+https://en.wikipedia.org/wiki/System_under_test
+https://martinfowler.com/bliki/GivenWhenThen.html
+
+
+Simple Testing Can Prevent Most Critical Failures: An Analysis of Production Failures in Distributed Data-Intensive Systems
+https://www.usenix.org/conference/osdi14/technical-sessions/presentation/yuan
+https://www.youtube.com/watch?v=f3LPF7MSwGA
+
+https://testautomationu.applitools.com/ | Test Automation University | Applitools
+https://applitools.com/ | AI-Powered Test Automation Platform - Applitools
+
+https://abhivaikar.github.io/howtheytest/
+https://github.com/abhivaikar/howtheytest | abhivaikar/howtheytest: A collection of public resources about how software companies test their software
+
+https://en.wikipedia.org/wiki/Active_record_pattern | Active record pattern - Wikipedia
+https://hypothesis.readthedocs.io/en/latest/data.html?#core-strategies | What you can generate and how — Hypothesis 6.46.9 documentation
+
+https://testing.googleblog.com/ | Google Testing Blog
+https://testing.googleblog.com/2016/11/what-test-engineers-do-at-google.html
+https://testing.googleblog.com/2020/08/code-coverage-best-practices.html | Google Testing Blog: Code Coverage Best Practices
+https://testing.googleblog.com/2021/06/how-much-testing-is-enough.html | Google Testing Blog: How Much Testing is Enough?
+https://twitter.com/arcnotes/status/1729904341958717850 | Architecture Notes on X: "How Much Testing is Enough?https://t.co/gAUkkO8A8v" / X
+
+
+Andy's DjangoCon US Talk
+
+Test Pyramid
+Inverting the Testing Pyramid
+https://www.youtube.com/watch?v=cBAOmlbZVww
+https://martinfowler.com/articles/practical-test-pyramid.html | The Practical Test Pyramid
+
+The Testing Skyscraper
+https://automationpanda.com/2025/09/29/the-testing-skyscraper-a-modern-alternative-to-the-testing-pyramid/
+
+Playwright
+https://github.com/AutomationPanda/awesome-web-testing-playwright | AutomationPanda/awesome-web-testing-playwright: Awesome Web Testing with Playwright: The Automation Panda's Official Playwright Tutorial!
+https://github.com/microsoft/playwright-python | microsoft/playwright-python: Python version of the Playwright testing and automation library.
+https://playwright.dev/ | Fast and reliable end-to-end testing for modern web apps | Playwright
+
+## TDD
+
+https://en.wikipedia.org/wiki/Test-driven_development | Test-driven development - Wikipedia
+
+TDD, where did it all go wrong?
+https://www.youtube.com/watch?v=EZ05e7EMOLM
+https://www.facebook.com/notes/1063422864115918/
+https://martinfowler.com/articles/is-tdd-dead/
+https://dhh.dk/2014/tdd-is-dead-long-live-testing.html
+
+## Canon TDD
+
+https://tidyfirst.substack.com/p/tdd-is-not-hill-climbing | TDD is Not Hill Climbing - by Kent Beck
+
+https://podcast.pythontest.com/episodes/212-canon-tdd-by-kent-beck | Python Test | 212: Canon TDD - by Kent Beck
+https://twitter.com/KentBeck/status/1734255046471320036 | Kent Beck 🌻 on X: "Canon TDD -- I keep reading critiques of processes that aren't TDD, so I summarized the original definition &amp; pointed out common misconceptions. https://t.co/Vk6z68Di3a" / X
+https://tidyfirst.substack.com/p/canon-tdd | Canon TDD - by Kent Beck - Software Design: Tidy First?
+
+## Python 
+
+https://docs.pytest.org/en/stable/
+
+Matt Harrison
+Effective Testing
+uv, pytest, pyproject.toml, coverage, ruff, prek, zizmor, GitHub Actions, hypothesis, ty, mock, monkeypatch, pdb, doctest
+https://store.metasnake.com/testing
+
+Brian Okken
+Python Testing with pytest
+https://learning.oreilly.com/library/view/python-testing-with/9781680509427/
+
+Test-Driven Development with Python, 3rd Edition
+Harry Percival
+https://learning.oreilly.com/library/view/test-driven-development-with/9781098148706/
+-->
+
+
+## Performance and Optimization
+
+<!--
+Google Engineering Practices
+https://github.com/google/eng-practices/blob/master/review/index.md
+
+https://x.com/JeffDean/status/2002089534188892256
+https://abseil.io/fast/hints.html
+https://x.com/JeffDean/status/2002520889251017170
+https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36575.pdf
+-->
+
+
+## Valkey
+
+* [Redis](https://redis.io/)
+
+<!--
+https://en.wikipedia.org/wiki/Cache_(computing)
+
+## In-memory Database
+
+https://en.wikipedia.org/wiki/In-memory_database | In-memory database - Wikipedia
+https://en.wikipedia.org/wiki/List_of_in-memory_databases | List of in-memory databases - Wikipedia
+
+
+https://github.com/redis/redis | redis/redis: Redis is an in-memory database that persists on disk. The data model is key-value, but many different kind of values are supported: Strings, Lists, Sets, Sorted Sets, Hashes, Streams, HyperLogLogs, Bitmaps.
+
+https://valkey.io/blog/2025-year-end/
+https://www.linkedin.com/in/madelyn-olson-valkey/
+Seth Muthukaruppan
+https://www.linkedin.com/in/seth-muthukaruppan/
+
+https://arpitbhayani.me/blogs/monolith-is-distributed-system
+https://arpitbhayani.me/blogs
+
+https://architecturenotes.co/p/redis
+
+## VMware Gemfire and Tanzu
+
+https://gemfire.dev/
+https://tanzu.vmware.com/gemfire | Tanzu GemFire - GemFire Application Cache | Tanzu
+https://tanzu.vmware.com/tanzu | Tanzu Overview | Tanzu
+https://news.apache.org/foundation/entry/asf-project-spotlight-apache-geode
+-->
+
+## Resiliency
+
+<!--
+https://en.wikipedia.org/wiki/High_availability
+https://en.wikipedia.org/wiki/Failover
+https://en.wikipedia.org/wiki/Fault_tolerance
+-->
+
+## Distributed Systems
+
+* [Distributed Systems Reading List](https://dancres.github.io/Pages/)
+
+Distributed
+* [Fallacies of Distributed Computing Wikipedia](http://en.wikipedia.org/wiki/Fallacies_of_Distributed_Computing)  
+
+<!--
+https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing
+
+Distributed System Articles
+https://www.linkedin.com/posts/fernando-franco-4696708_distributed-systems-fail-in-ways-a-single-activity-7490765256252850176-VCFx/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAOxk18BcgN6WcUZfIqPuO1XxHylxwxaOJ4
+
+Werner Vogels
+https://www.allthingsdistributed.com/
+https://www.allthingsdistributed.com/2025/11/tech-predictions-for-2026-and-beyond.html
+https://www.allthingsdistributed.com/2026/08/on-building-scalable-control-planes.html
+
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/6/html/performance_tuning_guide/distributed-systems
+
+https://en.wikipedia.org/wiki/Distributed_computing
+https://en.wikipedia.org/wiki/Replication_(computing) | Replication (computing) - Wikipedia
+https://en.wikipedia.org/wiki/Paxos_(computer_science) | Paxos (computer science) - Wikipedia
+https://en.wikipedia.org/wiki/Raft_(algorithm) | Raft (algorithm) - Wikipedia
+https://en.wikipedia.org/wiki/Consensus_(computer_science) | Consensus (computer science) - Wikipedia
+https://en.wikipedia.org/wiki/Leader_election | Leader election - Wikipedia
+
+Distributed Systems
+https://www.atlassian.com/microservices/microservices-architecture/distributed-architecture
+https://www.atlassian.com/microservices/microservices-architecture/distributed-architecture#:~:text=A%20distributed%20system%20is%20a,of%20failure%20from%20a%20system. | What is a distributed system? | Atlassian
+https://www.splunk.com/en_us/blog/learn/distributed-systems.html
+
+https://martinfowler.com/articles/patterns-of-distributed-systems/
+
+Learning notes as well
+https://ferd.ca/a-distributed-systems-reading-list.html
+https://ferd.ca/beating-the-cap-theorem-checklist.html
+
+Jepsen and Kyle Kingsbury
+An Introduction to Distributed Systems by Kyle Kingsbury
+https://github.com/aphyr/distsys-class
+A workbench for writing toy implementations of distributed systems.
+https://github.com/jepsen-io/maelstrom/blob/main/doc/01-getting-ready/index.md
+https://antithesis.com/docs/resources/reliability_glossary/
+https://jepsen.io/blog/2025-10-20-distsys-glossary
+https://jepsen.io/talks
+https://jepsen.io/services/training
+https://www.linkedin.com/in/kyle-kingsbury/
+https://jepsen.io/analyses
+https://jepsen.io/analyses/cockroachdb-beta-20160829
+https://groups.google.com/a/jepsen.io/g/talk
+https://groups.google.com/a/jepsen.io/g/announce
+https://jepsen.io/consistency
+https://jepsen.io/
+https://jepsen.io/analyses/ethics
+https://aphyr.com/tags/Jepsen
+
+https://sre.google/resources/
+
+https://www.youtube.com/watch?v=ohtqI3AHR0k
+https://sre.google/workbook/non-abstract-design/
+https://static.googleusercontent.com/media/sre.google/en//static/pdf/nalsd-workbook-a4.pdf
+https://static.googleusercontent.com/media/sre.google/en//static/pdf/rule-of-thumb-latency-numbers-letter.pdf
+
+O'Reilly Designing Distributed Systems
+https://info.microsoft.com/rs/157-GQE-382/images/EN-CNTNT-eBook-DesigningDistributedSystems.pdf
+
+Martin Kleppmann
+Distributed Systems lecture series
+https://www.youtube.com/playlist?list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB
+
+MIT 6.824: Distributed Systems
+https://www.youtube.com/@6.824
+
+https://antithesis.com/docs/resources/reliability_glossary/#further-reading
+https://christophermeiklejohn.com/distributed/systems/2013/07/12/readings-in-distributed-systems.html
+https://tingsu.github.io/files/courses/pa2022.html
+https://dancres.github.io/Pages/ | Distributed Systems Reading List
+https://jqwik.net/property-based-testing.html
+https://github.com/ivanyu/awesome-deterministic-simulation-testing?tab=readme-ov-file
+https://news.ycombinator.com/item?id=39303160
+
+https://www.geeksforgeeks.org/types-of-distributed-system/
+https://asatarin.github.io/testing-distributed-systems/
+
+Lamport
+https://dl.acm.org/doi/book/10.1145/3335772
+https://lamport.azurewebsites.net/pubs/pubs.html
+The Essential Leslie Lamport
+https://brooker.co.za/blog/2014/03/30/lamport-pub.html
+Leslie Lamport's Paxos Made Simple, made simple.
+https://x.com/DynamicWebPaige/status/1991729579099066492
+Paxos Made Simple
+https://lamport.azurewebsites.net/pubs/paxos-simple.pdf
+Time, Clocks, and the Ordering of Events in a Distributed System 
+https://amturing.acm.org/p558-lamport.pdf
+
+https://martinfowler.com/articles/patterns-of-distributed-systems/lamport-clock.html
+
+Turing Award Winner: Thinking Clearly, Paxos vs Raft, Working With Dijkstra | Leslie Lamport
+https://www.youtube.com/watch?v=U719vQz-WFs&t=1s
+https://x.com/TheOfficialACM/status/2020071323330883979
+
+List of Algorithms
+http://www.cs.yale.edu/homes/aspnes/classes/465/notes.pdf | Notes on Theory of Distributed Systems
+
+5.6 Leader Election using BFS
+https://jukkasuomela.fi/da2020/da2020.pdf | Distributed Algorithms 2020
+
+https://github.com/papers-we-love/papers-we-love/tree/main/distributed_systems | papers-we-love/distributed_systems at main · papers-we-love/papers-we-love
+
+https://ocw.mit.edu/courses/6-852j-distributed-algorithms-fall-2009/
+-->
+
+## Parallel Computing
+
+Parallel Computing
+* [Parallel Computing Wikipedia](http://en.wikipedia.org/wiki/Parallel_computing) 
+* [Load Balancing Wikipedia](http://en.wikipedia.org/wiki/Load_balancing_(computing))  
+
+<!--
+## Programming Parallel Computers, Distributed Algorithms
+
+https://www.reddit.com/r/explainlikeimfive/comments/19ey76v/eli5_what_is_the_difference_between_distributed/
+
+https://en.wikipedia.org/wiki/Distributed_algorithm | Distributed algorithm - Wikipedia
+
+https://ppc.cs.aalto.fi/
+https://jukkasuomela.fi/da2020/
+https://twitter.com/JukkaSuomela/status/1602964083145572352 | Jukka Suomela on Twitter: "Course material available here: Programming Parallel Computers: https://t.co/k0fqpFRAU2 Distributed Algorithms: https://t.co/UBLVlu3UyP https://t.co/3wL9ERikYj" / Twitter
+https://mycourses.aalto.fi/course/view.php?id=41048
+-->
+
+## Databases
+
+<!--
+The State of Resilience 2025
+https://www.cockroachlabs.com/guides/the-state-of-resilience-2025
+
+https://x.com/andy_pavlo
+https://www.cs.cmu.edu/~pavlo/blog/2026/01/2025-databases-retrospective.html
+
+Intro to Database Systems
+CMU’s Database Systems playlist is pure gold if you want to understand databases beyond APIs.
+https://x.com/yashagw/status/2009264057870897586
+https://15445.courses.cs.cmu.edu/fall2023/schedule.html | Schedule | CMU 15-445/645 :: Intro to Database Systems (Fall 2023)
+
+Architecture of a Database System
+Joseph M. Hellerstein, Michael Stonebraker, and James Hamilton
+https://dsf.berkeley.edu/papers/fntdb07-architecture.pdf
+
+https://www.compileralchemy.com/books/sqlite-internals/ | SQLite Internals: How The World's Most Used Database Works
+-->
+
+
+<!--
+9 Articles to learn so much about Databases
+https://www.linkedin.com/feed/update/urn:li:activity:7195641414867640320/ | Post | Feed | LinkedIn
+
+## Database Types
+
+https://blog.algomaster.io/p/15-types-of-databases | 15 Types of Databases and When to Use Them
+https://www.linkedin.com/posts/ashishps1_15-types-of-databases-and-when-to-use-them-activity-7178246375711682561-g337/?utm_source=share&utm_medium=member_desktop | Post | LinkedIn
+https://newsletter.ashishps.com/p/15-types-of-databases | 15 Types of Databases and When to Use Them
+
+## Databases Rankings
+
+https://pypl.github.io/DB.html | TOPDB Top Database index
+https://db-engines.com/en/ranking | DB-Engines Ranking - popularity ranking of database management systems
+
+## Neo4j
+
+https://neo4j.com/
+https://medium.com/@_jalakoo_/getting-started-with-neo4j-6bbeece974e3 | Getting Started with Neo4j. Already heard of Neo4j, the highly… | by Jason Koo | Jul, 2024 | Medium
+https://neo4j.com/docs/getting-started/appendix/graphdb-concepts/graphdb-vs-rdbms/ | Transition from relational to graph database - Getting Started
+
+## Cockroach, GraphDB, Neo4j
+
+DB Comparisons
+https://db-engines.com/en/systems
+https://db-engines.com/en/system/CockroachDB%3BGraphDB%3BNeo4j
+-->
+
+
+<!--
+## Access
+
+https://en.wikipedia.org/wiki/Active_Directory
+https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol | Lightweight Directory Access Protocol - Wikipedia
+-->
+
+
+## Idempotency
+
+* [Idempotence Wikipedia](https://en.wikipedia.org/wiki/Idempotence)
+
+## Programming Paradigms- Functional Programming
+
+Functional Programming
+* [Functional Programming Wikipedia](https://en.wikipedia.org/wiki/Functional_programming)
+* [Purely Functional Programming Wikipedia](https://en.wikipedia.org/wiki/Purely_functional_programming)
+* [Side Effect Wikipedia](https://en.wikipedia.org/wiki/Side_effect_(computer_science))
+* [Immutable Object Wikipedia](https://en.wikipedia.org/wiki/Immutable_object)
+
+<!--
+https://docs.python.org/3/howto/functional.html
+https://learning.oreilly.com/library/view/functional-programming-in/9781492048633/
+https://github.com/readme/guides/functional-programming-basics | Functional Programming 101
+https://github.com/hemanth/functional-programming-jargon | hemanth/functional-programming-jargon: Jargon from the functional programming world in simple terms!
+-->
+
+
+## Infrastructure Engineering
+
+* [Splunk Infrastructure Engineering](https://www.splunk.com/en_us/blog/learn/infrastructure-engineering.html)
+
+## Orchestration
+
+* [Orchestration Wikipedia](https://en.wikipedia.org/wiki/Orchestration_(computing))
+* [Redhat: What is Orchestration?](https://www.redhat.com/en/topics/automation/what-is-orchestration)
+
+## DevOps
+
+* [Continuous Integration Wikipedia](https://en.wikipedia.org/wiki/Continuous_integration)
+
+<!--
+https://x.com/MuthaNagavamsi/status/1811277785417253321
+-->
+
+## Automation
+
+* [YAML](http://yaml.org) and [YAML Wikipedia](https://en.wikipedia.org/wiki/YAML)
+* [Kubernetes](http://kubernetes.io) and [Kubernetes Docs](https://kubernetes.io/docs/home)
+* [Kubernetes Components](https://kubernetes.io/docs/concepts/overview/components/)
+* [Terraform Enterprise](https://www.terraform.io/docs/enterprise/index.html)
+* [Terraform](https://www.terraform.io) and [Terraform Module Registry](https://registry.terraform.io)
+* [Salt GitHub](https://github.com/saltstack/salt)
+
+<!--
+## Ansible
+
+YAML
+https://yaml.org/spec/1.2/spec.html#id2759572 | YAML Ain’t Markup Language (YAML™) Version 1.2
+https://yaml.org/spec/1.2.2/
+https://x.com/livingdevops/status/2019990385104454141
+
+https://docs.ansible.com/ | Ansible Documentation
+https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_intro.html#playbook-syntax | Ansible playbooks — Ansible Community Documentation
+https://docs.ansible.com/ansible/latest/playbook_guide/index.html | Using Ansible playbooks — Ansible Community Documentation
+
+https://github.com/ansible/ansible
+-->
+
+## Control Plane and Data Plane
+
+* [Control Plane Wikipedia](https://en.wikipedia.org/wiki/Control_plane)
+* [Data Plane Wikipedia]([https://en.wikipedia.org/wiki/Control_plane](https://en.wikipedia.org/wiki/Data_plane))
+
+
+<!--
+## Control Plane and Data Plane
+
+Control Plane and Data Plane
+https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/control-planes-and-data-planes.html | Control planes and data planes - AWS Fault Isolation Boundaries
+https://docs.aws.amazon.com/whitepapers/latest/advanced-multi-az-resilience-patterns/control-planes-and-data-planes.html | Control planes and data planes - Advanced Multi-AZ Resilience Patterns
+https://www.cloudflare.com/learning/network-layer/what-is-the-control-plane/ | What is the control plane? | Control plane vs. data plane | Cloudflare
+https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/considerations/control-planes | Considerations for multitenant control planes - Azure Architecture Center | Microsoft Learn
+https://www.geeksforgeeks.org/difference-between-control-plane-and-data-plane/ | Difference between Control Plane and Data Plane - GeeksforGeeks
+
+https://www.redhat.com/en/topics/containers/what-are-hosted-control-planes | What are hosted control planes?
+
+
+https://www.redhat.com/en/blog/channel/management-and-automation | IT management and automation
+-->
+
+
+## RHEL
+
+Linux
+* [Linux GitHub](https://github.com/torvalds/linux)
+
+Unix File System
+* [Unix File System Wikipedia](https://en.wikipedia.org/wiki/Unix_File_System)
+* [Unix Filesystem Hierarchy Standard Wikipedia](http://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)
+* [Unix Filesystem Conventional Directory Layout](https://en.wikipedia.org/wiki/Unix_filesystem#Conventional_directory_layout)
+
+
+<!--
+https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux
+https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux
+
+https://www.redhat.com/en/topics/linux/what-is-selinux
+https://en.wikipedia.org/wiki/Security-Enhanced_Linux
+
+## System Administrator
+
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/system_administrators_guide/ch-getting_started
+
+## Linux
+
+https://chmodcommand.com
+
+https://www.cs.helsinki.fi/u/kutvonen/index_files/linus.pdf
+
+Important! A Heavily Commented Linux Kernel Source Code
+http://www.oldlinux.org/download/ECLK-5.0-WithCover.pdf | ECLK-5.0-WithCover.pdf
+
+The Linux Field Guide
+https://lfg.popovicu.com/series/the-c-layer/why-c-is-the-linux-userspace-interface/
+
+How Linux Works
+https://x.com/SecurityTrybe/status/1811899623230894243 | Security Trybe on X: "https://t.co/HcwzwJvL78" / X
+https://www.codecademy.com/resources/blog/grub-linux
+https://www.codecademy.com/learn/fundamentals-of-operating-systems
+
+Filesystem Hierarchy Standard
+https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/storage_administration_guide/ch-filesystem
+
+File System
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/storage_administration_guide/ch-filesystem
+
+Resources
+https://twitter.com/Alra3ees/status/1181028153944358913 | Emad Shanab on Twitter: "Linux directories cheat sheet. https://t.co/qClnTgfioI" / Twitter
+https://makelinux.github.io/kernel/map/ | Interactive map of Linux kernel
+Linux networking tools
+https://twitter.com/b0rk/status/1204839971913379840
+https://twitter.com/brendangregg/status/1150796412931600384/photo/2
+https://twitter.com/brendangregg/status/1150796412931600384 | Brendan Gregg on Twitter: "Announcing my next book: BPF Performance Tools: Linux System and Application Observability, for which I developed over 100 new tools https://t.co/GiYiBPICo5… https://t.co/bhGDofUj7Z"
+http://www.brendangregg.com/blog/2019-07-15/bpf-performance-tools-book.html | BPF Performance Tools: Linux System and Application Observability (book)
+https://www.google.com/search?q=linux+performance+tools&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj6xP6t27fjAhWEZs0KHQd_D0wQ_AUIECgB&biw=1365&bih=614#imgrc=ZXehEkMmqZ0v3M: | linux performance tools - Google Search
+
+Book
+https://archive.org/details/DesignUNIXOperatingSystem
+https://www.amazon.com/UNIX-Linux-System-Administration-Handbook/dp/0134277554
+https://rlworkman.net/howtos/rute/
+
+Free Linux curriculum
+https://x.com/CyberRacheal/status/2050129061096165760
+https://linux-kernel-labs.github.io/refs/heads/master/index.html
+
+https://github.com/0xAX/linux-insides
+https://github.com/0xAX/linux-insides#requirements
+https://en.wikipedia.org/wiki/Assembly_language
+https://en.wikipedia.org/wiki/C_(programming_language)
+https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html
+
+Commands
+http://man7.org/linux/man-pages/man2/ptrace.2.html | ptrace(2) - Linux manual page
+https://en.wikipedia.org/wiki/Ptrace | ptrace - Wikipedia
+http://man7.org/linux/man-pages/ | Linux man pages online
+https://www.tutorialspoint.com/unix/unix-manpage-help | Unix / Linux Shell Manpage Help
+https://man7.org/linux/man-pages/man3/puts.3.html | puts(3) - Linux manual page
+
+Kevin Wallace Training, CCNA (200-301) and CCNA (200-301) Complete Video Course course
+https://www.youtube.com/@kwallaceccie
+https://www.kwtrain.com/ccna-video-series
+
+Vim
+https://vim.rtorr.com/
+-->
+
+<!--
+## Python/Linux Functionality
+
+Unix
+https://en.wikipedia.org/wiki/Unix_domain_socket#:~:text=The%20API%20for%20Unix%20domain,within%20the%20operating%20system%20kernel. | Unix domain socket - Wikipedia
+
+https://docs.python.org/3/library/urllib.html | urllib — URL handling modules — Python 3.12.4 documentation
+
+https://docs.python.org/3/library/socket.html | socket — Low-level networking interface — Python 3.12.4 documentation
+https://realpython.com/python-sockets
+https://www.geeksforgeeks.org/socket-programming-python
+-->
+
+<!--
+## Beej
+
+https://beej.us/guide/bgnet0/ | Beej's Guide to Networking Concepts
+https://beej.us/guide/bgnet0/pdf/bgnet0_usl_c_1.pdf | bgnet0_usl_c_1.pdf
+
+https://beej.us/guide/bgpython/ | Beej's Guide to Python Programming
+https://beej.us/guide/bgclr/ | Beej's Guide to C Programming, Library Reference
+
+https://beej.us/guide/ | Beej's Guides
+-->
+
+### Computer Architecture
+
+* [Computer Architecture Wikipedia](https://en.wikipedia.org/wiki/Computer_architecture)
+* [von Neumann Architecture Wikipedia](https://en.wikipedia.org/wiki/Von_Neumann_architecture)
+  
+<!--
+https://en.wikipedia.org/wiki/Von_Neumann_programming_languages
+
+## RISC-V and ARM
+
+https://riscv.org/
+https://en.wikipedia.org/wiki/RISC-V
+https://www.arm.com/
+https://en.wikipedia.org/wiki/ARM_architecture_family
+-->
+
+
+## Python and 
+
+<!--
+Google AI
+Which osi model layer does python use?
+
+Primary Layer
+Layer 7: Application Layer – This is where most Python code resides. When you use high-level protocols like HTTP/S (via the requests library), SMTP for email, or FTP, you are working at this layer.
+
+Lower-Level Interactions
+While Python itself is an application, its standard libraries allow developers to "reach down" into lower layers for more control:
+Layer 6: Presentation Layer – Python handles data translation, encryption (via ssl or cryptography libraries), and serialization (like Pickle or JSON).
+Layer 5: Session Layer – Python manages session establishment and termination through various frameworks and socket management.
+Layer 4: Transport Layer – Using the built-in socket module, Python can directly interact with transport protocols like TCP and UDP.
+
+https://en.wikipedia.org/wiki/Application_layer
+https://en.wikipedia.org/wiki/Presentation_layer
+https://en.wikipedia.org/wiki/Session_layer
+https://en.wikipedia.org/wiki/Transport_layer
+
+In modern networking, layers 5 through 7 are often grouped together into a single "Application Layer" within the TCP/IP model, which is the more practical model for most Python development.
+
+Which internet protocol suite model layer does python use?
+
+Python primarily operates at the Application Layer of the TCP/IP model, using high-level libraries (like requests, http, or socket) to create and consume data. Through Python's socket module, it also frequently interfaces directly with the Transport Layer (TCP/UDP) for network communication.
+
+Application Layer (HTTP, FTP, SMTP): Where most Python code lives, handling data produced/consumed by applications.
+https://en.wikipedia.org/wiki/HTTP
+https://en.wikipedia.org/wiki/File_Transfer_Protocol
+https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol
+
+Transport Layer (TCP/UDP): Python utilizes sockets to manage the connection, port, and data flow between applications.
+https://en.wikipedia.org/wiki/Transmission_Control_Protocol
+https://en.wikipedia.org/wiki/User_Datagram_Protocol
+
+SSL/TLS Module: Python provides libraries (ssl) that act between the transport and application layers for security.
+https://en.wikipedia.org/wiki/Transport_Layer_Security
+
+Python abstractly interacts with lower layers, allowing developers to focus on application-level networking.
+-->
+
+
+## Protocols
+
+<!--
+Network Communication Protocols Map
+https://www.blackmagicboxes.com/wp-content/uploads/2016/12/Network-Protocols-Map-Poster.jpg
+https://twitter.com/mavignau/status/1502096268713250817 | 𝕄aría 𝔸ndrea 🧉 🇦🇷 💚 on Twitter: "https://t.co/YzXuhYJ5h3" / Twitter
+
+Internet protocols
+https://www.etsy.com/listing/4466459146/internet-protocols-reference-poster
+
+https://simple.wikipedia.org/wiki/Packet_(computing)
+-->
+
+Network Protocols
+* [Lists of Network Protocols - Wikipedia](https://en.wikipedia.org/wiki/Lists_of_network_protocols)
+
+Request and Response Cycle- TCP-IP and OSI Protocols
+* [OSI Model Wikipedia](https://en.wikipedia.org/wiki/OSI_model) and [OSI Protocols Wikipedia](https://en.wikipedia.org/wiki/OSI_protocols)
+* [Transmission Control Protocol Wikipedia](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)
+* [Internet Protocol Suite Wikipedia](https://en.wikipedia.org/wiki/Internet_protocol_suite)
+* [Internet Protocol Wikipedia](https://en.wikipedia.org/wiki/Internet_Protocol)
+
+<!--
+https://en.wikipedia.org/wiki/OSI_model
+https://en.wikipedia.org/wiki/Application_layer
+https://en.wikipedia.org/wiki/Presentation_layer
+https://en.wikipedia.org/wiki/Session_layer
+https://en.wikipedia.org/wiki/Transport_layer
+https://en.wikipedia.org/wiki/Network_layer
+https://en.wikipedia.org/wiki/Data_link_layer
+https://en.wikipedia.org/wiki/Physical_layer
+
+https://en.wikipedia.org/wiki/Internet_Protocol
+https://en.wikipedia.org/wiki/Internet_protocol_suite
+https://en.wikipedia.org/wiki/Transmission_Control_Protocol
+https://en.wikipedia.org/wiki/Internet_layer
+https://en.wikipedia.org/wiki/Link_layer
+-->
+
+TCP
+* [Transmission Control Protocol (TCP) Wikipedia](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)
+* [Persistent Connection Wikipedia](https://en.wikipedia.org/wiki/HTTP_persistent_connection)
+* [HTTP Persistent Connection Wikipedia](https://en.wikipedia.org/wiki/HTTP_persistent_connection)
+
+<!--
+https://en.wikipedia.org/wiki/Internet_protocol_suite
+
+Internet protocol suite
+Application layer
+BGP
+DHCP (v6)
+DNS
+FTP
+HTTP (HTTP/3)
+HTTPS
+IMAP
+IRC
+LDAP
+MGCP
+MQTT
+NNTP
+NTP
+OSPF
+POP
+PTP
+ONC/RPCRTP
+RTSP
+RIP
+SIP
+SMTP
+SNMP
+SSH
+Telnet
+TLS/SSL
+XMPPmore...
+
+Transport layer
+TCP
+UDP
+DCCP
+SCTP
+RSVP
+QUIC
+
+Internet layer
+IP v4v6
+ICMP (v6)
+NDP
+ECNIGMP
+IPsec
+
+Link layer
+ARP
+Tunnels
+PPP
+MAC
+
+Pub-Sub protocol
+https://en.wikipedia.org/wiki/MQTT | MQTT - Wikipedia
+https://en.wikipedia.org/wiki/Comparison_of_MQTT_implementations
+https://en.wikipedia.org/wiki/Message_broker
+https://en.wikipedia.org/wiki/Message_queue
+https://en.wikipedia.org/wiki/Message_queuing_service
+https://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol
+https://en.wikipedia.org/wiki/Streaming_Text_Oriented_Messaging_Protocol
+https://en.wikipedia.org/wiki/Constrained_Application_Protocol
+
+https://en.wikipedia.org/wiki/Category:Application_layer_protocols
+
+https://wiki.c2.com/?DataBusPattern | Data Bus Pattern
+
+Command Query Responsibility Segregation
+https://martinfowler.com/bliki/CQRS.html | CQRS
+
+## HTTP/3 and QUIC
+
+https://en.wikipedia.org/wiki/QUIC
+https://en.wikipedia.org/wiki/User_Datagram_Protocol
+https://en.wikipedia.org/wiki/HTTP/3
+
+https://en.wikipedia.org/wiki/Transport_Layer_Security
+https://en.wikipedia.org/wiki/HTTP/3#Comparison_with_HTTP/1.1_and_HTTP/2
+https://en.wikipedia.org/wiki/HTTP/2
+https://en.wikipedia.org/wiki/HTTP
+
+https://x.com/kelseyhightower/status/1796199530956046420 | Kelsey Hightower on X: "I keep thinking about that last sentence: "You can't fix latency no matter what tech you use". I maybe missing something, but the technology choices you make contribute more to latency, the time it takes for data to pass from one network endpoint to another, than the speed of" / X
+https://www.fastly.com/products/quic-http-3 | HTTP/3 and QUIC | Fastly
+-->
+
+## Frontend and Mobile
+
+* [React](https://reactjs.org/)
+* [Redux](https://redux.js.org/)
+* [React Native](https://reactnative.dev/)
+* [SASS](https://sass-lang.com/)
+
+<!--
+https://www.opensourceprojects.dev/post/42669877-c17c-491e-b8cf-aa5c37c469a3
+
+https://tanstack.com/
+https://tanstack.com/start/latest
+https://tanstack.com/store/latest/docs/overview
+-->
+
+## Java Resources
+
+<!--
+https://www.techtalksweekly.io/p/100-most-watched-java-conference
+
+https://testautomationu.applitools.com/java-programming-course/chapter4c.html | Chapter 4c - For Loop
+https://testautomationu.applitools.com/java-programming-course/ | Java Programming
+https://frontendmasters.com/workshops/java/ | Java Fundamentals Online Workshop | Frontend Masters
+https://docs.oracle.com/en/java/
+
+https://www.w3schools.com/java/java_data_types.asp | Java Data Types
+https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html
+-->
+
+<!--
+## Public Speaker
+
+https://nnja.medium.com/the-ultimate-guide-to-memorable-tech-talks-part-1-an-introduction-771811787338 | The Ultimate Guide To Memorable Tech Talks — Part 1: An Introduction | by Nina Zakharenko | Medium
+https://nnja.medium.com/the-ultimate-guide-to-memorable-tech-talks-part-3-writing-a-conference-proposal-or-cfp-7481aba78aa5 | The Ultimate Guide To Memorable Tech Talks — Part 3: Writing a Conference Proposal (or CFP) | by Nina Zakharenko | Medium
+https://sumo.com/kickass-headline-generator/ | Kickass Headline Generator for Increasing Conversions
+https://sumo.com/stories/headline-formulas | 51 Headline Formulas To Skyrocket Conversions (And Where To Use Them)
+-->
+
+<!--
+## IDE
+
+Intellij
+
+## Security
+
+Security
+https://github.com/drduh/macOS-Security-and-Privacy-Guide 
+
+https://twitter.com/0xAsm0d3us/status/1685311449210781696 | Devansh (⚡, 🥷) on Twitter: "This repo tries to explain complex security vulnerabilities in simple terms that even a five-year-old can understand! https://t.co/6EEcdgFlTc https://t.co/gBK81Y9gVR" / X
+https://github.com/devanshbatham/Vulnerabilities-Unmasked | devanshbatham/Vulnerabilities-Unmasked: This repo tries to explain complex security vulnerabilities in simple terms that even a five-year-old can understand!
+
+https://edu.chainguard.dev/chainguard/chainguard-images/images-compared/ | Comparison of Vulnerabilities in Container Images — Chainguard Academy
+-->
+
+<!--
+https://access.redhat.com/support/policy/updates/errata
+
+## JetBrains
+
+https://www.linkedin.com/company/jetbrains/ | JetBrains: Overview | LinkedIn
+https://blog.jetbrains.com/idea/2020/03/profiling-tools-and-intellij-idea-ultimate/ | Profiling Tools and IntelliJ IDEA Ultimate | The IntelliJ IDEA Blog
+
 ## Git
 
-* [GitHub](https://github.com/)
+https://github.blog/2023-11-20-highlights-from-git-2-43/ | Highlights from Git 2.43 - The GitHub Blog
+
+https://github.com/DanielJSottile/programming-notes/blob/master/notes.md
+
+https://git-scm.com/docs | Git - Reference
+
+Bitbucket
+
+Git Book
+Boost your DX
+https://adamj.eu/tech/2022/03/25/how-to-squash-and-rebase-a-git-branch/ | How to Squash and Rebase a Git Branch - Adam Johnson
+
+## Local Tools
+
+https://github.com/jlevy/the-art-of-command-line | jlevy/the-art-of-command-line: Master the command line, in one page
+
+https://www.gnu.org/software/bash/manual/bash.html
+-->
+
+## Command Line
+
+<!--
+## Bash versus Python
+
+https://opensource.com/article/19/4/bash-vs-python
+https://stackoverflow.com/questions/6908143/should-i-put-shebang-in-python-scripts-and-what-form-should-it-take
+
+
+## Useful Local Dev Tools
+
+https://github.com/jlevy/the-art-of-command-line | jlevy/the-art-of-command-line: Master the command line, in one page
+
+http://www.awklang.org/ | awklang.org – Τhe site for things related to the awk language
+https://grymoire.com/Unix/Awk.html
+https://grymoire.com/Unix/Grep.html
+https://www.grymoire.com/Unix/Sed.html
+
+Bash docs
+
+Mac keyboard shortcuts
+https://support.apple.com/en-us/HT201236
+
+
+Aliases
+https://opensource.com/article/20/1/bash-scripts-aliases | My favorite Bash hacks | Opensource.com
+https://tldp.org/LDP/abs/html/aliases.html | Aliases
+-->
+
+<!--
+## API
+
+* [Microsoft API Design Best Practices](https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design) and [Microsoft REST API Guidelines](https://github.com/Microsoft/api-guidelines/blob/master/Guidelines.md)
+
+https://cloud.google.com/apis/design/ | API Design Guide  |  Cloud APIs  |  Google Cloud
+https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/ | Best practices for REST API design - Stack Overflow Blog
+-->
+
+
+
+
+## Infrastructure Books
+
+Anthony Shaw
+* [CPython Internals: Your Guide to the Python 3 Interpreter](https://www.amazon.com/CPython-Internals-Guide-Python-Interpreter-ebook/dp/B0BCNSDSYP)
+
+Alfred V. Aho, Monica S. Lam, Ravi Sethi, and Jeffrey D. Ullman 
+* [Compilers: Principles, Techniques, and Tools (Dragon Book)](https://en.wikipedia.org/wiki/Compilers:_Principles,_Techniques,_and_Tools)
+
+<!--
+https://suif.stanford.edu/dragonbook/ | Compilers: Principles, Techniques, and Tools (Dragon Book)
+-->
+
+Martin Klepmann
+* [Designing Data-Intensive Applications, 2nd Edition](https://learning.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/)
+* [Designing Data-Intensive Applications Poster](https://dataintensive.net/poster.html)
+* [Please stop calling databases CP or AP](https://martin.kleppmann.com/2015/05/11/please-stop-calling-databases-cp-or-ap.html)
+
+Unmesh Joshi
+* [Patterns of Distributed Systems](https://learning.oreilly.com/library/view/patterns-of-distributed/9780138222246/)
+
+Brendan Burns, Tom Beyer
+* [Designing Distributed Systems: Patterns and Paradigms for Scalable, Reliable Systems Using Kubernetes, 2nd Edition](https://learning.oreilly.com/library/view/designing-distributed-systems/9781098156343/)
+
+Sam Newman
+* [Building Resilient Distributed Systems](https://learning.oreilly.com/library/view/building-resilient-distributed/9781098163532/)
+* [Building Microservices](https://learning.oreilly.com/library/view/building-microservices-2nd/9781492034018/)
+* [Monolith to Microservices](https://learning.oreilly.com/library/view/monolith-to-microservices/9781492047834/)
+
+<!--
+https://samnewman.io/books/building-resilient-distributed-systems/
+-->
+
+Dominik Tornow
+* [Think Distributed Systems](https://learning.oreilly.com/library/view/think-distributed-systems/9781633436176/)
+
+Ian Gorton
+* [Foundations of Scalable Systems](https://learning.oreilly.com/library/view/foundations-of-scalable/9781098106058/)
+
+Alex Petrov
+* [Database Internals](https://learning.oreilly.com/library/view/database-internals/9781492040330/)
+
+Laine Campbell, Charity Majors
+* [Database Reliability Engineering](https://learning.oreilly.com/library/view/database-reliability-engineering/9781491925935/)
+
+Brendan Gregg
+* [Systems Performance, 2nd Edition](https://learning.oreilly.com/library/view/systems-performance-2nd/9780136821694/)
+* [Linux Performance](https://www.brendangregg.com/linuxperf.html)
+
+Camille Fournier
+* [Platform Engineering](https://learning.oreilly.com/library/view/platform-engineering/9781098153632/)
+
+Charity Majors, Liz Fong-Jones, George Miranda
+* [Observability Engineering, 2nd Edition](https://learning.oreilly.com/library/view/observability-engineering-2nd/9781098179915/)
+
+Titus Winters, Tom Manshreck, Hyrum Wright
+* [Software Engineering at Google](https://learning.oreilly.com/library/view/software-engineering-at/9781492082781/)
+
+Betsy Beyer, Chris Jones, Christof Leng, David Huska, Jennifer Petoff, Niall Richard Murphy, David K. Rensin, Kent Kawahara, Stephen Thorne
+* [Site Reliability Engineering, 2nd Edition](https://learning.oreilly.com/library/view/site-reliability-engineering/9798341607675/)
+* [The Site Reliability Workbook](https://learning.oreilly.com/library/view/the-site-reliability/9781492029496/)
+
+
+<!--
+https://learning.oreilly.com/library/view/site-reliability-engineering/9798341607675/ch03.html
+AI for SRE
+https://learning.oreilly.com/library/view/site-reliability-engineering/9798341607675/ch04.html
+
+
+## SRE
+
+https://learn.microsoft.com/en-us/azure/site-reliability-engineering/resources/books
+
+https://github.com/linkedin/school-of-sre | linkedin/school-of-sre: At LinkedIn, we are using this curriculum for onboarding our entry level talents into the SRE role.
+
+https://landing.google.com/sre/books
+https://sre.google/books/ | Google - Site Reliability Engineering
+
+Heather Adkins, Betsy Beyer, Paul Blankinship, Ana Oprea, Piotr Lewandowski, Adam Stubblefield
+Building Secure & Reliable Systems
+https://google.github.io/building-secure-and-reliable-systems/raw/toc.html
+
+https://web.archive.org/web/20210318162005/https://twitter.com/rklau/status/1372583499245314051
+https://sre.google/sre-book/table-of-contents/ | Google - Site Reliability Engineering
+https://sre.google/sre-book/reliable-product-launches/ | Google - Site Reliability Engineering
+https://sre.google/sre-book/monitoring-distributed-systems/
+https://sre.google/sre-book/managing-incidents/
+https://sre.google/sre-book/handling-overload/ | Google - Site Reliability Engineering
+https://sre.google/sre-book/launch-checklist/
+
+https://sre.google/resources/
+https://sre.google/resources/#all-resources
+
+SREcon19 Americas - SRE Classroom - How to Design a Distributed System in 3 Hours
+https://www.youtube.com/watch?v=ohtqI3AHR0k
+
+https://news.ycombinator.com/from?site=sre.google | Submissions from sre.google | Hacker News
+
+https://lemurbook.com/devops-and-sre-contribution/ | DevOps and SRE Contribution – The Lemur Book
+-->
+
+Gene Kim, Jez Humble, Patrick Debois, John Willis, Nicole Forsgren
+* [The DevOps Handbook, 2nd Edition](https://learning.oreilly.com/library/view/the-devops-handbook/9781098182281/)
+
+<!--
+https://learning.oreilly.com/library/view/devops-for-dummies/9781119552222/
+-->
+
+<!--
+## Managing Projects
+
+The Definition of Priority Codes (P0, P1, P2, P3, P4)
+https://www.linkedin.com/pulse/definition-priority-codes-p0-p1-p2-p3-p4-technical-victor-pudeyev/
+
+
+## DevOps, SRE, and Incidents
+
+https://stackoverflow.blog/2023/05/03/dont-panic-a-playbook-for-managing-any-production-incident/ | Don’t panic! A playbook for managing any production incident - Stack Overflow Blog
+
+https://about.gitlab.com/developer-survey/ | GitLab 2023 Global DevSecOps Report Series | GitLab
+https://browser.engineering/ | Web Browser Engineering
+
+Browser
+https://contrachrome.com/comic/page02/ | https://contrachrome.com/comic/page02/
+
+https://incident.io/guide/ | Incident Management Guide
+
+
+## Google
+
+https://www.coursera.org/professional-certificates/google-it-automation | Google IT Automation with Python Professional Certificate | Coursera
+-->
+
+
+## Classic Books
+
+John Ousterhout
+* [A Philosophy of Software Design, 2nd Edition](https://www.amazon.com/Philosophy-Software-Design-2nd/dp/173210221X/)
+
+The Gang of Four
+* [Design Patterns: Elements of Reusable Object-Oriented Software](https://learning.oreilly.com/library/view/design-patterns-elements/0201633612/)
+
+Eric Evans
+* [Domain-Driven Design: Tackling Complexity in the Heart of Software](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software-ebook/dp/B00794TAUG)
+
+David Thomas and Andrew Hunt
+* [The Pragmatic Programmer: your journey to mastery, 20th Anniversary Edition, 2nd Edition](https://learning.oreilly.com/library/view/the-pragmatic-programmer/9780135956977/)
+
+Steve McConnell
+* [Code Complete](https://learning.oreilly.com/library/view/code-complete-2nd/0735619670/)
+
+Frederick P. Brooks Jr. 
+* [Mythical Man-Month, The: Essays on Software Engineering, Anniversary Edition, 2nd Edition](https://learning.oreilly.com/library/view/mythical-man-month-the/0201835959/)
+
+<!--
+https://tidyfirst.substack.com/p/humans-data | Humans >> Data - by Kent Beck
+https://en.wikipedia.org/wiki/Extreme_programming | Extreme programming - Wikipedia
+https://cleancoders.com/ | Clean Coders: Level up your code.
+https://cleancoders.com/library/all | Clean Coders: Level up your code.
+
+Kent Beck
+https://www.amazon.com/stores/author/B000APC0EY
+https://www.amazon.com/Test-Driven-Development-Kent-Beck/dp/0321146530/ref=monarch_sidesheet_title
+https://www.amazon.com/Implementation-Patterns-Addison-Wesley-Signature-Beck-ebook/dp/B0CY52FJDB
+https://www.amazon.com/Extreme-Programming-Explained-Embrace-Change-ebook/dp/B00N1ZN6C0
+
+Robert C. Martin
+https://www.amazon.com/stores/Robert-C.-Martin/author/B000APG87E
+Clean
+https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship-ebook/dp/B001GSTOAM
+https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure-ebook/dp/B075LRM681
+https://www.amazon.com/Clean-Coder-Conduct-Professional-Programmers-ebook/dp/B0050JLC9Y
+https://www.amazon.com/Clean-Agile-Basics-Robert-Martin-ebook/dp/B07XTL99JQ
+https://www.amazon.com/Clean-Craftsmanship-Disciplines-Standards-Ethics-ebook/dp/B095C16LSW
+https://www.amazon.com/We-Programmers-Chronicle-Coders-Robert-ebook/dp/B0DPSV5Q94
+https://www.amazon.com/Functional-Design-Principles-Patterns-Practices-ebook/dp/B0CGHQKGYG
+
+https://github.com/ittus/Refactoring-summary-2nd-javascript | ittus/Refactoring-summary-2nd-javascript: Summary of "Refactoring: Improving the Design of Existing Code (2nd Edition)" by Martin Fowler
+
+Martin Fowler
+https://martinfowler.com/books/
+https://www.amazon.com/stores/Martin-Fowler/author/B000AQ6PGM
+https://www.amazon.com/Domain-Specific-Languages-Addison-Wesley-Signature-Fowler-ebook/dp/B003ZUYJ3G
+https://www.amazon.com/UML-Distilled-Standard-Modeling-Language-ebook/dp/B000OZ0N8A
+https://www.amazon.com/Analysis-Patterns-Reusable-Object-Models-ebook/dp/B0186FU89I
+
+https://martinfowler.com/architecture/ | Software Architecture Guide
+
+  * [Martin Fowler: Microservices Resource Guide](https://martinfowler.com/microservices)
+
+https://refactoring.com/catalog/changeValueToReference.html
+
+
+## Martin Fowler
+
+https://martinfowler.com/bliki/DomainDrivenDesign.html | DomainDrivenDesign
+
+https://martinfowler.com/articles/uncovering-mainframe-seams.html | Uncovering the Seams in Mainframes for Incremental Modernisation
+https://martinfowler.com/bliki/TwoPizzaTeam.html | Two Pizza Team
+https://martinfowler.com/bliki/OutcomeOriented.html | Outcome Oriented
+https://martinfowler.com/bliki/ActivityOriented.html | Activity Oriented
+https://martinfowler.com/bliki/BusinessCapabilityCentric.html | Business Capability Centric
+https://martinfowler.com/articles/products-over-projects.html | Products Over Projects
+https://martinfowler.com/bliki/TeamTopologies.html | Team Topologies
+https://martinfowler.com/bliki/ConwaysLaw.html | Conway's Law
+
+https://martinfowler.com/articles/collection-pipeline/
+
+https://martinfowler.com/bliki/BranchByAbstraction.html | BranchByAbstraction
+
+
+https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-443-15406-5
+
+Hanson, Chris, Sussman, Gerald Jay
+https://archive.org/details/software-design-for-flexibility_how-to-avoid-programming-yourself-into-a-corner_hanson_sussman/mode/2up
+Software Design for Flexibility
+https://en.wikipedia.org/wiki/Software_Design_for_Flexibility | Software Design for Flexibility - Wikipedia
+
+See README for associated course
+https://github.com/jeffhhk/SoftwareDesignForFlexibility
+
+Thinking in Systems
+https://twitter.com/sarah_edo/status/1597598815959527425 | https://twitter.com/sarah_edo/status/1597598815959527425
+Donella H. Meadows, Diana Wright
+https://www.amazon.com/Thinking-Systems-Donella-H-Meadows/dp/1603580557
+
+## Leverage Points
+
+https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/ | Leverage Points: Places to Intervene in a System - The Donella Meadows Project
+https://twitter.com/michael_nielsen/status/1635019874958462976 | Michael Nielsen on Twitter: "Donella Meadows, "Leverage Points: Places to Intervene in a System": https://t.co/sBX9GBzag2 A famous, difficult article. It's difficult in part because it's easy to be distracted by the (many) errors, &amp; miss what is valuable. But very stimulating!" / Twitter
+-->
+
+## AI Books
+
+Addy Osmani
+* [Web Performance Engineering in the Age of AI](https://learning.oreilly.com/library/view/web-performance-engineering/9798341660182/)
+* [Beyond Vibe Coding](https://learning.oreilly.com/library/view/beyond-vibe-coding/9798341634749/)
+
+<!--
+https://www.oreilly.com/pub/au/5271
+-->
+
+## Patterns Books
+
+Martin Fowler
+* [Patterns of Enterprise Application Architecture](https://learning.oreilly.com/library/view/patterns-of-enterprise/0321127420/)
+
+<!--
+Patterns in Enterprise Software
+https://martinfowler.com/articles/enterprisePatterns.html
+-->
+
+Gregor Hohpe, Bobby Woolf, Michele Danieli, Jean-Francois Landreau
+* [Enterprise Integration Patterns: Designing, Building, and Deploying Messaging Solutions](https://learning.oreilly.com/library/view/enterprise-integration-patterns/0321200683/)
+
+<!--
+https://en.wikipedia.org/wiki/Enterprise_Integration_Patterns
+https://www.enterpriseintegrationpatterns.com/
+https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html
+https://www.enterpriseintegrationpatterns.com/ramblings/eip1_examples_updated.html
+https://github.com/spac3lord/eip
+-->
+
+
+Gregor Hohpe, Bobby Woolf, Michele Danieli, Jean-Francois Landreau
+* [The Software Architect Elevator](https://learning.oreilly.com/library/view/the-software-architect/9781492077534/)
+* [Platform Strategy: Innovation Through Harmonization](https://www.amazon.com/Platform-Strategy-Innovation-Harmonization-Architect-ebook/dp/B0GD1TT9D4/)
+
+<!--
+https://leanpub.com/platformstrategy | Platform Strategy by Gregor Hohpe [Leanpub PDF/iPad/Kindle]
+-->
+
+Addy Osmani
+* [Learning JavaScript Design Patterns, 2nd Edition](https://learning.oreilly.com/library/view/learning-javascript-design/9781098139865/)
+
+Mark Richards, Neal Ford, Raju Gandhi, Pramod Sadalage, Zhamak Dehghani, Rebecca Parsons, Patrick Kua
+* [Software Architecture Patterns, Antipatterns, and Pitfalls](https://learning.oreilly.com/library/view/software-architecture-patterns/0642572221119/)
+* [Architecture as Code](https://learning.oreilly.com/library/view/architecture-as-code/9798341640368/)
+* [Software Architecture: The Hard Parts](https://learning.oreilly.com/library/view/software-architecture-the/9781492086888/)
+* [Fundamentals of Software Architecture, 2nd Edition](https://learning.oreilly.com/library/view/fundamentals-of-software/9781098175504/)
+* [Building Evolutionary Architectures, 2nd Edition](https://learning.oreilly.com/library/view/building-evolutionary-architectures/9781492097532/)
+
+Tanu McCabe
+* [Fundamentals of Enterprise Architecture](https://learning.oreilly.com/library/view/fundamentals-of-enterprise/9781098159368/)
+
+Nathaniel Schutta, Dan Vega
+* [Fundamentals of Software Engineering](https://learning.oreilly.com/library/view/fundamentals-of-software/9781098143220/)
+
+
+## Refactoring
+
+Scott W. Ambler, Pramod J. Sadalage
+* [Refactoring Databases: Evolutionary Database Design](https://learning.oreilly.com/library/view/refactoring-databases-evolutionary/0321293533/)
+
+Michael Feathers
+* [Working Effectively with Legacy Code](https://www.oreilly.com/library/view/working-effectively-with/0131177052/)
+
+Martin Fowler
+* [Refactoring: Improving the Design of Existing Code](https://learning.oreilly.com/library/view/refactoring-improving-the/9780134757681/)
+* [Refactoring Catalog](https://refactoring.com/catalog/)
+
+Kent Beck
+* [Tidy First?](https://learning.oreilly.com/library/view/tidy-first/9781098151232/)
+
+<!--
+## Tidy First
+
+https://tidyfirst.substack.com/p/constantines-equivalence | Constantine's Equivalence - by Kent Beck
+https://tidyfirst.substack.com/p/dissecting-a-case-of-imposter-syndrome | Dissecting a Case of Imposter Syndrome - by Kent Beck
+
+https://martinfowler.com/bliki/Yagni.html | Yagni
+https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it | You aren't gonna need it - Wikipedia
+-->
+
+## Engineering Performance and Management Books
+
+Andy Grove
+* [High Output Management](https://www.amazon.com/High-Output-Management-Andrew-Grove-ebook/dp/B015VACHOK)
+
+Addy Osmani
+* [The Effective Software Engineer](https://learning.oreilly.com/library/view/the-effective-software/9798341638167/)
+* [Leading Effective Engineering Teams](https://learning.oreilly.com/library/view/leading-effective-engineering/9781098148232/)
+  
+Gergely-Orosz
+* [The Software Engineer's Guidebook](https://learning.oreilly.com/library/view/the-software-engineers/9789083381831/)
+
+Tanya Reilly
+* [The Staff Engineer's Path](https://learning.oreilly.com/library/view/the-staff-engineers/9781098118723/)
+
+Will Larson, Tanya Reilly 
+* [Staff Engineer: Leadership beyond the management track](https://www.amazon.com/Staff-Engineer-Leadership-beyond-management-ebook/dp/B08RMSHYGG)
+* [Crafting Engineering Strategy](https://learning.oreilly.com/library/view/crafting-engineering-strategy/9798341645516/)
+* [The Engineering Executive's Primer](https://learning.oreilly.com/library/view/the-engineering-executives/9781098149475/)
+* [An Elegant Puzzle: Systems of Engineering Management](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management-ebook)
+
+Sarah Drasner
+* [Engineering Management for the Rest of Us](https://www.amazon.com/Engineering-Management-Rest-Sarah-Drasner-ebook/dp/B0BGYVDX35)
+
+Camille Fournier
+* [The Manager's Path](https://learning.oreilly.com/library/view/the-managers-path/9781491973882/)
+* [97 Things Every Engineering Manager Should Know](https://learning.oreilly.com/library/view/97-things-every/9781492050896/)
+
+
+  
+<!--
+https://www.simonandschuster.com/books/Burn-Book/Kara-Swisher/9781982163891
+
+https://github.com/jordan-cutler/path-to-senior-engineer-handbook
+https://read.highgrowthengineer.com/p/becoming-a-go-to-person-gets-you
+https://github.com/ryanburgess/engineer-manager | ryanburgess/engineer-manager: A list of engineering manager resource links.
+
+
+https://www.engguidebook.com/
+
+
+
+Mary Poppendieck
+https://www.amazon.com/stores/Mary-Poppendieck/author/B001IGNU3O
+https://www.amazon.com/Lean-Software-Development-Agile-Toolkit-ebook/dp/B0DHY7W24R?ref_=ast_author_dp
+
+Jez Humble and 
+https://www.amazon.com/Modern-Software-Engineering-Better-Faster-ebook/dp/B09GG6XKS4
+https://www.amazon.com/Continuous-Delivery-Deployment-Automation-Addison-Wesley-ebook/dp/B003YMNVC0
+https://www.amazon.com/Software-Architecture-Metrics-Christian-Ciceri-ebook/dp/B0B1NZ8Z5V
+Accelerate
+https://www.amazon.com/Accelerate-Building-Performing-Technology-Organizations/dp/B07BMBYHXL/
+https://www.amazon.com/DevOps-Handbook-World-Class-Reliability-Organizations-ebook/dp/B09G2GS39R/
+
+https://www.amazon.com/Release-Design-Deploy-Production-Ready-Software-ebook/dp/B0DGX43D9B
+
+
+
+## Interesting
+
+What Happens When
+
+High Performance Browser Networking
+* [High Performance Browser Networking](https://hpbn.co)
+* [Ilya Grigorik](https://www.igvita.com/)
+
+https://www.quora.com/What-are-the-numbers-that-every-computer-engineer-should-know-according-to-Jeff-Dean | What are the numbers that every computer engineer should know, according to Jeff Dean? - Quora
+
+CPUs and Threads
+https://www.linkedin.com/posts/maheshma_cpu-development-technology-activity-7215165124485996545-nKty/?utm_source=share&utm_medium=member_desktop
+
+
+https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html
+
+
+Mastering API Architecture
+James Gough, Daniel Bryant, Matthew Auburn
+https://learning.oreilly.com/library/view/mastering-api-architecture/9781492090625/
+
+https://www.amazon.com/Domain-Driven-Design-Reference-Definitions-Summaries/dp/1457501198
+
+
+
+https://learning.oreilly.com/playlists/ac362937-468b-4eed-805b-97766dcd70a4/
+
+See others in the series
+https://www.amazon.com/UNIX-Programming-Addison-Wesley-Professional-Computing-ebook/dp/B003U2T5BA
+
+
+
+## SICP
+
+## Python
+
+https://wizardforcel.gitbooks.io/sicp-in-python/content/ | Introduction | SICP in Python
+https://github.com/florianmari/SICP-Python-ebook/tree/master/01-building-abstractions-with-functions | SICP-Python-ebook/01-building-abstractions-with-functions at master · florianmari/SICP-Python-ebook
+
+Structure and Interpretation of Computer Programs
+http://web.mit.edu/alexmv/6.037/sicp.pdf | Structure and Interpretation of Computer Programs
+https://mitpress.mit.edu/9780262543231/structure-and-interpretation-of-computer-programs/ | Structure and Interpretation of Computer Programs
+
+https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs | Structure and Interpretation of Computer Programs - Wikipedia
+https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs,_JavaScript_Edition | Structure and Interpretation of Computer Programs, JavaScript Edition - Wikipedia
+
+## End of SICP
+
+https://irreal.org/blog/?p=11127 | Sussman Explains the End of SICP | Irreal
+https://www.youtube.com/watch?v=OgRFOjVzvm0 | (1) SICP: the end of an era - YouTube
+-->
+
+<!--
+Software Design by Example
+https://inkfishbooks.indielite.org/book/9781032725253 | Software Design by Example: A Tool-Based Introduction with Python (Hardcover) | Ink Fish Books
+https://third-bit.com/2024/04/01/sdxpy-introduction/ | The Third Bit · Software Design by Example in Python 1: Introduction
+https://www.amazon.com/Software-Design-Example-Greg-Wilson/dp/1032725214 | Software Design by Example: Wilson, Greg: 9781032725215: Amazon.com: Books
+https://github.com/gvwilson/sdxpy | gvwilson/sdxpy: Software Design by Example: a tool-based introduction with Python
+
+
+Algorithms
+
+MIT Intro to Algos
+https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/ | Lecture Videos | Introduction to Algorithms | Electrical Engineering and Computer Science | MIT OpenCourseWare
+
+https://www.amazon.com/Introduction-Algorithms-fourth-Thomas-Cormen/dp/026204630X
+
+https://www.amazon.com/Algorithm-Design-Manual-Computer-Science-ebook/dp/B08L5JZRHD
+https://www.amazon.com/Algorithms-Algorithms_4-Robert-Sedgewick-ebook/dp/B004P8J1NA
+
+Python
+https://www.amazon.com/Fluent-Python-Luciano-Ramalho-ebook/dp/B09WZJMMJP
+https://www.amazon.com/Python-Crash-Course-2nd-Edition/dp/1593279280
+https://www.feldroy.com/two-scoops-of-django
+
+
+https://www.amazon.com/Writing-Compiler-Programming-Language-Scratch-ebook/dp/B09WJY1MH7/
+https://www.amazon.com/Crafting-Interpreters-Robert-Nystrom-ebook/dp/B09BCCVLCL
+https://www.amazon.com/Programming-Language-PROGRAMMING-LANG-_p2-ebook/dp/B009ZUZ9FW
+
+https://www.amazon.com/JavaScript-Good-Parts-ebook/dp/B0026OR2ZY
+https://www.amazon.com/Learning-JavaScript-Design-Patterns-Osmani-ebook/dp/B0C3WVFH7Q
+https://www.amazon.com/JavaScript-Patterns-Better-Applications-Coding-ebook/dp/B0046RERXE
+https://www.amazon.com/JavaScript-Definitive-Most-Used-Programming-Language-ebook/dp/B088P9Q6BB
+https://www.amazon.com/Learning-TypeScript-Josh-Goldberg-ebook/dp/B0B35C211B
+https://www.amazon.com/Programming-TypeScript-Making-JavaScript-Applications-ebook/dp/B07R86FL4K
+https://www.amazon.com/TypeScript-Cookbook-Stefan-Baumgartner-ebook/dp/B0CF49YMNY
+https://www.amazon.com/Effective-TypeScript-Specific-Ways-Improve-ebook/dp/B0D2SGRTGR
+
+
+https://www.amazon.com/Web-Performance-Daybook-Techniques-Optimizing-ebook/dp/B008CQA8BA
+
+https://www.amazon.com/AI-Engineering-Building-Applications-Foundation-ebook/dp/B0DPLNK9GN
+
+
+https://www.amazon.com/Balancing-Coupling-Software-Design-Addison-Wesley-ebook/dp/B09RV3Z3TP
+
+
+DDD
+https://www.amazon.com/Learning-Domain-Driven-Design-Vlad-Khononov-ebook/dp/B09J2CMJZY
+https://www.amazon.com/Domain-Driven-Design-Reference-Definitions-Summaries/dp/1457501198
+
+Software construction tools
+UML, TLA+
+
+Head First Design Patterns
+https://www.amazon.com/Head-First-Design-Patterns-Object-Oriented-ebook/dp/B08P3X99QP
+
+
+
+https://kevlin.tel/
+https://www.amazon.com/stores/Kevlin-Henney/author/B0716N93KR
+https://www.amazon.com/Pattern-Oriented-Software-Architecture-Distributed-Computing/dp/0470059028
+
+https://www.amazon.com/Operating-Systems-Three-Easy-Pieces-ebook/dp/B00TPZ17O4
+
+https://www.amazon.com/Computer-Programming-Volumes-1-4A-Boxed/dp/0321751043/ref=zg_bs_3870_sccl_43/142-5992715-4814418?psc=1 | The Art of Computer Programming, Volumes 1-4A Boxed Set: 8580001170602: Computer Science Books @ Amazon.com
+
+https://en.wikipedia.org/wiki/How_to_Design_Programs | How to Design Programs - Wikipedia
+https://en.wikipedia.org/wiki/Essentials_of_Programming_Languages | Essentials of Programming Languages - Wikipedia
+https://www.amazon.com/User-Stories-Applied-Development-Addison-Wesley-ebook/dp/B0054KOL74
+
+https://www.amazon.com/Your-Code-Crime-Scene-Second-ebook/dp/B0D6WYJS74
+
+Joe Reis- Fundamentals of Data Engineering
+https://www.amazon.com/stores/author/B0B5KBBZDJ
+
+https://www.amazon.com/Kubernetes-Running-Dive-Future-Infrastructure/dp/1491935677
+https://www.amazon.com/Cloud-Native-Python-applications-microservices/dp/1787129314
+
+Gene Kim
+https://www.amazon.com/stores/author/B00AERCJ9E
+
+https://www.amazon.com/Dont-Make-Think-Revisited-Usability-ebook/dp/B00HJUBRPG
+
+https://www.amazon.com/Communication-Patterns-Jacqui-Read-ebook/dp/B0CKM8L13H
+
+## Ansible
+
+Net DevOps with Ansible on O'Reilly
+-->
+
+
+
+<!--
+## System Design
+
+https://www.linkedin.com/posts/johncrickett_75-engineering-blogs-worth-reading-to-improve-activity-7126840575730839552-8N5F/?utm_source=share&utm_medium=member_desktop | Post | LinkedIn
+
+https://github.com/ashishps1/awesome-low-level-design | ashishps1/awesome-low-level-design: Learn Low Level Design (LLD) and prepare for interviews using free resources.
+
+https://github.com/Coder-World04/Complete-System-Design | Coder-World04/Complete-System-Design: This repository contains everything you need to become proficient in System Design
+https://github.com/ashishps1/awesome-system-design-resources | ashishps1/awesome-system-design-resources: This repository contains System Design resources which are useful while preparing for interviews and learning Distributed Systems
+
+Cheat Sheets
+https://github.com/donnemartin/system-design-primer#latency-numbers-every-programmer-should-know | donnemartin/system-design-primer: Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.
+https://github.com/donnemartin/system-design-primer#powers-of-two-table | donnemartin/system-design-primer: fLearn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.
+
+https://gist.github.com/vasanthk/485d1c25737e8e72759f | System Design Cheatsheet
+http://highscalability.com/blog/2011/1/26/google-pro-tip-use-back-of-the-envelope-calculations-to-choo.html | Google Pro Tip: Use Back-of-the-envelope-calculations to Choose the Best Design -High Scalability -
+
+https://news.ycombinator.com/item?id=38056547 | GitHub – system-design-primer: Learn how to design large-scale systems | Hacker News
+
+https://aakashgupta.substack.com/p/the-ultimate-guide-design-systems#%C2%A7what-are-design-systems-ds | The Ultimate Guide: Design Systems - by Aakash Gupta
+
+
+## Tech Articles to Read
+
+https://www.linkedin.com/search/results/content/?keywords=tech%20articles%20to%20read%20over%20the%20week&origin=SWITCH_SEARCH_VERTICAL&sid=8lU | "tech articles to read over the week" | Search | LinkedIn
+https://www.linkedin.com/search/results/content/?keywords=a%20good%20list%20of%20tech%20articles%20to%20read&origin=CLUSTER_EXPANSION&sid=ecq | "a good list of tech articles to read" | Search | LinkedIn
+
+## LinkedIn Teachers
+
+Rocky Bhatia
+https://www.linkedin.com/search/results/content/?keywords=rocky%20bhatia&origin=SWITCH_SEARCH_VERTICAL&sid=*3G | "rocky bhatia" | Search | LinkedIn
+
+https://www.linkedin.com/in/rocky-bhatia-a4801010/ | Rocky Bhatia | LinkedIn
+https://www.youtube.com/@learnwithrockybhatia | (244) Rocky Bhatia - YouTube
+https://www.linkedin.com/in/rocky-bhatia-a4801010/recent-activity/all/ | (1) Activity | Rocky Bhatia | LinkedIn
+https://courses.learnwithrockybhatia.com/ | Learnwithrockybhatia.com
+-->
+
+
+
+<!--
+## Definitions
+
+https://www.techopedia.com/
+https://blogs.gartner.com/eric-knipp/2013/03/20/libraries-vs-services/ | https://blogs.gartner.com/eric-knipp/2013/03/20/libraries-vs-services/
+https://www.techopedia.com/definition/4389/wrapper-software-engineering | What is Wrapper? - Definition from Techopedia
+
+
+## Atlassian
+
+https://university.atlassian.com/student/catalog | Learn Jira, Confluence, Trello, Jira Service Management, Jira Align, and more Atlassian software with Atlassian University : Atlassian
+
+
+
+## Sites
+
+https://opensource.com/
+
+
+## Math and Engineering Code and Formulas
+
+https://github.com/Jam3/math-as-code | Jam3/math-as-code: a cheat-sheet for mathematical notation in code form
+
+https://github.com/dtjunkie/electronics-engineering-formulas | dtjunkie/electronics-engineering-formulas: A collection of formulas used in electronics engineering.
+
+
+## Project Based Learning
+
+https://github.com/practical-tutorials/project-based-learning | practical-tutorials/project-based-learning: Curated list of project-based tutorials
+https://github.com/codecrafters-io/build-your-own-x | codecrafters-io/build-your-own-x: Master programming by recreating your favorite technologies from scratch.
+
+
+
+## Learning Materials
+
+https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/download/ | Resources | Performance Engineering of Software Systems | Electrical Engineering and Computer Science | MIT OpenCourseWare
+
+https://github.com/charlax/professional-programming | charlax/professional-programming: A collection of learning resources for curious software engineers
+
+https://github.com/kdeldycke/awesome-falsehood | kdeldycke/awesome-falsehood: 😱 Falsehoods Programmers Believe in
+https://x.com/pganssle/status/1111643764349722624
+https://qntm.org/abolish
+https://www.zainrizvi.io/blog/falsehoods-programmers-believe-about-time-zones/ | Falsehoods programmers believe about time zones
+
+CTO
+https://github.com/92bondstreet/cto | 92bondstreet/cto: 👩‍🚀 A curated list of CTO resources.
+https://github.com/mateusz-brainhub/awesome-cto-resources | mateusz-brainhub/awesome-cto-resources: A community-curated list of awesome resources to help you grow as a CTO
+
+https://github.com/kuchin/awesome-cto#architecture | kuchin/awesome-cto: A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups
+https://github.com/kuchin/awesome-cto#technologies | kuchin/awesome-cto: A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups
+
+APIs
+https://github.com/public-apis/public-apis | public-apis/public-apis: A collective list of free APIs
+
+
+## Learning
+
+Don Knuth's Annual Christmas Lecture
+https://twitter.com/Grady_Booch/status/1607118853410271232
+
+https://twitter.com/hnasr/status/1686552725449064448 | Hussein Nasser on Twitter: "p.s. I recommend taking the Fundamentals of Network engineering course first followed by Fundamentals of Backend engineering then the performance course. The other courses can be taken in any order. Direct link https://t.co/tyX388seyr BACK-AUG2023-A NET-AUG2023-A…" / X
+https://www.udemy.com/course/discovering-backend-bottlenecks-unlocking-peak-performance/?couponCode=LETSLEARNNOWPP
+
+https://stackshare.io/posts/top-developer-tools-2022 | 🏆 The Top 100 Developer Tools of 2022 | StackShare
+
+https://github.com/TylerJewell/DevLandscape | TylerJewell/DevLandscape: Developer-Led Landscape
+
+https://twitter.com/stubbornella/status/1664753839835348993 | Nicole Sullivan on Twitter: "I tried to make a cute little graphic about the skills front end folks have... and it exploded the edges! I probably even missed things 🤦🏼‍♀️ I think each developer has general skills as well as specialties. Did I miss something? https://t.co/vjtbLLorQS" / Twitter
+
+https://github.com/raunofreiberg/interfaces | raunofreiberg/interfaces: A non-exhaustive list of details that make a good web interface.
+
+https://github.com/wmariuss/awesome-devops | wmariuss/awesome-devops: A curated list of awesome DevOps platforms, tools, practices and resources
+
+https://hardcoresoftware.learningbyshipping.com/p/ultimate-guide-to-platforms?r=1j4m3&utm_campaign=post&utm_medium=web | 208. Ultimate Guide to Platforms
+
+https://blog.packagecloud.io/the-definitive-guide-to-linux-system-calls/ | The Definitive Guide to Linux System Calls | Packagecloud Blog
+
+https://talkback.sh/ | Talkback
+
+https://btn.dev/ | Button — A simpler deployment story
+
+https://twitter.com/johncutlefish/status/1660309006479683584 | John Cutler on X: "Still comes in handy sometimes https://t.co/pCJRgQ01ui" / X
+
+http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s04.html | Release Early, Release Often
+-->
+
+
+
+<!--
+## Data Structures and Algos
+
+https://en.wikipedia.org/wiki/Algorithm | Algorithm - Wikipedia
+
+Algos by category
+https://www.linkedin.com/pulse/list-algorithms-computer-programming-pranam-bhat/
+
+https://www.algorist.com/languages/Python.html | Algorithm Repository
+https://xlinux.nist.gov/dads/ | Dictionary of Algorithms and Data Structures
+https://github.com/opengenus/cosmos | OpenGenus/cosmos: World's largest Contributor driven code dataset | Used in Quark Search Engine, @OpenGenus IQ, OpenGenus Visual Project
+
+https://github.com/faif/python-patterns | faif/python-patterns: A collection of design patterns/idioms in Python
+https://the-algorithms.com/language/python | Python - The Algorithms
+https://github.com/TheAlgorithms/Python | TheAlgorithms/Python: All Algorithms implemented in Python
+
+https://en.wikipedia.org/wiki/List_of_data_structures | List of data structures - Wikipedia
+https://docs.python.org/3/tutorial/datastructures.html | 5. Data Structures — Python 3.12.4 documentation
+
+https://blog.algomaster.io/archive?sort=new | Archive - AlgoMaster Newsletter
+https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms | How I Mastered Data Structures and Algorithms
+
+https://web.archive.org/web/20140614141531/https://medium.com/@_marcos_otero/the-real-10-algorithms-that-dominate-our-world-e95fa9f16c04 | The real 10 algorithms that dominate our world — Medium
+
+https://realpython.com/sorting-algorithms-python/ | Sorting Algorithms in Python – Real Python
+
+https://en.wikipedia.org/wiki/List_of_algorithms | List of algorithms - Wikipedia
+https://en.wikipedia.org/wiki/List_of_algorithms#Database_algorithms | List of algorithms - Wikipedia
+https://en.wikipedia.org/wiki/List_of_algorithms#Distributed_systems_algorithms | List of algorithms - Wikipedia
+https://en.wikipedia.org/wiki/List_of_algorithms#Cryptography | List of algorithms - Wikipedia
+-->
+
+<!--
+## Problem Solving
+
+https://en.wikipedia.org/wiki/Quicksort | Quicksort - Wikipedia
+https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm | Dijkstra's algorithm - Wikipedia
+
+## Data Structures and Algos
+
+https://github.com/armankhondker/best-leetcode-resources
+
+https://www.amazon.com/gp/product/0262033844/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=0262033844&linkCode=as2&tag=kirkdborne-20&linkId=913847e322d7708c6a1ee74cc87ce1be | Introduction to Algorithms, 3rd Edition (Mit Press): Cormen, Thomas H, Leiserson, Charles E, Rivest, Ronald L, Stein, Clifford: 9780262033848: Amazon.com: Books
+
+https://github.com/cloudanum/50Algorithms | cloudanum/50Algorithms
+https://github.com/PacktPublishing/40-Algorithms-Every-Programmer-Should-Know | PacktPublishing/40-Algorithms-Every-Programmer-Should-Know: 40 Algorithms Every Programmer Should Know, published by Packt
+https://news.ycombinator.com/item?id=38838944 | 50 Algorithms Every Programmer Should Know (Second Edition) | Hacker News
+-->
+
+
+## Algorithms
+
+<!--
+https://frontendmasters.com/courses/algorithms/introduction/ | Introduction - The Last Algorithms Course You'll Need | Frontend Masters
+https://frontendmasters.com/courses/algorithms/ | Algorithms & Data Structures | Learn Algorithms with TypeScript for Interviews
+https://github.com/ThePrimeagen/kata-machine | ThePrimeagen/kata-machine
+
+https://www.algorist.com/ | The Algorithm Design Manual
+
+https://www.amazon.com/Common-Sense-Guide-Structures-Algorithms-Second/dp/1680507222?keywords=introduction+to+algorithms&qid=1660584469&s=books&sprefix=introduction,stripbooks,93&sr=1-16&linkCode=sl1&tag=theprimeagen-20&linkId=2000de29907b98b5ac7a98aa6b52c1d9&language=en_US&ref_=as_li_ss_tl | A Common-Sense Guide to Data Structures and Algorithms, Second Edition: Level Up Your Core Programming Skills: Wengrow, Jay: 9781680507225: Amazon.com: Books
+
+MIT Intro to Algos
+https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/ | Lecture Videos | Introduction to Algorithms | Electrical Engineering and Computer Science | MIT OpenCourseWare
+-->
+
+<!--
+## Problem Solving Platforms
+
+Practice
+* [LeetCode](https://leetcode.com)
+* [Geeks for Geeks](https://www.geeksforgeeks.org)
+* [HackerRank](https://www.hackerrank.com)
+
+## Algorithms
+
+https://adventofcode.com/ | Advent of Code 2023
+https://adventofcode.com/2023/day/5 | Day 5 - Advent of Code 2023
+
+https://neetcode.io/practice | Practice
+https://www.youtube.com/c/NeetCode/playlists | NeetCode - YouTube
+https://github.com/neetcode-gh/leetcode | neetcode-gh/leetcode: Leetcode solutions
+
+https://www.geeksforgeeks.org/graph-data-structure-and-algorithms/ | Graph Data Structure And Algorithms - GeeksforGeeks
+-->
+
+## Problem Solving Methods
+
+<!--
+https://blog.algomaster.io/p/15-leetcode-pattern
+https://www.linkedin.com/posts/ashishps1_i-solved-1583-leetcode-problems-but-if-activity-7184412875266908160-74aa/?utm_source=share&utm_medium=member_desktop | Post | LinkedIn
+https://www.linkedin.com/posts/ashishps1_7-leetcode-articles-i-wish-id-read-sooner-activity-7067002527166181377-xoG5/?utm_source=share&utm_medium=member_desktop | (4) Post | LinkedIn
+
+7 Leetcode articles I wish I’d read sooner.
+This would have saved me from solving 1500+ problems:
+
+Dynamic Programming Patterns: https://leetcode.com/discuss/study-guide/458695/Dynamic-Programming-Patterns
+Substring Problem Patterns: https://leetcode.com/problems/minimum-window-substring/solutions/26808/Here-is-a-10-line-template-that-can-solve-most-'substring'-problems/
+Backtracking Problem Patterns: https://leetcode.com/problems/permutations/solutions/18239/A-general-approach-to-backtracking-questions-in-Java-(Subsets-Permutations-Combination-Sum-Palindrome-Partioning)/
+Two Pointers Patterns: https://leetcode.com/discuss/study-guide/1688903/Solved-all-two-pointers-problems-in-100-days
+Binary Search Patterns: https://leetcode.com/discuss/study-guide/786126/Python-Powerful-Ultimate-Binary-Search-Template.-Solved-many-problems
+Sliding Window Patterns: https://leetcode.com/problems/frequency-of-the-most-frequent-element/solutions/1175088/C++-Maximum-Sliding-Window-Cheatsheet-Template/
+Graph Patterns: https://leetcode.com/discuss/study-guide/655708/Graph-For-Beginners-Problems-or-Pattern-or-Sample-Solutions
+-->
+
+
+
+## Git
 
 <!--
 https://git-scm.com/ | Git
 https://git-scm.com/docs | Git - Reference
-
 
 Pro Git book
 https://git-scm.com/book/en/v2
@@ -4612,14 +4611,14 @@ https://css-tricks.com/ | CSS-Tricks - Tips, Tricks, and Techniques on using Cas
 
 ## More Git News
 
-GitHub Engineering
-* [GitHub Engineering](https://githubengineering.com)
-
 Changelog
 * [GitHub Changelog Twitter](https://twitter.com/GHchangelog)
 
 GitLab
 * [GitLab Blog](https://about.gitlab.com/blog/)
+
+GitHub Engineering
+* [GitHub Engineering](https://githubengineering.com)
 
 <!--
 Release Radar
