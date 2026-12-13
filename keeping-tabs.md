@@ -1,5 +1,27 @@
 # Keeping Tabs
 
+## Travel
+
+* [Wichita Community Foundation](https://twitter.com/WichitaCF)
+* [Wichita By E.B.](https://www.wichitabyeb.com/)
+* [One Delightful Life](https://onedelightfullife.com/)
+
+<!--
+https://www.amazontours.com/na/onsite
+
+https://twitter.com/wichitalifeict/status/1465314972527996941 | https://twitter.com/wichitalifeict/status/1465314972527996941
+
+https://www.wichitabyeb.com/2021/12/100-best-things-wichita.html | The 100 Best Things to Do in Wichita | Wichita By E.B.
+
+https://www.facebook.com/KansasTravel/posts/4215208858502223 | Kansas Travel at KansasTravel.org - Posts | Facebook
+-->
+
+## Alumni
+
+* [Pitt State Alumni](https://www.pittstate.edu/alumni/events/index.html)
+* [Lancaster University Alumni London](https://www.facebook.com/groups/LancasterUniversityAlumniLondon/)
+
+
 <!--
 https://github.com/KatherineMichel/digital-commonplace
 https://github.com/KatherineMichel/links
@@ -22,6 +44,570 @@ https://github.com/KatherineMichel/contacts
 https://github.com/KatherineMichel/event-resources
 https://github.com/KatherineMichel/digital-commonplace/blob/master/conferences.md
 https://github.com/KatherineMichel/event-resources/blob/master/events.md
+-->
+
+<!--
+## Security
+
+https://www.jpmorganchase.com/about/technology/blog/2026-tech-trends
+https://www.jpmorganchase.com/about/technology/blog/fortifying-the-enterprise-10-actions-to-take-now-for-ai-ready-cyber-resilience
+https://en.wikipedia.org/wiki/Zero_trust_architecture
+https://www.businessinsider.com/jpmorgan-objectives-software-engineers-developers-boost-productivity-ai-2026-3
+
+https://www.cve.org/
+https://owasp.org/www-project-top-ten/
+https://en.wikipedia.org/wiki/Post-quantum_cryptography
+-->
+
+## Priority Learning
+
+<!--
+https://www.oreilly.com/
+
+https://learning.oreilly.com/course/linux-fundamentals-2nd/9780137929313/
+
+Sander van Vugt
+Red Hat Certified System Administrator (RHCSA) RHEL 9
+https://learning.oreilly.com/course/red-hat-certified/9780137931521/
+Red Hat Certified Engineer (RHCE) EX294, 2nd Edition
+https://learning.oreilly.com/course/red-hat-certified/9780138271657/
+
+https://learning.oreilly.com/videos/red-hat-certified/9780137931521/9780137931521-RHL9_02_05_01/
+
+https://training.linuxfoundation.org/full-catalog/
+-->
+
+
+## Priority News
+
+## Python and Django News
+
+* [Python Insider](https://blog.python.org/)
+  
+* [Django News](https://django-news.com/)
+* [Django Blog](https://www.djangoproject.com/weblog)
+* [Django Announcements](https://groups.google.com/forum/#!forum/django-announce)
+
+<!--
+https://web.archive.org/web/20210806030624/https://news.python.sc/?p=0
+-->
+
+## Python and Django New Releases, Release Notes, and DEPs
+
+Python Development
+* [CPython GitHub](https://github.com/python/cpython)
+* [PEPs](https://peps.python.org/) and [PEPs GitHub](https://github.com/python/peps)
+* [Issues GitHub](https://github.com/python/cpython/issues)
+
+Django Development
+* [Django GitHub](https://github.com/django/django)
+* [DEPs GitHub](https://github.com/django/deps/)
+* [Issue Tracker](https://code.djangoproject.com/)
+
+Python Security News
+* [PyPI Blog](https://blog.pypi.org/)
+* [Seth Larson](https://sethmlarson.dev/)
+
+
+<!--
+https://code.djangoproject.com/query?status=!closed&easy=1
+
+Workgroups
+https://github.com/capi-workgroup | capi-workgroup
+
+AI Policy
+https://github.com/django/deps/pull/128
+
+
+https://coredispatch.xyz/
+https://coredispatch.xyz/editions/2
+
+Django Fellow Reports
+https://forum.djangoproject.com/c/internals/5
+https://noumenal.es/stack-report/towards-async-transactions-in-django/
+
+
+* [What's New Changelog](https://docs.python.org/dev/whatsnew/changelog.html#changelog)
+
+https://docs.python.org/3/whatsnew/index.html
+https://docs.python.org/3.16/whatsnew/3.16.html
+
+https://docs.djangoproject.com/en/6.1/releases/
+https://docs.djangoproject.com/en/6.1/releases/6.1/
+https://docs.djangoproject.com/en/dev/internals/deprecation/#deprecation-removed-in-6-1
+https://docs.djangoproject.com/en/dev/internals/deprecation/#django-deprecation-timeline
+
+https://docs.djangoproject.com/en/dev/internals/
+https://docs.djangoproject.com/en/dev/internals/contributing/
+
+https://forum.djangoproject.com/
+
+https://www.djangoproject.com/foundation/teams/
+-->
+
+<!--
+## Python Roadmap
+
+### Python Discussion
+
+https://discuss.python.org/
+https://discuss.python.org/latest | (7) Latest topics - Discussions on Python.org
+https://discuss.python.org/c/core-dev/23 | Latest Core Development topics - Discussions on Python.org
+
+### Python Core
+
+Python Language Summit and Python Core Dev Sprint
+
+### Language Summit
+
+https://discuss.python.org/t/announcing-the-python-language-summit-2022-blog-posts/15682 | Announcing the Python Language Summit 2022 blog posts - Core Development - Discussions on Python.org
+-->
+
+## Django Official Roadmap and Versions
+
+Supported Versions
+* [Supported Versions](https://www.djangoproject.com/download/#supported-versions)
+
+<!--
+## Django Roadmap
+
+https://code.djangoproject.com/wiki/Version5.1Roadmap | Version5.1Roadmap – Django
+
+https://django-release-cycle.glitch.me/
+https://jefftriplett.com/django-release-cycle/
+https://twitter.com/webology/status/1235628234148110336
+
+## Django Roadmap
+
+https://www.paulox.net/2024/01/19/my-django-roadmap-ideas/ | Paolo Melchiorre - My Django roadmap ideas 💡
+https://www.better-simple.com/django/2024/01/25/informal-django-roadmap/ | Informal Django Roadmap Ideas for 2024 · Better Simple
+-->
+
+## Python Feature Roundups
+
+<!--
+## Python 3.13
+
+https://docs.python.org/3.13/whatsnew/3.13.html | What’s New In Python 3.13 — Python 3.13.0b1 documentation
+
+https://realpython.com/python38-new-features/
+https://realpython.com/python37-new-features/ | Cool New Features in Python 3.7 – Real Python
+https://realpython.com/python-news-july-2021/ | Python News: What's New From July 2021? – Real Python
+https://realpython.com/python-news-march-2021/ | Python News: What's New From March 2021? – Real Python
+https://learndjango.com/tutorials/whats-new-django-31 | What's New in Django 3.1? | LearnDjango.com
+
+https://savannah.dev/posts/the-coolest-feature-in-314/
+-->
+
+## Django Feature Roundups
+
+<!--
+## Django New Release
+
+Django 5.0
+https://twitter.com/AdamChainz/status/1728016504656970004 | Adam Johnson on X: "In #Django 5.1, test client methods will have a new query_params parameter to simplify adding URL query parameters. Thanks to Tom Carrick for the PR, @carlton, David Sanders and @felixxm for reviewing, and everyone who participated in the forum discussion. https://t.co/xM4btkp54d" / X
+
+DRF, Wagtail
+
+Encode
+http://www.encode.io/reports/november-2017 | http://www.encode.io/reports/november-2017
+https://twitter.com/_tomchristie/status/1256210735056785409
+-->
+
+<!--
+## Python Releases
+
+New Releases and Pre-Releases
+* [Python Downloads](https://www.python.org/downloads)
+* [Python Pre-Releases](https://www.python.org/download/pre-releases/)
+
+Release Schedules
+* [PEP 537- Python 3.7 Release Schedule](https://www.python.org/dev/peps/pep-0537)
+
+<!--
+https://www.python.org/dev/peps/pep-0596/ | PEP 596 -- Python 3.9 Release Schedule | Python.org
+
+https://python-release-cycle.glitch.me/ | Python Release Cycle
+
+## Python Dev
+
+https://peps.python.org/pep-0101/ | PEP 101 – Doing Python Releases 101 | peps.python.org
+https://devguide.python.org/developer-workflow/development-cycle/index.html | Development cycle
+https://www.youtube.com/watch?v=PGZPSWZSkJI&t=2s | (17) Python 3.11 Release - YouTube
+-->
+
+## PEPs and PRs
+
+<!--
+https://peps.python.org/pep-0684/ | PEP 684 – A Per-Interpreter GIL | peps.python.org
+https://discuss.python.org/t/pep-778-supporting-symlinks-in-wheels/53824/8 | PEP 778: Supporting Symlinks in Wheels - Packaging / Standards - Discussions on Python.org
+https://github.com/python/peps/pull/3786 | PEP 778: Add initial text and reserve 777 by ethanhs · Pull Request #3786 · python/peps
+
+https://github.com/vinayak-mehta/python-peps-graph
+
+http://python-peps-graph.glitch.me/ | Python PEPs Graph
+-->
+
+## DEPs and PRs
+
+<!--
+https://github.com/django/deps/pulls?q=is%3Apr+is%3Aclosed | Pull requests · django/deps
+
+https://www.djangoproject.com/weblog/2024/may/29/django-enhancement-proposal-14-background-workers/ | Django Enhancement Proposal 14: Background Workers | Weblog | Django
+https://github.com/RealOrangeOne/django-tasks | RealOrangeOne/django-tasks: A reference implementation and backport of background workers and tasks in Django
+https://github.com/wagtail/rfcs/pull/72 | RFC 72: Background workers by RealOrangeOne · Pull Request #72 · wagtail/rfcs
+
+https://forum.djangoproject.com/t/steering-council-vote-on-background-tasks-dep-14/31131 | Steering Council vote on Background Tasks DEP 14 - Django Internals - Django Forum
+https://github.com/django/deps/pull/86/files | Background workers by RealOrangeOne · Pull Request #86 · django/deps
+https://github.com/RealOrangeOne | RealOrangeOne (Jake Howard)
+https://mail.google.com/mail/u/0/#inbox/FMfcgzQVwnZmjDbqkLBjVTXCTfjQdzdH | Django News - DEP 14 (Background Workers) Approved! - kthrnmichel@gmail.com - Gmail
+-->
+
+
+## Valkey
+
+<!--
+https://valkey.io/
+https://valkey.io/blog/
+https://valkey.io/download/releases/
+https://github.com/valkey-io/valkey/releases
+
+Valkey News
+https://valkey-demo.oursqlcommunity.org/
+-->
+
+## More Releases
+
+<!--
+https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux-10
+https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html
+
+RedHat and Ansible
+https://x.com/RedHat
+https://forum.ansible.com/t/the-bullhorn-225/45736
+
+https://git-scm.com/ | Git
+https://github.blog/
+-->
+
+## Databases and Caching
+
+<!--
+DB-Engines Ranking
+https://db-engines.com/en/ranking
+
+https://en.wikipedia.org/wiki/In-memory_database
+
+Databases
+https://db-engines.com/en/system/PostgreSQL
+https://db-engines.com/en/system/SQLite
+https://db-engines.com/en/system/Oracle
+https://db-engines.com/en/system/MySQL
+https://db-engines.com/en/system/MariaDB
+
+https://db-engines.com/en/system/Valkey
+https://db-engines.com/en/system/Redis
+
+https://db-engines.com/en/system/GemFire
+https://db-engines.com/en/system/MongoDB
+https://db-engines.com/en/system/Neo4j
+https://db-engines.com/en/system/TigerGraph
+
+https://db-engines.com/en/system/Splunk
+https://db-engines.com/en/system/Prometheus
+https://db-engines.com/en/system/CockroachDB
+-->
+
+
+## Python and Django Learning
+
+<!--
+https://realpython.com/ref/glossary/
+https://realpython.com/ref/glossary/encapsulation/
+https://realpython.com/ref/glossary/polymorphism/
+
+https://www.youtube.com/djangoconus
+https://www.youtube.com/@DjangoConUS/videos
+https://djangotv.com/videos/
+https://djangotv.com/videos/djangocon-us/2027/
+https://djangotv.com/videos/djangocon-us/2026/whats-new-in-postgres-18-19-with-elizabeth-christensen/
+https://djangotv.com/videos/djangocon-us/2026/the-django-uuid-story-with-paolo-melchiorre/
+-->
+
+<!--
+https://www.youtube.com/@PythonMorsels/videos
+
+https://realpython.com/
+https://www.youtube.com/@realpython
+
+https://realpython.com/python-news-june-2026/
+https://realpython.com/python-news-november-2025/
+
+
+https://testdriven.io/blog/
+https://testautomationu.applitools.com/
+https://testing.googleblog.com/2007/01/introducing-testing-on-toilet.html
+https://testing.googleblog.com/2014/07/testing-on-toilet-dont-put-logic-in.html
+-->
+
+<!--
+https://simonwillison.net/
+https://github.com/simonw?tab=repositories
+https://www.linkedin.com/in/moshezadka/
+
+https://x.com/PajosTM/status/2041961412050780639
+
+https://gvanrossum.github.io/interviews/index.html
+https://archive.computerhistory.org/resources/access/text/2018/07/102738761-05-01-acc.pdf
+https://www.computerhistory.org/collections/catalog/102738720/
+
+https://pyfound.blogspot.com/2026/05/strategic-planning-at-psf.html
+https://pyfound.blogspot.com/2025/10/connecting-the-dots.html
+https://github.blog/developer-skills/programming-languages-and-frameworks/why-developers-still-flock-to-python-guido-van-rossum-on-readability-ai-and-the-future-of-programming/
+https://mikefisher.substack.com/p/you-cant-fake-belonging
+https://fosstodon.org/@frank@frankwiles.social/116621522089962788
+
+https://2i2c.org/blog/czi-retrospective/
+https://newsroom.arm.com/blog/how-the-python-software-foundation-future-proofed-its-infrastructure-with-arm
+https://www.djangoproject.com/weblog/2026/apr/16/new-technical-governance-request-for-community-fee/
+https://anweshadas.in/cra-stewarship-in-ansible-project/
+
+https://blog.python.org/2026/03/cpython-codebase-growth/
+https://gvanrossum.github.io/interviews/ThomasWouters.html
+https://gvanrossum.github.io/interviews/index.html
+
+https://hugovk.dev/blog/2026/faster-pillow
+
+
+
+https://adamj.eu/tech/2025/12/03/django-whats-new-6.0/
+https://adamj.eu/tech/2026/04/03/python-introducing-profiling-explorer/
+https://adamj.eu/tech/2026/01/14/python-introducing-tprof/
+https://adamj.eu/tech/2025/09/22/introducing-django-watchfiles/
+https://adamj.eu/tech/2025/11/11/boost-your-github-dx-out-now/
+https://adamchainz.gumroad.com/l/byghdx
+
+https://bernat.tech/
+https://bernat.tech/posts/pytexas-2026-recap/
+https://bernat.tech/posts/securing-python-supply-chain/
+
+https://veldakiara.com/
+https://prelude.tech/
+https://kjaymiller.com/blog/using-ai-to-consider-the-options.html
+
+https://osf.io/preprints/psyarxiv/xrm5w_v2
+
+https://jvns.ca/blog/2026/07/21/more-nice-django-things/
+https://jvns.ca/blog/2026/01/27/some-notes-on-starting-to-use-django/
+
+https://www.djangoproject.com/weblog/2025/nov/19/twenty-years-of-django-releases/
+https://blog.jetbrains.com/pycharm/2025/10/the-state-of-django-2025/
+https://lp.jetbrains.com/django-developer-survey-2025/
+https://www.reddit.com/r/django/comments/1ohlesf/the_state_of_django_2025_is_here_4600_developers/
+
+https://www.djangoproject.com/weblog/2026/feb/04/recent-trends-security-team/
+https://www.djangoproject.com/weblog/2026/jun/25/how-the-django-software-foundation-became-a-cna/
+
+https://buttondown.com/django-on-the-med/archive/django-on-the-med-is-back/
+https://forum.djangoproject.com/t/informal-roadmap-retrospective-workshops-for-django/26835
+https://www.paulox.net/2024/01/19/my-django-roadmap-ideas/
+https://dev.to/adamghill/django-roadmap-2024-2ocn
+
+https://noumenal.es/posts/running-django-main/O2x/
+https://buttondown.com/carlton/archive/an-annual-release-cycle-for-django/
+https://forum.djangoproject.com/t/official-django-skills-for-llms/45563
+https://djangotv.com/videos/djangocon-europe/2025/djangocon-europe-2025-how-we-make-decisions-in-django/
+https://softwarecrafts.co.uk/100-words/day-297
+
+https://docs.djangoproject.com/en/dev/internals/contributing/
+https://www.djangoproject.com/weblog/2025/aug/09/django-accessibility-contributing-guide/
+https://x.com/djangoproject/status/1969360719000060143
+https://www.better-simple.com/django/2025/11/03/updated-debug-tutorial/
+https://lincolnloop.com/blog/how-a-single-test-revealed-a-bug-in-django-60/
+
+https://github.com/HackSoftware/Django-Styleguide
+https://www.django-antipatterns.com/
+https://www.django-rapid-architecture.org/
+https://corgea.com/learn/django-security-best-practices-a-comprehensive-guid-for-software-engineers
+https://wsvincent.com/deploying-web-apps-in-2026/
+
+https://github.com/jefftriplett/django-startproject
+https://github.com/wsvincent/django-hello-world
+
+https://www.youtube.com/watch?v=j0cLwyChYOQ
+https://www.youtube.com/watch?v=yyX0QoUzoE4
+
+https://www.better-simple.com/lunch-talks/2026/05/28/async-django/
+https://engineering.kraken.tech/news/2026/01/12/using-django-async.html
+
+https://x.com/djangoproject/status/1969360719000060143
+https://theorangeone.net/posts/django-dot-tasks-exists/
+https://www.better-simple.com/django/2026/05/06/using-django-tasks-in-production
+https://roam.be/notes/2025/a-first-look-at-djangos-new-background-tasks
+
+https://www.farhana.li/blog/my-gsoc25-journey-django
+https://forum.djangoproject.com/t/gsoc-2026-implementing-a-formal-experimental-api-framework-for-django-core/45158
+
+https://adamj.eu/tech/2026/01/29/django-profile-memray
+https://adamj.eu/tech/2026/07/22/introducing-django-crawl/
+https://adamj.eu/tech/2026/04/20/django-python-3.14-incremental-gc/
+
+https://www.djangoproject.com/weblog/2025/nov/02/five-ways-to-discover-django-packages/
+https://wagtail.org/blog/the-1000-most-popular-django-packages/
+https://learndjango.com/tutorials/20-django-packages-i-use-every-project
+https://alldjango.com/articles/essential-django-packages
+https://medium.com/@marcnealer/10-libraries-for-django-projects-04d6ea4c0370
+
+https://django-ninja.dev/
+https://github.com/vitalik/django-ninja
+https://github.com/dj-bolt/django-bolt
+https://www.youtube.com/watch?v=Pukr-fT4MFY
+https://github.com/dj-bolt/django-bolt/discussions/197
+https://www.caktusgroup.com/blog/2026/04/27/django-bolt-easy-pydanticai-streaming
+https://www.youtube.com/watch?v=hp4V6dy5rLg&t=7s
+https://dzone.com/articles/fastapi-django-hybrid-stack
+https://www.david-dahan.com/blog/10-reasons-i-stick-to-django?utm_source=django-news-newsletter&utm_medium=email&utm_campaign=django-504-bugfix-release
+https://django-q2.readthedocs.io/en/master/
+http://linkedin.com/posts/william-s-vincent_should-django-q2-to-be-added-to-django-core-ugcPost-7381570427892056064-Tn0U/
+
+https://dev.to/mongodb/build-a-task-manager-with-django-mongodb-backend-5hd3
+-->
+
+<!--
+Rust
+https://rustconf2026.sched.com/list/simple
+https://doc.rust-lang.org/book/
+https://doc.rust-lang.org/nomicon/intro.html
+https://blog.rust-lang.org/2025/11/17/launching-the-2025-state-of-rust-survey/
+https://github.com/yugr/rust-slides/
+https://thenewstack.io/rust-goes-mainstream-in-the-linux-kernel/
+https://lore.kernel.org/git/20250904-b4-pks-rust-breaking-change-v1-0-3af1d25e0be9@pks.im/
+Rust re-writes
+https://github.com/malisper/pgrust
+https://github.com/calfonso/rusternetes
+https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html
+-->
+
+## More Learning
+
+<!--
+https://x.com/vivekgalatage
+
+https://sre.google/
+https://sre.google/sre-book/table-of-contents/
+
+Engineering blogs
+https://lnkd.in/p/gVaqTUdG
+https://netflixtechblog.com/
+Netflix Tech Blog: https://lnkd.in/evhNPkE6
+Google’s SRE books: https://sre.google/books/
+Cloudflare’s blog: https://lnkd.in/eZ9KQvMN
+Stripe Engineering: https://lnkd.in/emjGn4bs
+Shopify Engineering: https://lnkd.in/eJ-dXbuS
+Uber Engineering: https://lnkd.in/euPhzWQr
+Honeycomb blog: https://www.honeycomb.io/
+Cloudflare’s status history: https://lnkd.in/ehV-sZtu
+Dan Luu’s curated postmortem list: https://lnkd.in/emYDhdgc
+-->
+
+
+
+
+## PSF Community
+
+* [PSF Newsletters](https://us19.campaign-archive.com/home/?u=5697f493c3a48994f504d4deb&id=167eaa449b)
+
+<!--
+PSF Minutes
+https://www.python.org/psf/records/board/minutes/ | PSF Meeting Minutes | Python.org
+
+https://www.python.org/community/lists/ | Mailing Lists | Python.org
+https://mail.python.org/mailman/listinfo | mail.python.org Mailing Lists
+https://mail.python.org/archives/ | Mailman 3 Available lists - python.org
+
+PSF Community links
+https://pyfound.blogspot.com/2022/11/where-is-psf.html | Python Software Foundation News: Where is the PSF?
+
+https://www.python.org/psf/annual-report/2022/ | 2022 PSF Annual Report | Python Software Foundation
+
+https://mailchi.mp/python/psf-nov-15542733 | Python Software Foundation - December 2022 Newsletter
+-->
+
+## Python and Django Community
+
+<!--
+https://blog.jetbrains.com/pycharm/2025/08/the-state-of-python-2025/
+https://engineering.fb.com/2025/12/22/developer-tools/python-typing-survey-2025-code-quality-flexibility-typing-adoption/
+
+## Developer Survey
+
+https://survey.alchemer.com/s3/7554174/python-developers-survey-2023 | Python Developers Survey 2023
+
+Django Survey
+https://www.djangoproject.com/weblog/2023/sep/05/2023-django-developers-survey/
+https://lp.jetbrains.com/django-developer-survey-2023/ | Django Developers Survey 2023 Results
+
+## Django Official
+
+https://www.djangoproject.com/community/ | Django Community | Django
+https://twitter.com/djangoproject/
+-->
+
+
+
+
+## Learning
+
+<!--
+Big Book of Computing Pedagody 
+https://x.com/sheena_oconnell/status/2084942620175093836
+https://guildofeducators.org/join_us
+https://downloads.ctfassets.net/oshmmv7kdjgm/5I0kitx6JdV2mhA00baN5P/abf448f0660817021ffaaaa6ece509ae/Hello_World_The_Big_Book_of_Pedagogy.pdf
+
+https://winners.webbyawards.com/winners
+
+https://stackoverflow.blog/newsletter/ | The Overflow - Stack Overflow Blog
+
+https://frontendmasters.com/
+
+https://www.pluralsight.com/guides/
+https://app.pluralsight.com/library/free | Pluralsight
+
+https://www.udacity.com/ | Learn the Latest Tech Skills; Advance Your Career | Udacity
+
+https://www.geeksforgeeks.org/
+-->
+
+## News
+
+<!--
+National Center for Women & Information Technology
+https://ncwit.org/
+
+ACM Price
+https://awards.acm.org/acm-prize
+Turing Award Winners
+https://amturing.acm.org/byyear.cfm
+Distinguished Paper Award
+ICSE, FSE, ASE, ISSTA, MODELS, MSR, ICPC, ESEM, FORGE, Internetware, Aiware
+https://www2.sigsoft.org/awards/distinguishedpaper/
+
+NAE Members
+https://www.nae.edu/20412/MemberDirectory
+
+https://www.nae.edu/
+https://lwn.net/
+
+Communications at ACM
+https://cacm.acm.org/
+https://cacm.acm.org/news/cacm-is-now-open-access-2/
+ACM Books
+https://dl.acm.org/acmbooks/archive?pageSize=20&startPage=1
+
+## Trends
+
+https://www.gartner.com
+https://www.thoughtworks.com/en-us/radar
 -->
 
 ## News Sites
@@ -101,22 +687,6 @@ https://stackshare.io/posts/top-developer-tools-2020#new | 🏆 The Top 100 Deve
 https://bloggingfordevs.com/trends/ | Today's Best Developer Blogs on Any Tech Stack
 -->
 
-## Travel
-
-* [Wichita Community Foundation](https://twitter.com/WichitaCF)
-* [Wichita By E.B.](https://www.wichitabyeb.com/)
-* [One Delightful Life](https://onedelightfullife.com/)
-
-<!--
-https://www.amazontours.com/na/onsite
-
-https://twitter.com/wichitalifeict/status/1465314972527996941 | https://twitter.com/wichitalifeict/status/1465314972527996941
-
-https://www.wichitabyeb.com/2021/12/100-best-things-wichita.html | The 100 Best Things to Do in Wichita | Wichita By E.B.
-
-https://www.facebook.com/KansasTravel/posts/4215208858502223 | Kansas Travel at KansasTravel.org - Posts | Facebook
--->
-
 ## General Networking and Events
 
 <!--
@@ -147,170 +717,6 @@ https://lawrence.bibliocommons.com/v2/events
 https://kslawrenceweb.myvscloud.com/webtrac/web/search.html?Action=Start&SubAction=&type=TRIPS&arwebsearch_buttonsearch=yes
 -->
 
-### College
-
-Alumni
-* [Pitt State Alumni](https://www.pittstate.edu/alumni/events/index.html)
-* [Lancaster University Alumni London](https://www.facebook.com/groups/LancasterUniversityAlumniLondon/)
-
-## Priority News
-
-
-<!--
-https://www.oreilly.com/
-
-https://valkey.io/
-https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux-10
-https://docs.ansible.com/projects/ansible/latest/reference_appendices/release_and_maintenance.html
-
-https://realpython.com/ref/glossary/
-https://realpython.com/ref/glossary/encapsulation/
-https://realpython.com/ref/glossary/polymorphism/
-
-https://peps.python.org/
-https://github.com/python/peps
-https://github.com/django/deps/tree/main
-
-https://docs.python.org/3/whatsnew/index.html
-https://docs.djangoproject.com/en/6.1/releases/
-https://docs.djangoproject.com/en/6.1/releases/6.1/
-https://docs.djangoproject.com/en/dev/internals/deprecation/#deprecation-removed-in-6-1
-https://docs.djangoproject.com/en/dev/internals/deprecation/#django-deprecation-timeline
-
-https://code.djangoproject.com/
-https://code.djangoproject.com/query?status=!closed&easy=1
-
-https://docs.djangoproject.com/en/dev/internals/
-https://docs.djangoproject.com/en/dev/internals/contributing/
-https://docs.djangoproject.com/en/dev/internals/contributing/triaging-tickets/
-
-AI Policy
-https://github.com/django/deps/pull/128
-
-https://noumenal.es/stack-report/towards-async-transactions-in-django/
-
-https://www.youtube.com/djangoconus
-https://www.youtube.com/@DjangoConUS/videos
-https://djangotv.com/videos/
-https://djangotv.com/videos/djangocon-us/2027/
-https://djangotv.com/videos/djangocon-us/2026/whats-new-in-postgres-18-19-with-elizabeth-christensen/
-https://djangotv.com/videos/djangocon-us/2026/the-django-uuid-story-with-paolo-melchiorre/
-
-https://x.com/vivekgalatage
-
-https://en.wikipedia.org/wiki/Post-quantum_cryptography
-
-Engineering blogs
-https://lnkd.in/p/gVaqTUdG
-https://netflixtechblog.com/
-Netflix Tech Blog: https://lnkd.in/evhNPkE6
-Google’s SRE books: https://sre.google/books/
-Cloudflare’s blog: https://lnkd.in/eZ9KQvMN
-Stripe Engineering: https://lnkd.in/emjGn4bs
-Shopify Engineering: https://lnkd.in/eJ-dXbuS
-Uber Engineering: https://lnkd.in/euPhzWQr
-Honeycomb blog: https://www.honeycomb.io/
-Cloudflare’s status history: https://lnkd.in/ehV-sZtu
-Dan Luu’s curated postmortem list: https://lnkd.in/emYDhdgc
-
-Databases
-https://db-engines.com/en/ranking
-https://db-engines.com/en/system/PostgreSQL
-https://db-engines.com/en/system/MongoDB
-https://db-engines.com/en/system/Redis
-https://db-engines.com/en/system/SQLite
-https://db-engines.com/en/system/Splunk
-https://db-engines.com/en/system/Neo4j
-https://db-engines.com/en/system/Prometheus
-https://db-engines.com/en/system/CockroachDB
-https://db-engines.com/en/system/Valkey
-https://db-engines.com/en/system/GemFire
-https://db-engines.com/en/system/TigerGraph
-https://db-engines.com/en/system/Oracle
-
-https://sre.google/
-https://sre.google/sre-book/table-of-contents/
--->
-
-
-<!--
-https://coredispatch.xyz/
-https://coredispatch.xyz/editions/2
-
-https://docs.python.org/3/whatsnew/index.html
-https://docs.python.org/3.16/whatsnew/3.16.html
-
-
-https://django-news.com/
-
-Django Fellow Reports
-https://forum.djangoproject.com/c/internals/5
-
-https://forum.djangoproject.com/
-https://www.djangoproject.com/weblog/2026/aug/05/django-61-released/
-https://www.djangoproject.com/weblog/2026/aug/04/security-releases/
-
-
-https://www.youtube.com/@PythonMorsels/videos
-
-https://realpython.com/
-https://www.youtube.com/@realpython
-
-https://realpython.com/python-news-june-2026/
-https://realpython.com/python-news-november-2025/
-
-
-https://testdriven.io/blog/
-https://testautomationu.applitools.com/
-https://testing.googleblog.com/2007/01/introducing-testing-on-toilet.html
-https://testing.googleblog.com/2014/07/testing-on-toilet-dont-put-logic-in.html
-
-
-Valkey News
-https://valkey-demo.oursqlcommunity.org/
-
-https://training.linuxfoundation.org/full-catalog/
-
-https://www.techtalksweekly.io/p/100-most-watched-software-engineering-talks-of-2025
-https://www.techtalksweekly.io/p/50-most-watched-software-engineering
-
-RedHat and Ansible
-https://x.com/RedHat
-https://forum.ansible.com/t/the-bullhorn-225/45736
-
-
-Big Book of Computing Pedagody 
-https://x.com/sheena_oconnell/status/2084942620175093836
-https://guildofeducators.org/join_us
-https://downloads.ctfassets.net/oshmmv7kdjgm/5I0kitx6JdV2mhA00baN5P/abf448f0660817021ffaaaa6ece509ae/Hello_World_The_Big_Book_of_Pedagogy.pdf
-
-
-## Databases and Caching
-
-DB-Engines Ranking
-https://db-engines.com/en/ranking
-
-https://en.wikipedia.org/wiki/In-memory_database
-
-https://antirez.com/news/168
--->
-
-## Priority Learning
-
-<!--
-https://valkey.io/
-
-https://learning.oreilly.com/course/linux-fundamentals-2nd/9780137929313/
-
-Sander van Vugt
-Red Hat Certified System Administrator (RHCSA) RHEL 9
-https://learning.oreilly.com/course/red-hat-certified/9780137931521/
-Red Hat Certified Engineer (RHCE) EX294, 2nd Edition
-https://learning.oreilly.com/course/red-hat-certified/9780138271657/
-
-https://learning.oreilly.com/videos/red-hat-certified/9780137931521/9780137931521-RHL9_02_05_01/
--->
-
 ## Python and Django Networking and Events
 
 ### Slack, Discord, Social Media
@@ -331,7 +737,7 @@ DjangoCon US
 https://discord.com/login?redirect_to=%2Fchannels%2F885220467303133245%2F900113465820188672 | Discord
 -->
 
-## Python Events and Videos
+### Python Events and Videos
 
 <!--
 https://www.python.org/events/
@@ -349,7 +755,7 @@ https://djangotv.com/
 https://techyaks.com/python-all-tytop.html | TechYaks - The Best Python Tech Talks Ever, Ranked By Techyaks Score.
 -->
 
-## Python and Django Events
+### Python and Django Events
 
 <!--
 Python Devroom @ FOSDEM 2026
@@ -514,7 +920,7 @@ PyCon Austria 2027
 -->
 
 <!--
-## Events
+### Events
 
 https://www.youtube.com/@PyConUS/videos | (183) PyCon US - YouTube
 https://us.pycon.org/2023/
@@ -537,13 +943,13 @@ https://www.youtube.com/c/PyCascades/playlists
 -->
 
 <!--
-## Conferences
+### Conferences
 
 Dev conferences
 https://leaddev.com/
 https://www.modernfrontends.live/ | Modern FrontEnds Live! (Modern Web | Web Apps | Apps)
 
-## Women
+### Women
 
 https://thewomeninarchitecture.org/ | Women In Architecture
 
@@ -552,7 +958,7 @@ https://womenpm.org/conference-scholarships/ | Conference Scholarships - Women I
 https://www.womenwhocode.com/opportunities/ | Opportunities - Women Who Code | Women Who Code
 -->
 
-## Commit Your Code
+### Commit Your Code
 
 <!--
 Commit Your Code Replays
@@ -561,7 +967,8 @@ Aaron Francis Keynote
 https://www.youtube.com/watch?v=pLyWLx0LGPA&list=PL2IJSbMPQuiMYQi5gqOvbFwFiry2fFSkW&index=115
 -->
 
-## Linux and Red Hat
+
+### Linux and Red Hat
 <!--
 https://events.linuxfoundation.org/
 https://www.redhat.com/en/events
@@ -569,9 +976,7 @@ https://www.redhat.com/en/events
 https://reg.experiences.redhat.com/flow/redhat/4632402/rhexpressregistration/page/expressregistration?extIdCarryOver=true&sc_cid=RHCTN0250000463866
 -->
 
-
-
-## Distributed System and Database Events
+### Distributed System and Database Events
 
 <!--
 https://x.com/valkey_io
@@ -635,240 +1040,6 @@ https://github.com/tigergraph
 
 
 
-
-
-
-
-
-
-<!--
-https://cursor.com/blog/git-at-any-scale
-
-
-https://learning.oreilly.com/library/view/dead-simple-python/9781098156671/c09.xhtml
-https://learning.oreilly.com/library/view/effective-python-125/9780138172398/
-https://learning.oreilly.com/library/view/python-distilled/9780134173399/
-https://learning.oreilly.com/library/view/fluent-python-2nd/9781492056348/
-https://learning.oreilly.com/library/view/high-performance-python/9781098165956/
-https://learning.oreilly.com/library/view/mastering-python/9781800207721/
-https://ehmatthes.github.io/pcc_3e/cheat_sheets/
-https://www.amazon.com/Clean-Architecture-Python-maintainable-architectural/dp/183664289X/
-https://www.amazon.com/Architecture-Patterns-Python-Domain-Driven-Microservices/dp/1492052205/
-
-Software Architectures
-See list at bottom
-https://en.wikipedia.org/wiki/Portland_Pattern_Repository
-https://web.archive.org/web/20090210131143/http://hillside.net/patterns/books/Details/070.htm
-https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
-https://c2.com/ppr/
-https://c2.com/ppr/titles.html
-https://wiki.c2.com/
-https://wiki.c2.com/?StartingPoints
-https://wiki.c2.com/?PatternIndex
-https://web.archive.org/web/20060711221010/https://alistair.cockburn.us/index.php/Hexagonal_architecture
-https://wiki.c2.com/?HexagonalArchitecture
-https://wiki.c2.com/?PortsAndAdaptersArchitecture
-
-https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html
-https://www.enterpriseintegrationpatterns.com/patterns/messaging/Chapter1.html
-https://www.enterpriseintegrationpatterns.com/articles.html
-https://www.enterpriseintegrationpatterns.com/patterns/messaging/
-https://www.enterpriseintegrationpatterns.com/ramblings/eventdriven_coupling.html
-https://www.enterpriseintegrationpatterns.com/ramblings/72_eipvolumes.html
-https://www.enterpriseintegrationpatterns.com/ramblings/18_starbucks.html
-
-
-https://www.oreilly.com/videos/clean-code-fundamentals/9780134661742/
-https://exelearning.org/wiki/OttingersNaming/
-
-https://blog.jetbrains.com/pycharm/2025/08/the-state-of-python-2025/
-https://engineering.fb.com/2025/12/22/developer-tools/python-typing-survey-2025-code-quality-flexibility-typing-adoption/
-
-https://savannah.dev/posts/the-coolest-feature-in-314/
-
-
-
-
-https://www.djangoproject.com/foundation/teams/
-
-
-https://simonwillison.net/
-https://github.com/simonw?tab=repositories
-https://www.linkedin.com/in/moshezadka/
-
-https://x.com/PajosTM/status/2041961412050780639
-
-https://gvanrossum.github.io/interviews/index.html
-https://archive.computerhistory.org/resources/access/text/2018/07/102738761-05-01-acc.pdf
-https://www.computerhistory.org/collections/catalog/102738720/
-
-https://pyfound.blogspot.com/2026/05/strategic-planning-at-psf.html
-https://pyfound.blogspot.com/2025/10/connecting-the-dots.html
-https://github.blog/developer-skills/programming-languages-and-frameworks/why-developers-still-flock-to-python-guido-van-rossum-on-readability-ai-and-the-future-of-programming/
-https://mikefisher.substack.com/p/you-cant-fake-belonging
-https://fosstodon.org/@frank@frankwiles.social/116621522089962788
-
-https://2i2c.org/blog/czi-retrospective/
-https://newsroom.arm.com/blog/how-the-python-software-foundation-future-proofed-its-infrastructure-with-arm
-https://www.djangoproject.com/weblog/2026/apr/16/new-technical-governance-request-for-community-fee/
-https://anweshadas.in/cra-stewarship-in-ansible-project/
-
-https://blog.python.org/2026/03/cpython-codebase-growth/
-https://gvanrossum.github.io/interviews/ThomasWouters.html
-https://gvanrossum.github.io/interviews/index.html
-
-https://hugovk.dev/blog/2026/faster-pillow
-
-
-
-
-https://veldakiara.com/
-https://prelude.tech/
-https://kjaymiller.com/blog/using-ai-to-consider-the-options.html
-
-https://osf.io/preprints/psyarxiv/xrm5w_v2
-
-https://jvns.ca/blog/2026/07/21/more-nice-django-things/
-https://jvns.ca/blog/2026/01/27/some-notes-on-starting-to-use-django/
-
-https://www.djangoproject.com/weblog/2025/nov/19/twenty-years-of-django-releases/
-https://blog.jetbrains.com/pycharm/2025/10/the-state-of-django-2025/
-https://lp.jetbrains.com/django-developer-survey-2025/
-https://www.reddit.com/r/django/comments/1ohlesf/the_state_of_django_2025_is_here_4600_developers/
-
-https://www.djangoproject.com/weblog/2026/feb/04/recent-trends-security-team/
-https://www.djangoproject.com/weblog/2026/jun/25/how-the-django-software-foundation-became-a-cna/
-
-https://buttondown.com/django-on-the-med/archive/django-on-the-med-is-back/
-https://forum.djangoproject.com/t/informal-roadmap-retrospective-workshops-for-django/26835
-https://www.paulox.net/2024/01/19/my-django-roadmap-ideas/
-https://dev.to/adamghill/django-roadmap-2024-2ocn
-
-https://noumenal.es/posts/running-django-main/O2x/
-https://buttondown.com/carlton/archive/an-annual-release-cycle-for-django/
-https://forum.djangoproject.com/t/official-django-skills-for-llms/45563
-https://djangotv.com/videos/djangocon-europe/2025/djangocon-europe-2025-how-we-make-decisions-in-django/
-https://softwarecrafts.co.uk/100-words/day-297
-
-https://docs.djangoproject.com/en/dev/internals/contributing/
-https://www.djangoproject.com/weblog/2025/aug/09/django-accessibility-contributing-guide/
-https://x.com/djangoproject/status/1969360719000060143
-https://www.better-simple.com/django/2025/11/03/updated-debug-tutorial/
-https://lincolnloop.com/blog/how-a-single-test-revealed-a-bug-in-django-60/
-
-https://github.com/HackSoftware/Django-Styleguide
-https://www.django-antipatterns.com/
-https://www.django-rapid-architecture.org/
-https://corgea.com/learn/django-security-best-practices-a-comprehensive-guid-for-software-engineers
-https://wsvincent.com/deploying-web-apps-in-2026/
-
-https://github.com/jefftriplett/django-startproject
-https://github.com/wsvincent/django-hello-world
-
-https://www.youtube.com/watch?v=j0cLwyChYOQ
-https://www.youtube.com/watch?v=yyX0QoUzoE4
-
-https://www.better-simple.com/lunch-talks/2026/05/28/async-django/
-https://engineering.kraken.tech/news/2026/01/12/using-django-async.html
-
-https://x.com/djangoproject/status/1969360719000060143
-https://theorangeone.net/posts/django-dot-tasks-exists/
-https://www.better-simple.com/django/2026/05/06/using-django-tasks-in-production
-https://roam.be/notes/2025/a-first-look-at-djangos-new-background-tasks
-
-https://www.farhana.li/blog/my-gsoc25-journey-django
-https://forum.djangoproject.com/t/gsoc-2026-implementing-a-formal-experimental-api-framework-for-django-core/45158
-
-https://adamj.eu/tech/2026/01/29/django-profile-memray
-https://adamj.eu/tech/2026/07/22/introducing-django-crawl/
-https://adamj.eu/tech/2026/04/20/django-python-3.14-incremental-gc/
-
-https://www.djangoproject.com/weblog/2025/nov/02/five-ways-to-discover-django-packages/
-https://wagtail.org/blog/the-1000-most-popular-django-packages/
-https://learndjango.com/tutorials/20-django-packages-i-use-every-project
-https://alldjango.com/articles/essential-django-packages
-https://medium.com/@marcnealer/10-libraries-for-django-projects-04d6ea4c0370
-
-https://django-ninja.dev/
-https://github.com/vitalik/django-ninja
-https://github.com/dj-bolt/django-bolt
-https://www.youtube.com/watch?v=Pukr-fT4MFY
-https://github.com/dj-bolt/django-bolt/discussions/197
-https://www.caktusgroup.com/blog/2026/04/27/django-bolt-easy-pydanticai-streaming
-https://www.youtube.com/watch?v=hp4V6dy5rLg&t=7s
-https://dzone.com/articles/fastapi-django-hybrid-stack
-https://www.david-dahan.com/blog/10-reasons-i-stick-to-django?utm_source=django-news-newsletter&utm_medium=email&utm_campaign=django-504-bugfix-release
-https://django-q2.readthedocs.io/en/master/
-http://linkedin.com/posts/william-s-vincent_should-django-q2-to-be-added-to-django-core-ugcPost-7381570427892056064-Tn0U/
-
-https://dev.to/mongodb/build-a-task-manager-with-django-mongodb-backend-5hd3
-
-
-Rust
-https://rustconf2026.sched.com/list/simple
-https://doc.rust-lang.org/book/
-https://doc.rust-lang.org/nomicon/intro.html
-https://blog.rust-lang.org/2025/11/17/launching-the-2025-state-of-rust-survey/
-https://github.com/yugr/rust-slides/
-https://thenewstack.io/rust-goes-mainstream-in-the-linux-kernel/
-https://lore.kernel.org/git/20250904-b4-pks-rust-breaking-change-v1-0-3af1d25e0be9@pks.im/
-Rust re-writes
-https://github.com/malisper/pgrust
-https://github.com/calfonso/rusternetes
-https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html
-
-
-
-## Learning
-
-https://winners.webbyawards.com/winners
-
-https://stackoverflow.blog/newsletter/ | The Overflow - Stack Overflow Blog
-
-https://frontendmasters.com/
-
-https://www.pluralsight.com/guides/
-https://app.pluralsight.com/library/free | Pluralsight
-
-https://www.udacity.com/ | Learn the Latest Tech Skills; Advance Your Career | Udacity
-
-https://www.geeksforgeeks.org/
-
-
-## News
-
-National Center for Women & Information Technology
-https://ncwit.org/
-
-ACM Price
-https://awards.acm.org/acm-prize
-Turing Award Winners
-https://amturing.acm.org/byyear.cfm
-Distinguished Paper Award
-ICSE, FSE, ASE, ISSTA, MODELS, MSR, ICPC, ESEM, FORGE, Internetware, Aiware
-https://www2.sigsoft.org/awards/distinguishedpaper/
-
-NAE Members
-https://www.nae.edu/20412/MemberDirectory
-
-https://www.nae.edu/
-https://lwn.net/
-
-Communications at ACM
-https://cacm.acm.org/
-https://cacm.acm.org/news/cacm-is-now-open-access-2/
-ACM Books
-https://dl.acm.org/acmbooks/archive?pageSize=20&startPage=1
-https://www.cve.org/
-
-## Trends
-
-https://owasp.org/www-project-top-ten/
-https://www.gartner.com
-https://www.thoughtworks.com/en-us/radar
--->
-
-
 <!--
 ## Public Speaker
 
@@ -908,7 +1079,6 @@ https://github.blog/2023-11-20-highlights-from-git-2-43/ | Highlights from Git 2
 
 https://github.com/DanielJSottile/programming-notes/blob/master/notes.md
 
-https://git-scm.com/ | Git
 https://git-scm.com/docs | Git - Reference
 
 Bitbucket
@@ -953,16 +1123,7 @@ https://opensource.com/article/20/1/bash-scripts-aliases | My favorite Bash hack
 https://tldp.org/LDP/abs/html/aliases.html | Aliases
 -->
 
-
-
-
-
 <!--
-https://www.jpmorganchase.com/about/technology/blog/2026-tech-trends
-https://www.jpmorganchase.com/about/technology/blog/fortifying-the-enterprise-10-actions-to-take-now-for-ai-ready-cyber-resilience
-https://en.wikipedia.org/wiki/Zero_trust_architecture
-https://www.businessinsider.com/jpmorgan-objectives-software-engineers-developers-boost-productivity-ai-2026-3
-
 ## API
 
 * [Microsoft API Design Best Practices](https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design) and [Microsoft REST API Guidelines](https://github.com/Microsoft/api-guidelines/blob/master/Guidelines.md)
@@ -971,9 +1132,59 @@ https://cloud.google.com/apis/design/ | API Design Guide  |  Cloud APIs  |  Goo
 https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/ | Best practices for REST API design - Stack Overflow Blog
 -->
 
+
+
+
+<!--
+https://www.techtalksweekly.io/p/100-most-watched-software-engineering-talks-of-2025
+https://www.techtalksweekly.io/p/50-most-watched-software-engineering
+
+https://cursor.com/blog/git-at-any-scale
+
+https://antirez.com/news/168
+-->
+
+
+<!--
+https://learning.oreilly.com/library/view/dead-simple-python/9781098156671/c09.xhtml
+https://learning.oreilly.com/library/view/effective-python-125/9780138172398/
+https://learning.oreilly.com/library/view/python-distilled/9780134173399/
+https://learning.oreilly.com/library/view/fluent-python-2nd/9781492056348/
+https://learning.oreilly.com/library/view/high-performance-python/9781098165956/
+https://learning.oreilly.com/library/view/mastering-python/9781800207721/
+https://ehmatthes.github.io/pcc_3e/cheat_sheets/
+https://www.amazon.com/Clean-Architecture-Python-maintainable-architectural/dp/183664289X/
+https://www.amazon.com/Architecture-Patterns-Python-Domain-Driven-Microservices/dp/1492052205/
+
+Software Architectures
+See list at bottom
+https://en.wikipedia.org/wiki/Portland_Pattern_Repository
+https://web.archive.org/web/20090210131143/http://hillside.net/patterns/books/Details/070.htm
+https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
+https://c2.com/ppr/
+https://c2.com/ppr/titles.html
+https://wiki.c2.com/
+https://wiki.c2.com/?StartingPoints
+https://wiki.c2.com/?PatternIndex
+https://web.archive.org/web/20060711221010/https://alistair.cockburn.us/index.php/Hexagonal_architecture
+https://wiki.c2.com/?HexagonalArchitecture
+https://wiki.c2.com/?PortsAndAdaptersArchitecture
+
+https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html
+https://www.enterpriseintegrationpatterns.com/patterns/messaging/Chapter1.html
+https://www.enterpriseintegrationpatterns.com/articles.html
+https://www.enterpriseintegrationpatterns.com/patterns/messaging/
+https://www.enterpriseintegrationpatterns.com/ramblings/eventdriven_coupling.html
+https://www.enterpriseintegrationpatterns.com/ramblings/72_eipvolumes.html
+https://www.enterpriseintegrationpatterns.com/ramblings/18_starbucks.html
+
+
+https://www.oreilly.com/videos/clean-code-fundamentals/9780134661742/
+https://exelearning.org/wiki/OttingersNaming/
+-->
+
 <!--
 https://fastht.ml/
-
 
 Projects that are written in C
 https://x.com/iyoushetwt/status/1993006022991266150
@@ -981,16 +1192,6 @@ https://x.com/iyoushetwt/status/1993006022991266150
 Frameworks
 https://indieweb.social/@adamghill/115238440259419406
 
-https://adamj.eu/tech/2025/12/03/django-whats-new-6.0/
-https://adamj.eu/tech/2026/04/03/python-introducing-profiling-explorer/
-https://adamj.eu/tech/2026/01/14/python-introducing-tprof/
-https://adamj.eu/tech/2025/09/22/introducing-django-watchfiles/
-https://adamj.eu/tech/2025/11/11/boost-your-github-dx-out-now/
-https://adamchainz.gumroad.com/l/byghdx
-
-https://bernat.tech/
-https://bernat.tech/posts/pytexas-2026-recap/
-https://bernat.tech/posts/securing-python-supply-chain/
 
 https://sarah.dev/writing
 https://x.com/sarah_edo
@@ -1001,9 +1202,6 @@ https://www.youtube.com/playlist?list=PL1y1iaEtjSYiiSGVlL1cHsXN_kvJOOhu-
 https://www.linkedin.com/posts/feross_we-partnered-with-openjs-foundation-to-share-7356745693455138818-TtZu/
 https://openjsf.org/blog/openjs-free-course-intro-to-javascript-security
 https://training.linuxfoundation.org/training/introduction-to-javascript-security-lfs184
-
-https://cutlefish.substack.com/p/tbm-240-the-ultimate-guide-to-developer | TBM 240: The Ultimate Guide to Developer Counter-Productivity
-https://cutlefish.substack.com/p/tbm-245-the-magic-prioritization | TBM 245: The Magic Prioritization Trick - by John Cutler
 
 https://medium.com/the-guy-wire/making-memories-with-redis-typescript-and-llms-da2941f752fc
 
@@ -1016,13 +1214,19 @@ https://ubuntu.com/blog/documentation-development-and-design-for-technical-autho
 
 https://hbr.org/2023/06/to-build-a-top-performing-team-ask-for-85-effort
 https://hbr.org/2017/11/how-to-work-with-a-manipulative-person
+-->
+
 
 ## Laws of Software Engineering
+
+<!--
+Developer Productivity
+https://cutlefish.substack.com/p/tbm-240-the-ultimate-guide-to-developer | TBM 240: The Ultimate Guide to Developer Counter-Productivity
+https://cutlefish.substack.com/p/tbm-245-the-magic-prioritization | TBM 245: The Magic Prioritization Trick - by John Cutler
 
 https://lawsofsoftwareengineering.com/
 https://lawsofsoftwareengineering.com/laws/fallacies-of-distributed-computing/
 -->
-
 
 ## Architectures
 
@@ -2748,6 +2952,7 @@ Graph Patterns: https://leetcode.com/discuss/study-guide/655708/Graph-For-Beginn
 -->
 
 
+
 ## Python Stuff
 
 <!--
@@ -3215,230 +3420,7 @@ https://www.twitch.tv/directory/game/Software%20and%20Game%20Development | (3) S
 -->
 
 
-## PSF Official
 
-* [PSF Newsletters](https://us19.campaign-archive.com/home/?u=5697f493c3a48994f504d4deb&id=167eaa449b)
-
-<!--
-https://www.python.org/community/lists/ | Mailing Lists | Python.org
-https://mail.python.org/mailman/listinfo | mail.python.org Mailing Lists
-https://mail.python.org/archives/ | Mailman 3 Available lists - python.org
-
-PSF Minutes
-https://www.python.org/psf/records/board/minutes/ | PSF Meeting Minutes | Python.org
-
-PSF Community links
-https://pyfound.blogspot.com/2022/11/where-is-psf.html | Python Software Foundation News: Where is the PSF?
-
-https://www.python.org/psf/annual-report/2022/ | 2022 PSF Annual Report | Python Software Foundation
-
-https://mailchi.mp/python/psf-nov-15542733 | Python Software Foundation - December 2022 Newsletter
--->
-
-
-## Python
-
-Python
-* [Python](https://www.python.org/)
-* [CPython GitHub]([https://www.python.org/](https://github.com/python/cpython))
-
-Python News
-* [Python Insider](https://pythoninsider.blogspot.com/)
-
-Python Security News
-* [PyPI Blog](https://blog.pypi.org/)
-* [Seth Larson](https://sethmlarson.dev/)
-
-<!--
-https://web.archive.org/web/20210806030624/https://news.python.sc/?p=0
--->
-
-<!--
-# Python Development
-
-## Python Discussion
-
-https://discuss.python.org/
-https://discuss.python.org/latest | (7) Latest topics - Discussions on Python.org
-https://discuss.python.org/c/core-dev/23 | Latest Core Development topics - Discussions on Python.org
-
-## Python Core
-
-Python Language Summit and Python Core Dev Sprint
-
-PEPs/DEPs
-https://peps.python.org/
-https://peps.python.org/#open-peps-under-consideration
-https://peps.python.org/#accepted-peps-accepted-may-not-be-implemented-yet
-https://peps.python.org/#finished-peps-done-with-a-stable-interface
-
-## Language Summit
-
-https://discuss.python.org/t/announcing-the-python-language-summit-2022-blog-posts/15682 | Announcing the Python Language Summit 2022 blog posts - Core Development - Discussions on Python.org
--->
-
-
-## Python Releases
-
-New Releases and Pre-Releases
-* [Python Downloads](https://www.python.org/downloads)
-* [Python Pre-Releases](https://www.python.org/download/pre-releases/)
-
-Release Schedules
-* [PEP 537- Python 3.7 Release Schedule](https://www.python.org/dev/peps/pep-0537)
-* [PEP 429- Python 3.4 Release Schedule](https://www.python.org/dev/peps/pep-0429)
-* [PEP 373- Python 2.7 Release Schedule](https://www.python.org/dev/peps/pep-0373)
-
-<!--
-https://www.python.org/dev/peps/pep-0596/ | PEP 596 -- Python 3.9 Release Schedule | Python.org
-
-https://python-release-cycle.glitch.me/ | Python Release Cycle
-
-## Python Dev
-
-https://peps.python.org/pep-0101/ | PEP 101 – Doing Python Releases 101 | peps.python.org
-https://github.com/python/cpython/issues | Issues · python/cpython
-https://devguide.python.org/developer-workflow/development-cycle/index.html | Development cycle
-https://www.youtube.com/watch?v=PGZPSWZSkJI&t=2s | (17) Python 3.11 Release - YouTube
--->
-
-## Python Change Notes
-
-* [What's New Changelog](https://docs.python.org/dev/whatsnew/changelog.html#changelog)
-
-## Python PEPs
-
-<!--
-https://github.com/vinayak-mehta/python-peps-graph
-
-http://python-peps-graph.glitch.me/ | Python PEPs Graph
--->
-
-## Python Feature Roundups
-
-<!--
-## Python 3.13
-
-https://docs.python.org/3.13/whatsnew/3.13.html | What’s New In Python 3.13 — Python 3.13.0b1 documentation
-
-https://realpython.com/python38-new-features/
-https://realpython.com/python37-new-features/ | Cool New Features in Python 3.7 – Real Python
-https://realpython.com/python-news-july-2021/ | Python News: What's New From July 2021? – Real Python
-https://realpython.com/python-news-march-2021/ | Python News: What's New From March 2021? – Real Python
-https://learndjango.com/tutorials/whats-new-django-31 | What's New in Django 3.1? | LearnDjango.com
--->
-
-<!--
-## PEPs, PRs
-
-https://peps.python.org/ | PEP 0 – Index of Python Enhancement Proposals (PEPs) | peps.python.org
-
-https://peps.python.org/pep-0684/ | PEP 684 – A Per-Interpreter GIL | peps.python.org
-
-https://github.com/capi-workgroup | capi-workgroup
-
-https://discuss.python.org/t/pep-778-supporting-symlinks-in-wheels/53824/8 | PEP 778: Supporting Symlinks in Wheels - Packaging / Standards - Discussions on Python.org
-https://github.com/python/peps/pull/3786 | PEP 778: Add initial text and reserve 777 by ethanhs · Pull Request #3786 · python/peps
--->
-
-
-
-## Django
-
-Django
-* [Django](https://www.djangoproject.com/)
-* [Django GitHub](https://github.com/django/django)
-
-Django Announcements
-* [Django Announcements](https://groups.google.com/forum/#!forum/django-announce)
-
-<!--
-## Developer Survey
-
-https://survey.alchemer.com/s3/7554174/python-developers-survey-2023 | Python Developers Survey 2023
-
-Django Survey
-https://www.djangoproject.com/weblog/2023/sep/05/2023-django-developers-survey/
-https://lp.jetbrains.com/django-developer-survey-2023/ | Django Developers Survey 2023 Results
-
-## Django Official
-
-https://www.djangoproject.com/community/ | Django Community | Django
-https://twitter.com/djangoproject/
-
-## Django Dev
-
-https://www.djangoproject.com/weblog
--->
-
-## Django New Releases, Release Notes, and DEPs
-
-<!--
-https://code.djangoproject.com/ | Django
-
-## Django Contributing
-
-https://docs.djangoproject.com/en/dev/internals/contributing/ | Contributing to Django | Django documentation | Django
-
-## Sarah
-
-https://www.djangoproject.com/weblog/2024/mar/22/welcome-our-new-fellow-sarah-boyce/ | Welcome our new Fellow - Sarah Boyce | Weblog | Django
-
--->
-
-## Django Official Roadmap and Versions
-
-Supported Versions
-* [Supported Versions](https://www.djangoproject.com/download/#supported-versions)
-
-<!--
-## Django Roadmap
-
-https://code.djangoproject.com/wiki/Version5.1Roadmap | Version5.1Roadmap – Django
-
-https://django-release-cycle.glitch.me/
-https://jefftriplett.com/django-release-cycle/
-https://twitter.com/webology/status/1235628234148110336
-
-## Django Roadmap
-
-https://www.paulox.net/2024/01/19/my-django-roadmap-ideas/ | Paolo Melchiorre - My Django roadmap ideas 💡
-https://www.better-simple.com/django/2024/01/25/informal-django-roadmap/ | Informal Django Roadmap Ideas for 2024 · Better Simple
--->
-
-<!--
-## DEPs, PRs
-
-https://github.com/django/deps/pulls?q=is%3Apr+is%3Aclosed | Pull requests · django/deps
-
-https://www.djangoproject.com/weblog/2024/may/29/django-enhancement-proposal-14-background-workers/ | Django Enhancement Proposal 14: Background Workers | Weblog | Django
-https://github.com/RealOrangeOne/django-tasks | RealOrangeOne/django-tasks: A reference implementation and backport of background workers and tasks in Django
-https://github.com/wagtail/rfcs/pull/72 | RFC 72: Background workers by RealOrangeOne · Pull Request #72 · wagtail/rfcs
-
-https://forum.djangoproject.com/t/steering-council-vote-on-background-tasks-dep-14/31131 | Steering Council vote on Background Tasks DEP 14 - Django Internals - Django Forum
-https://github.com/django/deps/pull/86/files | Background workers by RealOrangeOne · Pull Request #86 · django/deps
-https://github.com/RealOrangeOne | RealOrangeOne (Jake Howard)
-https://mail.google.com/mail/u/0/#inbox/FMfcgzQVwnZmjDbqkLBjVTXCTfjQdzdH | Django News - DEP 14 (Background Workers) Approved! - kthrnmichel@gmail.com - Gmail
--->
-
-## Django Feature Roundups
-
-<!--
-## Django New Release
-
-https://docs.djangoproject.com/en/dev/releases/5.1/ | Django 5.1 release notes - UNDER DEVELOPMENT | Django documentation | Django
-
-Django 5.0
-https://www.djangoproject.com/weblog/2023/dec/04/django-50-released/ | Django 5.0 released | Weblog | Django
-https://docs.djangoproject.com/en/5.0/releases/5.0/ | Django 5.0 release notes | Django documentation | Django
-https://twitter.com/AdamChainz/status/1728016504656970004 | Adam Johnson on X: "In #Django 5.1, test client methods will have a new query_params parameter to simplify adding URL query parameters. Thanks to Tom Carrick for the PR, @carlton, David Sanders and @felixxm for reviewing, and everyone who participated in the forum discussion. https://t.co/xM4btkp54d" / X
-
-DRF, Wagtail
-
-Encode
-http://www.encode.io/reports/november-2017 | http://www.encode.io/reports/november-2017
-https://twitter.com/_tomchristie/status/1256210735056785409
--->
 
 
 
