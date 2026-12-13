@@ -80,6 +80,23 @@ https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues
 https://design.cash.app/
 -->
 
+## More Learning
+
+<!--
+Engineering blogs
+https://lnkd.in/p/gVaqTUdG
+https://netflixtechblog.com/
+Netflix Tech Blog: https://lnkd.in/evhNPkE6
+Google’s SRE books: https://sre.google/books/
+Cloudflare’s blog: https://lnkd.in/eZ9KQvMN
+Stripe Engineering: https://lnkd.in/emjGn4bs
+Shopify Engineering: https://lnkd.in/eJ-dXbuS
+Uber Engineering: https://lnkd.in/euPhzWQr
+Honeycomb blog: https://www.honeycomb.io/
+Cloudflare’s status history: https://lnkd.in/ehV-sZtu
+Dan Luu’s curated postmortem list: https://lnkd.in/emYDhdgc
+-->
+
 ## Whitepapers
 
 <!--
@@ -101,6 +118,8 @@ https://github.com/papers-we-love/papers-we-love/
 ## Priority Learning
 
 <!--
+https://x.com/vivekgalatage
+
 https://www.oreilly.com/
 
 https://learning.oreilly.com/course/linux-fundamentals-2nd/9780137929313/
@@ -231,7 +250,12 @@ https://twitter.com/webology/status/1235628234148110336
 
 ## Django Roadmap
 
-https://www.paulox.net/2024/01/19/my-django-roadmap-ideas/ | Paolo Melchiorre - My Django roadmap ideas 💡
+Django on the Med/Roadmaps
+https://djangomed.eu/
+https://buttondown.com/django-on-the-med/archive/django-on-the-med-is-back/
+https://forum.djangoproject.com/t/informal-roadmap-retrospective-workshops-for-django/26835
+https://www.paulox.net/2024/01/19/my-django-roadmap-ideas/
+https://dev.to/adamghill/django-roadmap-2024-2ocn
 https://www.better-simple.com/django/2024/01/25/informal-django-roadmap/ | Informal Django Roadmap Ideas for 2024 · Better Simple
 -->
 
@@ -395,7 +419,6 @@ https://www.youtube.com/@realpython
 https://realpython.com/python-news-june-2026/
 https://realpython.com/python-news-november-2025/
 
-
 https://testdriven.io/blog/
 https://testautomationu.applitools.com/
 https://testing.googleblog.com/2007/01/introducing-testing-on-toilet.html
@@ -405,6 +428,7 @@ https://testing.googleblog.com/2014/07/testing-on-toilet-dont-put-logic-in.html
 <!--
 https://simonwillison.net/
 https://github.com/simonw?tab=repositories
+
 https://www.linkedin.com/in/moshezadka/
 
 https://x.com/PajosTM/status/2041961412050780639
@@ -413,15 +437,18 @@ https://gvanrossum.github.io/interviews/index.html
 https://archive.computerhistory.org/resources/access/text/2018/07/102738761-05-01-acc.pdf
 https://www.computerhistory.org/collections/catalog/102738720/
 
+Guido
+https://github.blog/developer-skills/programming-languages-and-frameworks/why-developers-still-flock-to-python-guido-van-rossum-on-readability-ai-and-the-future-of-programming/
+
+PSF
 https://pyfound.blogspot.com/2026/05/strategic-planning-at-psf.html
 https://pyfound.blogspot.com/2025/10/connecting-the-dots.html
-https://github.blog/developer-skills/programming-languages-and-frameworks/why-developers-still-flock-to-python-guido-van-rossum-on-readability-ai-and-the-future-of-programming/
+
 https://mikefisher.substack.com/p/you-cant-fake-belonging
 https://fosstodon.org/@frank@frankwiles.social/116621522089962788
 
 https://2i2c.org/blog/czi-retrospective/
 https://newsroom.arm.com/blog/how-the-python-software-foundation-future-proofed-its-infrastructure-with-arm
-https://www.djangoproject.com/weblog/2026/apr/16/new-technical-governance-request-for-community-fee/
 https://anweshadas.in/cra-stewarship-in-ansible-project/
 
 https://blog.python.org/2026/03/cpython-codebase-growth/
@@ -438,6 +465,9 @@ https://adamj.eu/tech/2026/01/14/python-introducing-tprof/
 https://adamj.eu/tech/2025/09/22/introducing-django-watchfiles/
 https://adamj.eu/tech/2025/11/11/boost-your-github-dx-out-now/
 https://adamchainz.gumroad.com/l/byghdx
+https://adamj.eu/tech/2026/01/29/django-profile-memray
+https://adamj.eu/tech/2026/07/22/introducing-django-crawl/
+https://adamj.eu/tech/2026/04/20/django-python-3.14-incremental-gc/
 
 https://bernat.tech/
 https://bernat.tech/posts/pytexas-2026-recap/
@@ -447,33 +477,36 @@ https://veldakiara.com/
 https://prelude.tech/
 https://kjaymiller.com/blog/using-ai-to-consider-the-options.html
 
+First Steps in Django Web Development: Applied Examples from Behavioural Research
 https://osf.io/preprints/psyarxiv/xrm5w_v2
 
+
+Julie
 https://jvns.ca/blog/2026/07/21/more-nice-django-things/
 https://jvns.ca/blog/2026/01/27/some-notes-on-starting-to-use-django/
 
-https://www.djangoproject.com/weblog/2025/nov/19/twenty-years-of-django-releases/
+Surveys
 https://blog.jetbrains.com/pycharm/2025/10/the-state-of-django-2025/
 https://lp.jetbrains.com/django-developer-survey-2025/
 https://www.reddit.com/r/django/comments/1ohlesf/the_state_of_django_2025_is_here_4600_developers/
 
+Django Project
+https://www.djangoproject.com/weblog/2025/nov/02/five-ways-to-discover-django-packages/
+https://www.djangoproject.com/weblog/2026/apr/16/new-technical-governance-request-for-community-fee/
+https://www.djangoproject.com/weblog/2025/nov/19/twenty-years-of-django-releases/
 https://www.djangoproject.com/weblog/2026/feb/04/recent-trends-security-team/
 https://www.djangoproject.com/weblog/2026/jun/25/how-the-django-software-foundation-became-a-cna/
+https://docs.djangoproject.com/en/dev/internals/contributing/
+https://www.djangoproject.com/weblog/2025/aug/09/django-accessibility-contributing-guide/
+https://forum.djangoproject.com/t/official-django-skills-for-llms/45563
 
-https://buttondown.com/django-on-the-med/archive/django-on-the-med-is-back/
-https://forum.djangoproject.com/t/informal-roadmap-retrospective-workshops-for-django/26835
-https://www.paulox.net/2024/01/19/my-django-roadmap-ideas/
-https://dev.to/adamghill/django-roadmap-2024-2ocn
 
 https://noumenal.es/posts/running-django-main/O2x/
 https://buttondown.com/carlton/archive/an-annual-release-cycle-for-django/
-https://forum.djangoproject.com/t/official-django-skills-for-llms/45563
+
 https://djangotv.com/videos/djangocon-europe/2025/djangocon-europe-2025-how-we-make-decisions-in-django/
 https://softwarecrafts.co.uk/100-words/day-297
 
-https://docs.djangoproject.com/en/dev/internals/contributing/
-https://www.djangoproject.com/weblog/2025/aug/09/django-accessibility-contributing-guide/
-https://x.com/djangoproject/status/1969360719000060143
 https://www.better-simple.com/django/2025/11/03/updated-debug-tutorial/
 https://lincolnloop.com/blog/how-a-single-test-revealed-a-bug-in-django-60/
 
@@ -481,10 +514,12 @@ https://github.com/HackSoftware/Django-Styleguide
 https://www.django-antipatterns.com/
 https://www.django-rapid-architecture.org/
 https://corgea.com/learn/django-security-best-practices-a-comprehensive-guid-for-software-engineers
-https://wsvincent.com/deploying-web-apps-in-2026/
 
 https://github.com/jefftriplett/django-startproject
+
 https://github.com/wsvincent/django-hello-world
+https://wsvincent.com/deploying-web-apps-in-2026/
+
 
 https://www.youtube.com/watch?v=j0cLwyChYOQ
 https://www.youtube.com/watch?v=yyX0QoUzoE4
@@ -492,19 +527,18 @@ https://www.youtube.com/watch?v=yyX0QoUzoE4
 https://www.better-simple.com/lunch-talks/2026/05/28/async-django/
 https://engineering.kraken.tech/news/2026/01/12/using-django-async.html
 
+
+Background Tasks
 https://x.com/djangoproject/status/1969360719000060143
 https://theorangeone.net/posts/django-dot-tasks-exists/
 https://www.better-simple.com/django/2026/05/06/using-django-tasks-in-production
 https://roam.be/notes/2025/a-first-look-at-djangos-new-background-tasks
 
+
 https://www.farhana.li/blog/my-gsoc25-journey-django
 https://forum.djangoproject.com/t/gsoc-2026-implementing-a-formal-experimental-api-framework-for-django-core/45158
 
-https://adamj.eu/tech/2026/01/29/django-profile-memray
-https://adamj.eu/tech/2026/07/22/introducing-django-crawl/
-https://adamj.eu/tech/2026/04/20/django-python-3.14-incremental-gc/
 
-https://www.djangoproject.com/weblog/2025/nov/02/five-ways-to-discover-django-packages/
 https://wagtail.org/blog/the-1000-most-popular-django-packages/
 https://learndjango.com/tutorials/20-django-packages-i-use-every-project
 https://alldjango.com/articles/essential-django-packages
@@ -574,26 +608,6 @@ Canary releases
 Circuit breaker pattern
 Cloud spending
 -->
-
-## More Learning
-
-<!--
-https://x.com/vivekgalatage
-
-Engineering blogs
-https://lnkd.in/p/gVaqTUdG
-https://netflixtechblog.com/
-Netflix Tech Blog: https://lnkd.in/evhNPkE6
-Google’s SRE books: https://sre.google/books/
-Cloudflare’s blog: https://lnkd.in/eZ9KQvMN
-Stripe Engineering: https://lnkd.in/emjGn4bs
-Shopify Engineering: https://lnkd.in/eJ-dXbuS
-Uber Engineering: https://lnkd.in/euPhzWQr
-Honeycomb blog: https://www.honeycomb.io/
-Cloudflare’s status history: https://lnkd.in/ehV-sZtu
-Dan Luu’s curated postmortem list: https://lnkd.in/emYDhdgc
--->
-
 
 
 
@@ -1440,6 +1454,8 @@ Seth Muthukaruppan
 https://www.linkedin.com/in/seth-muthukaruppan/
 
 Redis Internals
+Redis internals reading material
+https://docs.google.com/document/d/1lHKI6bia3ZEPoAKgXWIm_SKv_Sii1qtN3EYMEdxKpEQ/edit?tab=t.0
 https://arpitbhayani.me/redis-internals/
 https://x.com/arpit_bhayani/status/2042806466692936056
 https://www.youtube.com/playlist?list=PLsdq-3Z1EPT0eElcdOON9fdaeaQjlyXDt
